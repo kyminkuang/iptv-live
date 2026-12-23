@@ -6,9 +6,6 @@ on:
     - cron: "*/30 * * * *"
   # 也支持在 Actions 页面手动触发
   workflow_dispatch:
-  # 临时启用 push 触发，以便立即刷新一次
-  push:
-    branches: [main]
 
 permissions:
   contents: write
