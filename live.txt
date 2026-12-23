@@ -1,1 +1,4 @@
-/home/user/Doubao/chats/38461608571453186/tvbox-iptv/live.txt
+# TVBox 综合直播合集（聚合公开上游，定期更新）
+# 格式：频道名,直播地址
+央视/卫视多线路,https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8
+地方/电影合集,https://peterhchina.github.io/iptv/CNTV-V4.m3u
