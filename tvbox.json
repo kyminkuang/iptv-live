@@ -33,19 +33,37 @@
   ],
   "sites": [
     {
-      "key": "zy360",
-      "name": "🎬┃360┃点播",
+      "key": "haohua",
+      "name": "🎬┃豪华┃点播",
       "type": 1,
-      "api": "https://360zyzz.com/api.php/provide/vod",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "haohua",
-      "name": "🎬┃豪华┃点播",
+      "key": "jinying",
+      "name": "🎬┃金鹰┃点播",
       "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "huya",
+      "name": "🎬┃虎牙┃点播",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "zy360",
+      "name": "🎬┃360┃点播",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
