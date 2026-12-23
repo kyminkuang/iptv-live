@@ -2,6 +2,8 @@ name: Sync Province Lists
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
@@ -20,7 +22,7 @@ jobs:
 
       - name: Download latest live.txt
         run: |
-          curl -fsSL "https://aka.doubaocdn.com/s/xVWnkPZ2aQ" -o live.txt
+          curl -fsSL "https://aka.doubaocdn.com/s/EOWJ2vXcNj" -o live.txt
 
       - name: Rebuild m3u from txt
         run: python sync_lists.py
@@ -30,5 +32,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add live.txt live.m3u
-          git diff --cached --quiet || git commit -m "sync: 落库直播清单快照（含篮球分组）"
+          git diff --cached --quiet || git commit -m "sync: 撤空房间篮球,补NBA TV频道"
           git push
