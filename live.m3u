@@ -1031,40 +1031,10 @@ https://live.metshop.top/douyu/3186217
 http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="体育频道" ,CCTV5
 http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,CBA 新疆 vs 广东
-https://3cf60a13-zbpull3.sdhuahang.net/live/1616162358499850498_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 老鹰 vs 活塞
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618214566308246867_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 奇才 vs 骑士
-https://3cf60a13-zbpull3.sdhuahang.net/live/1621081873424625589_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 凯尔特人 vs 开拓者
-https://3cf60a13-zbpull3.sdhuahang.net/live/1621138626260348890_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 篮网 vs 马刺
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618338681704367353_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 热火 vs 公牛
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618373493251485481_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 尼克斯 vs 爵士
-https://3cf60a13-zbpull3.sdhuahang.net/live/1620820194148805295_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 76人 vs 火箭
-https://3cf60a13-zbpull3.sdhuahang.net/live/1621197056888636501_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 鹈鹕 vs 雷霆
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618445731342590873_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 太阳 vs 步行者
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618477554186778355_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 湖人 vs 掘金
-https://3cf60a13-zbpull3.sdhuahang.net/live/1621103434602354338_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 国王 vs 独行侠
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618549661666891537_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 快船 vs 勇士
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618584334359633929_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBL 阿德莱德36人 vs 珀斯野猫
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618619969490698819_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,韩篮甲 釜山宙斯盾 vs 原州东浦新世代
-https://3cf60a13-zbpull3.sdhuahang.net/live/1618695344223277453_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,韩篮甲 水原KT音速弹 vs 安养赤红火箭
-https://3cf60a13-zbpull3.sdhuahang.net/live/1621341022304853575_sd.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,CBA 北控 vs 青岛
-https://3cf60a13-zbpull3.sdhuahang.net/live/1621381873265209571_sd.flv
+#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA TV（美国）
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA TV（加拿大）
+http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="其他频道" ,CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-logo="" group-title="其他频道" ,CCTV-2
