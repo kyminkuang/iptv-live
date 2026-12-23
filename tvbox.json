@@ -3,29 +3,33 @@
   "epg": "http://epg.51zmt.top:8000/e.xml",
   "lives": [
     {
-      "name": "中文直播合集(M3U·代理)",
+      "name": "中文直播合集(M3U)",
+      "type": 0,
+      "playerType": 1,
+      "url": "https://kyminkuang.github.io/iptv-live/live.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml"
+    },
+    {
+      "name": "中文直播合集(TXT)",
+      "type": 0,
+      "playerType": 1,
+      "url": "https://kyminkuang.github.io/iptv-live/live.txt",
+      "epg": "http://epg.51zmt.top:8000/e.xml"
+    },
+    {
+      "name": "中文直播合集(M3U·备用代理)",
       "type": 0,
       "playerType": 1,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.m3u",
       "epg": "http://epg.51zmt.top:8000/e.xml"
     },
     {
-      "name": "中文直播合集(TXT·代理)",
+      "name": "中文直播合集(TXT·备用代理)",
       "type": 0,
       "playerType": 1,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.txt",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.txt",
       "epg": "http://epg.51zmt.top:8000/e.xml"
     }
   ],
-  "sites": [
-    {
-      "key": "bfzy",
-      "name": "🎬┃无尽┃点播",
-      "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    }
-  ]
+  "sites": []
 }
