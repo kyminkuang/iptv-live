@@ -143,6 +143,7 @@ def probe_stream(u):
 
 def build_basketball():
     matches = fetch_basketball()
+    print(f"拉取篮球场次: {len(matches)}")
     groups = []
     seen = set()
     for m in matches:
