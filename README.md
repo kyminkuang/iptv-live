@@ -4,19 +4,23 @@
 
 ## 订阅地址（仓库：https://github.com/kyminkuang/iptv-live ）
 
-### 推荐：TVBox JSON 订阅（内嵌 548 条频道，7 个中文分组）
+清单共 **548 条线路、7 个中文分组**（央视 / 卫视 / 地方 / 电影 / 少儿 / 体育 / 其他），频道与分组实际写在下方 M3U / TXT 列表里。
+
+### 推荐一：TVBox JSON 配置入口（内部引用 M3U / TXT，兼容主流 TVBox 壳）
 - 直连：https://raw.githubusercontent.com/kyminkuang/iptv-live/main/tvbox.json
 - 代理：https://gh-proxy.com/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/tvbox.json
 
-### M3U 播放列表
+### 推荐二：M3U 播放列表（标准格式，直接订阅最通用）
 - 直连：https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.m3u
 - 代理：https://gh-proxy.com/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.m3u
 
-### TXT 直播源
+### 兜底：TXT 纯文本直播源
 - 直连：https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.txt
 - 代理：https://gh-proxy.com/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.txt
 
-### GitHub Pages（在仓库 Settings → Pages 开启后生效）
+> 若 JSON 在你的 TVBox 里不显示频道，直接改用上面的 M3U 或 TXT 链接订阅即可。
+
+### GitHub Pages
 - https://kyminkuang.github.io/iptv-live/tvbox.json
 - https://kyminkuang.github.io/iptv-live/live.m3u
 - https://kyminkuang.github.io/iptv-live/live.txt
