@@ -4,7 +4,7 @@
 
 ## 订阅地址（仓库：https://github.com/kyminkuang/iptv-live ）
 
-### 推荐：TVBox 配置（主入口，加载下方两个公开上游 m3u）
+### 推荐：TVBox JSON 订阅（内嵌 548 条频道，7 个中文分组）
 - 直连：https://raw.githubusercontent.com/kyminkuang/iptv-live/main/tvbox.json
 - 代理：https://gh-proxy.com/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/tvbox.json
 
@@ -26,7 +26,7 @@
 1. 央视/卫视多线路（每日 Jenkins 自动构建，含多线路备份）：`best-fan/iptv-sources` cn_all.m3u8
 2. 地方/电影合集（央视、卫视、地方、电影分组）：`peterhchina/iptv` CNTV-V4.m3u
 
-- 抽样可达率约 70%~76%；同一频道有多条线路，某条打不开时可切换同频道其他线路。
+- 抽样可达率约 70%~84%；同一频道有多条线路，某条打不开时可切换同频道其他线路。
 - EPG 节目单：http://epg.51zmt.top:8000/e.xml
 - 运行 `merge_sources.py` 可把两个上游重新合并、去重、归一分组，生成内嵌合并版清单（txt/m3u/json）。
 
