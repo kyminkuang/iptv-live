@@ -198,8 +198,9 @@ def write_files(groups, basketball):
 
     if basketball:
         groups["篮球"] = basketball
-    else:
-        groups.pop("篮球", None)
+    elif groups.get("篮球"):
+        # 本次抓取为空/网络失败：保留清单里原有篮球快照，不删除
+        print("[warn] 本次未抓到篮球场次，保留原有篮球分组")
 
     # ---- TXT ----
     lines = ["# TVBox 综合直播合集（内嵌中文分组，自动整合公开源）",
@@ -234,7 +235,7 @@ def write_files(groups, basketball):
         f.write(m3u_new)
 
     total = sum(len(v) for v in groups.values())
-    print(f"刷新完成，总条目: {total}，篮球在播: {len(basketball)}")
+    print(f"刷新完成，总条目: {total}，篮球分组: {len(groups.get('篮球', []))}")
 
 
 def main():
