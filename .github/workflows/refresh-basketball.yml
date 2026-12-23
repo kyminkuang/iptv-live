@@ -1,0 +1,38 @@
+name: Refresh Basketball Group
+
+on:
+  # 每 30 分钟刷新一次（UTC 时间）
+  schedule:
+    - cron: "*/30 * * * *"
+  # 也支持在 Actions 页面手动触发
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Refresh basketball group
+        run: python basketball_refresh.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add live.txt live.m3u
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 定时刷新篮球分组（在播场次）"
+            git push
+          else
+            echo "No changes to commit."
+          fi
