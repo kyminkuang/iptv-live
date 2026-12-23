@@ -1,0 +1,34 @@
+name: Sync Province Lists
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Download latest live.txt
+        run: |
+          curl -fsSL "https://aka.doubaocdn.com/s/YxT6OLCr8U" -o live.txt
+
+      - name: Rebuild m3u from txt
+        run: python sync_lists.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add live.txt live.m3u
+          git diff --cached --quiet || git commit -m "sync: 地方台按省份分类更新(21省, 实测可达)"
+          git push
