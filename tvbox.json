@@ -16,5 +16,16 @@
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.txt",
       "epg": "http://epg.51zmt.top:8000/e.xml"
     }
+  ],
+  "sites": [
+    {
+      "key": "bfzy",
+      "name": "🎬┃无尽┃点播",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
   ]
 }
