@@ -224,7 +224,7 @@ def write_files(groups, basketball):
     old_txt = open(txt_path, encoding="utf-8").read() if os.path.exists(txt_path) else ""
     old_m3u = open(m3u_path, encoding="utf-8").read() if os.path.exists(m3u_path) else ""
 
-    if _strip_ts(txt_new) == _strip_txt(old_txt) and _strip_ts(m3u_new) == _strip_ts(old_m3u):
+    if _strip_ts(txt_new) == _strip_ts(old_txt) and _strip_ts(m3u_new) == _strip_ts(old_m3u):
         print("清单无实质变化，跳过写入。")
         return
 
