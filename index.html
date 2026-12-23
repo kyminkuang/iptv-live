@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#0f1115">
+<title>IPTV 直播合集</title>
+<script src="https://fastly.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
+<script src="https://fastly.jsdelivr.net/npm/flv.js@1.6.2/dist/flv.min.js"></script>
+<style>
+:root{
+  --bg:#0f1115; --panel:#171a21; --panel2:#1e222b; --line:#2a2f3a;
+  --text:#e8eaef; --sub:#9aa1af; --acc:#2f7cf6; --acc2:#1d5fb8; --ok:#2ecc71; --warn:#e8a33d;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:-apple-system,"Noto Sans SC","Microsoft YaHei",Roboto,sans-serif;
+  overflow:hidden; display:flex; flex-direction:column;
+}
+/* ===== 顶栏 ===== */
+header{
+  display:flex; align-items:center; gap:12px; padding:10px 14px;
+  background:var(--panel); border-bottom:1px solid var(--line); flex:0 0 auto;
+}
+header .logo{font-weight:700;font-size:16px;white-space:nowrap}
+header .logo span{color:var(--acc)}
+#search{
+  flex:1; max-width:360px; background:var(--panel2); border:1px solid var(--line);
+  color:var(--text); border-radius:8px; padding:8px 12px; font-size:14px; outline:none;
+}
+#search::placeholder{color:var(--sub)}
+#count{color:var(--sub);font-size:12px;white-space:nowrap}
+
+/* ===== 主体三栏 ===== */
+main{flex:1; display:flex; min-height:0}
+/* 分组栏 */
+nav{
+  width:150px; background:var(--panel); border-right:1px solid var(--line);
+  overflow-y:auto; flex:0 0 auto;
+}
+nav .grp{
+  padding:12px 14px; font-size:14px; color:var(--sub); cursor:pointer;
+  border-left:3px solid transparent; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+nav .grp.active{color:var(--text); background:var(--panel2); border-left-color:var(--acc)}
+nav .grp.focus{outline:2px solid var(--acc); outline-offset:-2px}
+nav .grp .n{float:right;color:var(--sub);font-size:11px}
+
+/* 频道列表 */
+section.list{
+  width:280px; background:var(--bg); border-right:1px solid var(--line);
+  overflow-y:auto; flex:0 0 auto;
+}
+.ch{
+  padding:11px 14px; font-size:14px; cursor:pointer; display:flex; justify-content:space-between; gap:8px;
+  border-bottom:1px solid var(--line);
+}
+.ch .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch .lines{color:var(--sub);font-size:11px;white-space:nowrap}
+.ch.active{background:var(--panel2)}
+.ch.focus{outline:2px solid var(--acc); outline-offset:-2px}
+.ch.focus.active{background:var(--panel2)}
+
+/* 播放器区 */
+aside.player{flex:1; display:flex; flex-direction:column; min-width:0; background:#000}
+.video-wrap{position:relative; flex:1; min-height:0; background:#000}
+video{width:100%;height:100%;display:block}
+.statusbar{
+  flex:0 0 auto; background:var(--panel); border-top:1px solid var(--line);
+  padding:10px 14px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+}
+.statusbar .title{font-size:15px;font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lineswitch{display:flex;gap:6px;flex-wrap:wrap}
+.lineswitch button{
+  background:var(--panel2); color:var(--sub); border:1px solid var(--line);
+  border-radius:6px; padding:5px 10px; font-size:12px; cursor:pointer;
+}
+.lineswitch button.on{background:var(--acc2);color:#fff;border-color:var(--acc)}
+.msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:15px;text-align:center;padding:20px}
+.msg.hide{display:none}
+
+/* ===== 手机竖屏 ===== */
+@media (max-width:767px){
+  main{flex-direction:column}
+  nav{width:100%; display:flex; overflow-x:auto; overflow-y:none; border-right:none; border-bottom:1px solid var(--line); flex:0 0 auto}
+  nav .grp{border-left:none;border-bottom:3px solid transparent;white-space:nowrap}
+  nav .grp.active{border-bottom-color:var(--acc)}
+  section.list{width:100%; border-right:none; flex:1}
+  aside.player{flex:0 0 auto; height:38vh}
+  .video-wrap{min-height:200px}
+  header .logo{font-size:14px}
+}
+/* 宽屏手机/小平板 */
+@media (min-width:768px) and (max-width:1023px){
+  nav{width:120px}
+  section.list{width:220px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">📺<span> IPTV</span> 直播合集</div>
+  <input id="search" type="search" placeholder="搜索频道…" autocomplete="off">
+  <div id="count"></div>
+</header>
+
+<main>
+  <nav id="nav"></nav>
+  <section class="list" id="list"></section>
+  <aside class="player">
+    <div class="video-wrap">
+      <video id="video" muted playsinline></video>
+      <div class="msg" id="msg">请选择频道</div>
+    </div>
+    <div class="statusbar">
+      <div class="title" id="title">—</div>
+      <div class="lineswitch" id="ls"></div>
+    </div>
+  </aside>
+</main>
+
+<script>
+const CHANNELS = [{"group": "央视频道", "channels": [{"name": "CCTV8", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8", "type": "hls"}]}, {"name": "CCTV10", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8", "type": "hls"}]}, {"name": "CCTV12", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8", "type": "hls"}]}, {"name": "CCTV-13", "lines": [{"url": "https://event.pull.hebtv.com/jishi/cp1.m3u8", "type": "hls"}]}, {"name": "CCTV-14", "lines": [{"url": "https://event.pull.hebtv.com/jishi/cp2.m3u8", "type": "hls"}]}, {"name": "CCTV16", "lines": [{"url": "https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8", "type": "hls"}]}, {"name": "CCTV17", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8", "type": "hls"}, {"url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "CCTV怀旧剧场", "lines": [{"url": "https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "CCTV第一剧场", "lines": [{"url": "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "CGTN西语", "lines": [{"url": "https://0472.org/hls/cgtnx.m3u8", "type": "hls"}]}, {"name": "CGTN阿语", "lines": [{"url": "https://0472.org/hls/cgtna.m3u8", "type": "hls"}]}, {"name": "CCTV文化精品", "lines": [{"url": "https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "兵器科技", "lines": [{"url": "https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "风云剧场", "lines": [{"url": "https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}]}, {"group": "卫视频道", "channels": [{"name": "四川卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8", "type": "hls"}, {"url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "天津卫视", "lines": [{"url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8", "type": "hls"}]}, {"name": "广东卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8", "type": "hls"}, {"url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4", "type": "ts"}]}, {"name": "江苏卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8", "type": "hls"}, {"url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8", "type": "hls"}]}, {"name": "江西卫视", "lines": [{"url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "河北卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8", "type": "hls"}]}, {"name": "浙江卫视", "lines": [{"url": "https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8", "type": "hls"}, {"url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8", "type": "hls"}]}, {"name": "海南卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8", "type": "hls"}]}, {"name": "湖北卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8", "type": "hls"}]}, {"name": "山西卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8", "type": "hls"}, {"url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "贵州卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8", "type": "hls"}, {"url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "辽宁卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8", "type": "hls"}]}, {"name": "黑龙江卫视", "lines": [{"url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8", "type": "hls"}]}, {"name": "内蒙古卫视", "lines": [{"url": "https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "宁夏卫视", "lines": [{"url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "陕西卫视", "lines": [{"url": "https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "甘肃卫视", "lines": [{"url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8", "type": "hls"}]}, {"name": "吉林卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8", "type": "hls"}]}, {"name": "云南卫视", "lines": [{"url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8", "type": "hls"}]}, {"name": "三沙卫视", "lines": [{"url": "https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8", "type": "hls"}]}, {"name": "新疆卫视", "lines": [{"url": "https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "西藏卫视", "lines": [{"url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8", "type": "hls"}, {"url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk", "type": "ts"}]}, {"name": "延边卫视", "lines": [{"url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8", "type": "hls"}, {"url": "https://srs.iyb983.cn/video/CYS/index.m3u8", "type": "hls"}]}, {"name": "人间卫视", "lines": [{"url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8", "type": "hls"}]}, {"name": "东方卫视4K", "lines": [{"url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8", "type": "hls"}]}, {"name": "苏州4K", "lines": [{"url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8", "type": "hls"}]}]}, {"group": "上海频道", "channels": [{"name": "上海第一财经", "lines": [{"url": "https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8", "type": "hls"}]}]}, {"group": "云南频道", "channels": [{"name": "云南娱乐", "lines": [{"url": "https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8", "type": "hls"}]}, {"name": "云南都市", "lines": [{"url": "https://hwapi.yntv.net/62hdvf/rjwt14.m3u8", "type": "hls"}]}]}, {"group": "北京频道", "channels": [{"name": "北京新闻", "lines": [{"url": "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8", "type": "hls"}]}]}, {"group": "吉林频道", "channels": [{"name": "吉林乡村", "lines": [{"url": "https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8", "type": "hls"}]}]}, {"group": "四川频道", "channels": [{"name": "剑阁综合", "lines": [{"url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8", "type": "hls"}]}, {"name": "名山综合", "lines": [{"url": "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8", "type": "hls"}]}, {"name": "广元公共", "lines": [{"url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8", "type": "hls"}]}, {"name": "甘孜综合", "lines": [{"url": "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8", "type": "hls"}]}, {"name": "荥经综合", "lines": [{"url": "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8", "type": "hls"}]}, {"name": "雅安新闻综合", "lines": [{"url": "https://play.yunxya.com/channellive/xinwen.m3u8", "type": "hls"}]}]}, {"group": "安徽频道", "channels": [{"name": "广德生活", "lines": [{"url": "https://live.gdtv.ah.cn/live/newsTV.m3u8", "type": "hls"}]}, {"name": "铜陵新闻综合", "lines": [{"url": "https://ls.qingting.fm/live/21303/64k.m3u8", "type": "hls"}]}]}, {"group": "山西频道", "channels": [{"name": "太谷新闻综合", "lines": [{"url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0", "type": "hls"}]}, {"name": "汾西综合", "lines": [{"url": "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd", "type": "hls"}]}]}, {"group": "广西频道", "channels": [{"name": "灌阳新闻综合", "lines": [{"url": "https://ls.qingting.fm/live/5043/64k.m3u8", "type": "hls"}]}]}, {"group": "江苏频道", "channels": [{"name": "苏州4k", "lines": [{"url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8", "type": "hls"}]}, {"name": "苏州文化生活", "lines": [{"url": "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8", "type": "hls"}]}, {"name": "苏州生活资讯", "lines": [{"url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8", "type": "hls"}]}, {"name": "苏州社会经济", "lines": [{"url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8", "type": "hls"}]}]}, {"group": "河北频道", "channels": [{"name": "任丘综合", "lines": [{"url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8", "type": "hls"}]}, {"name": "兴隆综合", "lines": [{"url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8", "type": "hls"}]}, {"name": "平泉综合", "lines": [{"url": "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8", "type": "hls"}]}, {"name": "昌黎综合", "lines": [{"url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8", "type": "hls"}]}, {"name": "清河经济综艺", "lines": [{"url": "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8", "type": "hls"}]}, {"name": "邯郸公共", "lines": [{"url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8", "type": "hls"}]}, {"name": "邯郸新闻", "lines": [{"url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8", "type": "hls"}]}, {"name": "邯郸科技教育", "lines": [{"url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8", "type": "hls"}]}]}, {"group": "河南频道", "channels": [{"name": "梨园", "lines": [{"url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549", "type": "hls"}]}]}, {"group": "浙江频道", "channels": [{"name": "新昌新闻综合", "lines": [{"url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8", "type": "hls"}]}, {"name": "浙江少儿", "lines": [{"url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8", "type": "hls"}]}, {"name": "浙江钱江", "lines": [{"url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8", "type": "hls"}]}, {"name": "海宁新闻综合", "lines": [{"url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8", "type": "hls"}]}]}, {"group": "湖北频道", "channels": [{"name": "武汉一台新闻综合", "lines": [{"url": "https://ls.qingting.fm/live/20198/64k.m3u8", "type": "hls"}]}]}, {"group": "甘肃频道", "channels": [{"name": "天祝综合", "lines": [{"url": "https://play.kankanlive.com/live/1656487214793905.m3u8", "type": "hls"}]}, {"name": "张掖新闻综合", "lines": [{"url": "https://play.kankanlive.com/live/1720583434627241.m3u8", "type": "hls"}]}, {"name": "永昌综合", "lines": [{"url": "https://play.kankanlive.com/live/1652755738635915.m3u8", "type": "hls"}]}, {"name": "甘肃经济", "lines": [{"url": "https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8", "type": "hls"}]}, {"name": "甘肃都市", "lines": [{"url": "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8", "type": "hls"}]}, {"name": "秦安综合", "lines": [{"url": "https://play.kankanlive.com/live/1659926941626981.m3u8", "type": "hls"}]}, {"name": "西峰综合", "lines": [{"url": "https://play.kankanlive.com/live/1683944827526991.m3u8", "type": "hls"}]}]}, {"group": "辽宁频道", "channels": [{"name": "辽宁都市", "lines": [{"url": "https://ls.qingting.fm/live/1099/64k.m3u8", "type": "hls"}]}]}, {"group": "黑龙江频道", "channels": [{"name": "黑龙江少儿", "lines": [{"url": "https://ls.qingting.fm/live/4972/64k.m3u8", "type": "hls"}]}, {"name": "黑龙江新闻", "lines": [{"url": "https://ls.qingting.fm/live/4974/64k.m3u8", "type": "hls"}]}]}, {"group": "电影频道", "channels": [{"name": "天龙八部", "lines": [{"url": "https://live.metshop.top/yy/1351814644", "type": "flv"}]}, {"name": "末日电影合集", "lines": [{"url": "https://live.metshop.top/yy/1354889019", "type": "flv"}]}]}];
+
+/* ---------- 状态 ---------- */
+const state = {
+  groups: CHANNELS,
+  gi: 0, ci: 0, li: 0,
+  filtered: null,      // 搜索过滤后的分组
+  focus: { zone: 'nav', i: 0 },
+  hls: null, flv: null,
+};
+
+const $ = id => document.getElementById(id);
+const navEl = $('nav'), listEl = $('list'), video = $('video'),
+      msgEl = $('msg'), titleEl = $('title'), lsEl = $('ls'), countEl = $('count');
+
+function curGroups(){ return state.filtered || state.groups; }
+
+/* ---------- 渲染 ---------- */
+function renderNav(){
+  const gs = curGroups();
+  navEl.innerHTML = '';
+  gs.forEach((g,i)=>{
+    const d=document.createElement('div');
+    d.className='grp'+(i===state.gi?' active':'');
+    d.dataset.i=i;
+    d.innerHTML=`<span class="nm">${g.group}</span><span class="n">${g.channels.length}</span>`;
+    d.onclick=()=>{ selectGroup(i); };
+    navEl.appendChild(d);
+  });
+  markFocus();
+}
+function renderList(){
+  const g = curGroups()[state.gi];
+  listEl.innerHTML = '';
+  if(!g){ countEl.textContent=''; return; }
+  g.channels.forEach((c,i)=>{
+    const d=document.createElement('div');
+    d.className='ch'+(i===state.ci?' active':'');
+    d.dataset.i=i;
+    d.innerHTML=`<span class="nm">${c.name}</span><span class="lines">${c.lines.length}线</span>`;
+    d.onclick=()=>{ selectChannel(i); };
+    listEl.appendChild(d);
+  });
+  countEl.textContent=`${g.group} · ${g.channels.length}台`;
+  markFocus();
+}
+function renderLineSwitch(){
+  const g=curGroups()[state.gi], c=g&&g.channels[state.ci];
+  lsEl.innerHTML='';
+  if(!c) return;
+  c.lines.forEach((l,i)=>{
+    const b=document.createElement('button');
+    b.textContent=`线路${i+1}`;
+    b.className=(i===state.li?'on':'');
+    b.onclick=()=>{ state.li=i; play(); };
+    lsEl.appendChild(b);
+  });
+}
+
+/* ---------- 选择 ---------- */
+function selectGroup(i){
+  const gs=curGroups(); if(!gs.length) return;
+  state.gi=Math.max(0,Math.min(i,gs.length-1));
+  state.ci=0; state.li=0;
+  renderNav(); renderList();
+  if(gs[state.gi].channels.length) selectChannel(0);
+}
+function selectChannel(i){
+  const g=curGroups()[state.gi]; if(!g) return;
+  state.ci=Math.max(0,Math.min(i,g.channels.length-1));
+  state.li=0;
+  renderList(); play();
+}
+
+/* ---------- 播放 ---------- */
+function destroyPlayer(){
+  if(state.hls){ state.hls.destroy(); state.hls=null; }
+  if(state.flv){ try{state.flv.destroy();}catch(e){} state.flv=null; }
+  video.removeAttribute('src'); video.load();
+}
+function play(){
+  const g=curGroups()[state.gi], c=g&&g.channels[state.ci];
+  if(!c||!c.lines.length){ msgEl.classList.remove('hide'); msgEl.textContent='暂无可用线路'; return; }
+  const line=c.lines[state.li];
+  titleEl.textContent=`${c.name}（线路${state.li+1}/${c.lines.length}）`;
+  msgEl.classList.add('hide');
+  destroyPlayer();
+  try{
+    if(line.type==='hls'){
+      if(window.Hls && Hls.isSupported()){
+        state.hls=new Hls({liveSyncDurationCount:3, manifestLoadingMaxRetry:2});
+        state.hls.loadSource(line.url); state.hls.attachMedia(video);
+        state.hls.on(Hls.Events.ERROR,(_,data)=>{ if(data.fatal) nextLine(); });
+      } else if(video.canPlayType('application/vnd.apple.mpegurl')){
+        video.src=line.url;
+      } else { nextLine(); return; }
+    } else if(line.type==='flv'){
+      if(window.flvjs){
+        state.flv=flvjs.createPlayer({type:'flv',url:line.url},{liveBufferLatencyChasing:true});
+        state.flv.attachMediaElement(video); state.flv.load();
+        state.flv.on(flvjs.Events.ERROR,()=>nextLine());
+      } else { nextLine(); return; }
+    } else {
+      video.src=line.url;
+    }
+    video.play().catch(()=>{ /* 自动播放被拦，用户点击即可 */ });
+  }catch(e){ nextLine(); }
+  renderLineSwitch();
+}
+function nextLine(){
+  const g=curGroups()[state.gi], c=g&&g.channels[state.ci];
+  if(!c) return;
+  if(state.li < c.lines.length-1){
+    state.li++; play();
+  } else {
+    msgEl.classList.remove('hide'); msgEl.textContent='当前频道线路均不可用';
+  }
+}
+video.addEventListener('error',()=>{ if(!msgEl.classList.contains('hide'))return; nextLine(); });
+
+/* ---------- 搜索 ---------- */
+$('search').addEventListener('input',e=>{
+  const q=e.target.value.trim().toLowerCase();
+  if(!q){ state.filtered=null; }
+  else{
+    state.filtered = state.groups.map(g=>({
+      group:g.group,
+      channels:g.channels.filter(c=>c.name.toLowerCase().includes(q))
+    })).filter(g=>g.channels.length);
+  }
+  state.gi=0; state.ci=0; state.li=0;
+  renderNav(); renderList();
+  if(curGroups().length && curGroups()[0].channels.length) selectChannel(0);
+});
+
+/* ---------- 遥控 / 键盘 ---------- */
+function listItems(zone){
+  return Array.from(zone==='nav'?navEl.querySelectorAll('.grp'):listEl.querySelectorAll('.ch'));
+}
+function markFocus(){
+  document.querySelectorAll('.focus').forEach(e=>e.classList.remove('focus'));
+  const items=listItems(state.focus.zone);
+  const el=items[state.focus.i];
+  if(el){ el.classList.add('focus'); el.scrollIntoView({block:'nearest'}); }
+}
+function moveFocus(dy){
+  const items=listItems(state.focus.zone);
+  if(!items.length) return;
+  state.focus.i=(state.focus.i+dy+items.length)%items.length;
+  markFocus();
+}
+document.addEventListener('keydown',e=>{
+  const k=e.key;
+  if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Enter','Backspace','Escape',' '].includes(k)) e.preventDefault();
+  if(k==='ArrowUp'){ moveFocus(-1); }
+  else if(k==='ArrowDown'){ moveFocus(1); }
+  else if(k==='ArrowLeft'){
+    if(state.focus.zone==='list'){ state.focus.zone='nav'; state.focus.i=state.gi; }
+    else if(state.focus.zone==='player'){ state.focus.zone='list'; state.focus.i=state.ci; }
+    markFocus();
+  }
+  else if(k==='ArrowRight'){
+    if(state.focus.zone==='nav'){ state.focus.zone='list'; state.focus.i=state.ci; }
+    else if(state.focus.zone==='list'){ state.focus.zone='player'; }
+    markFocus();
+  }
+  else if(k==='Enter'||k===' '){
+    if(state.focus.zone==='nav') selectGroup(state.focus.i);
+    else if(state.focus.zone==='list') selectChannel(state.focus.i);
+    else { video.paused?video.play():video.pause(); }
+  }
+  else if(k==='Backspace'||k==='Escape'){
+    if(state.focus.zone!=='nav'){ state.focus.zone='nav'; state.focus.i=state.gi; markFocus(); }
+  }
+});
+
+/* ---------- 启动 ---------- */
+renderNav(); renderList();
+if(curGroups().length && curGroups()[0].channels.length) selectChannel(0);
+</script>
+</body>
+</html>
