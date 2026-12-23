@@ -1,0 +1,18 @@
+{
+  "name": "综合 IPTV 直播合集",
+  "epg": "http://epg.51zmt.top:8000/e.xml",
+  "lives": [
+    {
+      "name": "iptv-org 中国频道",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml"
+    },
+    {
+      "name": "国内电视台合集",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%9B%BD%E5%86%85%E7%94%B5%E8%A7%86%E5%8F%B02022-11.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml"
+    }
+  ]
+}
