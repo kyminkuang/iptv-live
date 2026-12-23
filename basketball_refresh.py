@@ -2,8 +2,10 @@
 """篮球分组定时刷新脚本。
 
 数据源：tjpanshan 体育站 /prod-api/match/list/new，type=2（篮球）。
-只纳入「正在直播」且带真人 FLV 流（排除图文动画、未开赛空流与 404）的场次，
-重建清单里的独立「篮球」分组；其余分组与条目原样保留，输出 live.txt / live.m3u。
+在播判据：存在真人 FLV 流（排除图文动画、未开赛空流与 404）；
+不依赖站点 status 状态码（实测在播 CBA 为 status=1）。
+探测流真实可用后，重建清单里的独立「篮球」分组；其余分组与条目原样保留，
+输出 live.txt / live.m3u。
 
 仅用标准库，便于在 GitHub Actions 中直接运行。
 """
@@ -105,11 +107,6 @@ def fetch_basketball():
     return items
 
 
-def is_live(m):
-    # status=0 / status_up=3 表示进行中；其余为未开赛、已结束
-    return m.get("status") == 0 or m.get("status_up") == 3
-
-
 def real_streams(m):
     out = []
     for v in (m.get("live_urls") or []):
@@ -147,8 +144,7 @@ def build_basketball():
     groups = []
     seen = set()
     for m in matches:
-        if not is_live(m):
-            continue
+        # 以真人 FLV 流是否存在作为在播判据，不再依赖 status 状态码
         streams = real_streams(m)
         if not streams:
             continue
@@ -228,7 +224,7 @@ def write_files(groups, basketball):
     old_txt = open(txt_path, encoding="utf-8").read() if os.path.exists(txt_path) else ""
     old_m3u = open(m3u_path, encoding="utf-8").read() if os.path.exists(m3u_path) else ""
 
-    if _strip_ts(txt_new) == _strip_ts(old_txt) and _strip_ts(m3u_new) == _strip_ts(old_m3u):
+    if _strip_ts(txt_new) == _strip_txt(old_txt) and _strip_ts(m3u_new) == _strip_ts(old_m3u):
         print("清单无实质变化，跳过写入。")
         return
 
