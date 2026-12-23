@@ -1,0 +1,34 @@
+name: Deploy H5 Page
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download H5 page
+        run: curl -fsSL "https://aka.doubaocdn.com/s/m4AeRgoDx9" -o index.html
+
+      - name: Verify file
+        run: |
+          test -s index.html
+          head -n 1 index.html
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "feat: 部署 H5 直播页面（https 精简版 86 台）"
+            git push
+          else
+            echo "No changes to commit."
+          fi
