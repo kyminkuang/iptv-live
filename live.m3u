@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# 说明：本仓库静态托管由 GitHub Pages 提供；下方收录的是公开上游聚合源地址，TVBox 订阅本文件即可拉取全部频道。
-# 上游聚合源（合并订阅，频道自动随上游更新）
-https://iptv-org.github.io/iptv/countries/cn.m3u
-https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%9B%BD%E5%86%85%E7%94%B5%E8%A7%86%E5%8F%B02022-11.m3u
+#EXTINF:-1 group-title="央视/卫视" ,央视/卫视多线路
+https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8
+#EXTINF:-1 group-title="地方/电影" ,地方/电影合集
+https://peterhchina.github.io/iptv/CNTV-V4.m3u
