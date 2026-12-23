@@ -1,5 +1,5 @@
 # TVBox 综合直播合集（内嵌中文分组，自动整合公开源）
-# 生成时间：2026-12-23 15:01
+# 生成时间：2026-12-23 16:06
 # 分组,#genre#
 
 央视频道,#genre#
@@ -476,17 +476,141 @@ CCTV文化精品,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=b
 
 电影频道,#genre#
 东阳影视生活,http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+天龙八部,https://live.metshop.top/yy/1351814644
+末日电影合集,https://live.metshop.top/yy/1354889019
+浙江教科影视,http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
+神雕侠侣,http://live.metshop.top/yy/1351762426
+
+虎牙,#genre#
+武林萌主唐小姐 - 大家好 我曾小咸又回来啦,https://live.metshop.top/huya/11336726
+周星星 - 【周星星】星爷经典不间断,https://live.metshop.top/huya/11342412
+伊太刀 - 【刀刀陪看】互动点播高清电影直播间,https://live.metshop.top/huya/31235261
+新橙記Orange丶,https://live.metshop.top/huya/30590779
+小木子先生丶 - 铁齿铜ya纪晓岚 经典铁三角组合,https://live.metshop.top/huya/11342396
+梦境幻影雪8,https://live.metshop.top/huya/31109333
+黄口咸阳树,https://live.metshop.top/huya/30692708
+偶看见常威在打来福,https://live.metshop.top/huya/30627334
+晚晚放映馆 - 经典高分电影 ),https://live.metshop.top/huya/31316013
+麦麦放映,https://live.metshop.top/huya/30682679
+瞬间爆炸 - 身世神秘的范闲书写人生传奇,https://live.metshop.top/huya/11352960
+鯎爺 - 滚滚长江东逝水,https://live.metshop.top/huya/11352944
+得志未断绝,https://live.metshop.top/huya/30523326
+大梨o,https://live.metshop.top/huya/30830295
+沫沫观影团,https://live.metshop.top/huya/30536241
+涂涂观影团,https://live.metshop.top/huya/30513350
+阿斗归来了 - 欢迎来到我的直播间,https://live.metshop.top/huya/13303478
+初秋色柠檬,https://live.metshop.top/huya/31380093
+小雪影视,https://live.metshop.top/huya/31416048
+爽儿影视,https://live.metshop.top/huya/31275822
+天羊盖地虎儿乔家劲,https://live.metshop.top/huya/30065341
+快乐de小猫,https://live.metshop.top/huya/31308716
+一支小桃花,https://live.metshop.top/huya/31081313
+炒白果萝卜,https://live.metshop.top/huya/30440855
+美娜影视,https://live.metshop.top/huya/31388739
+花花影院,https://live.metshop.top/huya/29863394
+大朴观影,https://live.metshop.top/huya/31007237
+贫困小张喜欢A锥,https://live.metshop.top/huya/30656608
+虎桥路关羽,https://live.metshop.top/huya/30613314
+小小小尼琪N1Ki丶 - 无间道三部,https://live.metshop.top/huya/30571777
+小号黑猫啊,https://live.metshop.top/huya/31302821
+双双影剧,https://live.metshop.top/huya/30415827
+活泼有趣的熊猫 - 是真男人就来挑战极限！,https://live.metshop.top/huya/29982632
+天天影社,https://live.metshop.top/huya/29808803
+薇薇ol,https://live.metshop.top/huya/30712548
+愤怒的小金花,https://live.metshop.top/huya/30837912
+辰辰观影,https://live.metshop.top/huya/30882696
+我是娅娅吖,https://live.metshop.top/huya/30376663
+冰冰酱嘛 - 李连杰黄飞鸿系列,https://live.metshop.top/huya/30650512
+小满荷塘香色,https://live.metshop.top/huya/30860538
+小璐影视,https://live.metshop.top/huya/30655127
+不吃香菜丫丫,https://live.metshop.top/huya/30612264
+SJ-倾甜,https://live.metshop.top/huya/396729
+大雅唯白发,https://live.metshop.top/huya/30692769
+草莓肠粉酱 - 最喜欢的一版韦小宝,https://live.metshop.top/huya/23650774
+婧婧丶,https://live.metshop.top/huya/618917
+影评专员 - 神剧征服 不气盛能叫年轻人吗,https://live.metshop.top/huya/30311494
+海绵宝宝宝 - 【海绵宝宝】黄方块的爆笑生活~,https://live.metshop.top/huya/11352919
+芸芸看剧,https://live.metshop.top/huya/30832594
+雨落人间女神 - 古灵精探,https://live.metshop.top/huya/31091289
+古咕咕 - 跑男1-4季，gogogo出发咯~,https://live.metshop.top/huya/29465875
+我是詹密 - 雍正皇帝的风云一生,https://live.metshop.top/huya/11342439
+甜甜 - 真正的战士 火蓝刀锋,https://live.metshop.top/huya/20985796
+傻妞 - [情满四合院] 你准备好感受那份年代情感了吗？,https://live.metshop.top/huya/11342426
+雪女悠悠,https://live.metshop.top/huya/31215877
+鱼塘塘主张年年 - 新水浒传·在下正是西公子！,https://live.metshop.top/huya/11342384
+娥姐来了 - 应该比足球小将要真实一些吧,https://live.metshop.top/huya/23734234
+柯冉冉 - 江湖风云再起，小小镖局暗藏乾坤！,https://live.metshop.top/huya/11352874
+白菘无人省 - 大女主魏璎珞杀疯了,https://live.metshop.top/huya/26355864
+青青观影,https://live.metshop.top/huya/31125322
+个人向 - [鹊刀门] 赵本山宋小宝 最好看的东北喜剧,https://live.metshop.top/huya/11352963
+會唱歌的小野貓 - 胡八一胖子沙漠古城找鬼洞,https://live.metshop.top/huya/11352871
+野原的一家 - 童年经典·蜡笔小新欢乐多,https://live.metshop.top/huya/11352970
+No1常在心 - 搞笑的一家人,https://live.metshop.top/huya/11342402
+美少女咸儿 - 斗宗强者，莫欺少年穷！,https://live.metshop.top/huya/11336572
+千里 - 陈佩斯 朱时茂 来咯~,https://live.metshop.top/huya/20985776
+裸奔的蜗牛╮ - 康熙帝微服出巡，你能否猜透皇上的棋局？,https://live.metshop.top/huya/11342418
+反方向的钟1874 - 我懿症发作啦,https://live.metshop.top/huya/29465868
+一川星悬- - 奔跑不停歇 笑哈哈下饭神器,https://live.metshop.top/huya/29465870
+依依依雅,https://live.metshop.top/huya/31067747
+夜萝莉宝宝 - 小众冷门佳片,https://live.metshop.top/huya/30968485
+七七爱剧,https://live.metshop.top/huya/31147360
+小轩 - 人设是古代版爱情公寓,https://live.metshop.top/huya/11352899
+敏敏软香肉 - 一人之下,https://live.metshop.top/huya/31292911
+Wang-我的女人 - 康熙大帝的传奇一生,https://live.metshop.top/huya/11352940
+桃屁屁kiss,https://live.metshop.top/huya/31312799
+虎牙八点档 - 我摊牌啦 一起看热门大片,https://live.metshop.top/huya/880261
+年年营 - 雪豹坚强岁月 新雪豹！,https://live.metshop.top/huya/29580970
+大漠李白 - 黑神话悟空文化交流中心,https://live.metshop.top/huya/26355861
+柔柔微冷,https://live.metshop.top/huya/31138934
+李一彤彤,https://live.metshop.top/huya/31209506
+陈翔六点半 - 陈翔六点半·爆笑迷你剧,https://live.metshop.top/huya/11274154
+红茶妹妹 - 天不生我李淳罡，剑道万古如长夜,https://live.metshop.top/huya/11336592
+娜娜陪看,https://live.metshop.top/huya/31281026
+你同桌依依,https://live.metshop.top/huya/31169570
+周星驰--喜剧之王 - 喜剧之王周星驰经典电影 一起来看！！,https://live.metshop.top/huya/30631741
+春水不服食 - 港片课代表,https://live.metshop.top/huya/30951533
+爱吃蛋蛋糕 - 旧社会西装黑社会,https://live.metshop.top/huya/30995188
+蔓蔓绘梦 - 欠他一张电影票,https://live.metshop.top/huya/31160635
+入梦影视,https://live.metshop.top/huya/31121607
+唯倜得同行 - 芈月传 大秦女强人，历史上第一位太后,https://live.metshop.top/huya/30311525
+摄氏零度 - 易中天品三国,https://live.metshop.top/huya/11602032
+天雷鼓鼓说剧 - 风浪越大鱼越贵,https://live.metshop.top/huya/30277823
+LX娱乐-招主播,https://live.metshop.top/huya/28259384
+小虎菲菲,https://live.metshop.top/huya/31248354
+7喜先生 - 英叔护体 | 林正英搞笑僵尸系列,https://live.metshop.top/huya/11342421
+领带哥 - 许三多军营成长史,https://live.metshop.top/huya/11342430
+水晶awa - 爆笑综艺[五哈]1-4季来了~,https://live.metshop.top/huya/30080247
+阿光影视 - 大盛魁 草原商贸帝国的兴衰史,https://live.metshop.top/huya/30292086
+止戈电影 - 我是一颗小虎牙,https://live.metshop.top/huya/19863777
+小迷糊 - 老农民 冯远征陈宝国老戏骨无敌演技,https://live.metshop.top/huya/29580971
+我很忙 - 超级英雄电影·永远的神！,https://live.metshop.top/huya/11352950
+扁豆看电影 - 我是一颗小虎牙,https://live.metshop.top/huya/16028551
+YJ-无语凝烟 - 经典大宋悬案，童年回忆,https://live.metshop.top/huya/26355856
+电影最TOP - 我是一颗小虎牙,https://live.metshop.top/huya/11774959
+科幻梦工场 - 我是一颗小虎牙,https://live.metshop.top/huya/15152155
+小燕子紫薇,https://live.metshop.top/huya/31199435
+种瓜得弟弟 - 夏雪夏雨夏冰雹,https://live.metshop.top/huya/11352872
+越式酥麻 - 还没被封！快来看！,https://live.metshop.top/huya/30764822
+余小二哦 - 我是一颗小虎牙,https://live.metshop.top/huya/10279885
+宸艺艺 - 成龙 经典系列 走进回忆,https://live.metshop.top/huya/31194377
+狗哥吃火锅 - 火影忍者主线解说,https://live.metshop.top/huya/17269326
+菲菲爱剧,https://live.metshop.top/huya/31254142
+怡怡爱喝奶茶,https://live.metshop.top/huya/31087618
+超能力是放pi - 武魂世界充满了血腥和危险,https://live.metshop.top/huya/11352906
+里昂保护的玛蒂达 - 苏大强想喝手磨咖啡,https://live.metshop.top/huya/21059594
+凌婫婫 - 来找座山雕靠窑了,https://live.metshop.top/huya/31305388
+小虎爱看剧,https://live.metshop.top/huya/31196942
+家里有只小汤圆 - 老李的意大利炮,https://live.metshop.top/huya/28078466
+元元 - 陪哥哥一起看经典动作片,https://live.metshop.top/huya/30080212
 倚天屠龙记,https://live.metshop.top/huya/23734246
 刑事侦缉档案,https://live.metshop.top/huya/29465856
 刘德华电影,https://live.metshop.top/huya/11342424
 创世纪,https://live.metshop.top/huya/29465852
 功夫电影,https://live.metshop.top/huya/11352941
-南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 古天乐电影,https://live.metshop.top/huya/29982675
-周星驰电影,https://live.metshop.top/huya/11342412
 大唐双龙传,https://live.metshop.top/huya/29465850
 大时代,https://live.metshop.top/huya/23865161
-天龙八部,https://live.metshop.top/yy/1351814644
 妙手仁心,https://live.metshop.top/huya/29465853
 宇宙科幻合集,https://live.metshop.top/huya/11342428
 寻秦记,https://live.metshop.top/huya/30080146
@@ -498,29 +622,22 @@ CCTV文化精品,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=b
 战争电影,https://live.metshop.top/huya/21059574
 扫黄先锋,https://live.metshop.top/huya/29465855
 无心法师,https://live.metshop.top/huya/30080233
-末日电影合集,https://live.metshop.top/yy/1354889019
 李连杰电影,https://live.metshop.top/huya/11342390
-林正英电影,https://live.metshop.top/huya/11342421
 枪战电影,https://live.metshop.top/huya/21059579
 楚汉骄雄,https://live.metshop.top/huya/29465854
 武侠电影,https://live.metshop.top/huya/11342427
 沈腾电影,https://live.metshop.top/huya/11601968
 法政先锋,https://live.metshop.top/huya/23863804
 洗冤录,https://live.metshop.top/huya/29465851
-浙江教科影视,http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 狄仁杰电影,https://live.metshop.top/huya/30080229
 玄幻电影,https://live.metshop.top/huya/11342414
 王晶电影,https://live.metshop.top/huya/11602058
 甄子丹电影,https://live.metshop.top/huya/11352935
 电影丧尸片,http://live.metshop.top/huya/21059578?cdn=alicdn
-电影八点档,http://live.metshop.top/huya/880261?cdn=alicdn
-电影刘德华,http://live.metshop.top/huya/11342424?cdn=alicdn
-电影功夫片,http://live.metshop.top/huya/11352941?cdn=alicdn
 电影动作电影,http://live.metshop.top/huya/11602077?cdn=alicdn
 电影周星星,http://live.metshop.top/huya/11336587?cdn=alicdn
 电影喜剧专场,http://live.metshop.top/huya/11602044?cdn=alicdn
 电影嫣然影厅,http://live.metshop.top/huya/11601977?cdn=alicdn
-电影战争片,http://live.metshop.top/huya/21059574?cdn=alicdn
 电影搞笑喜剧,http://live.metshop.top/huya/11342423?cdn=alicdn
 电影梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 电影犯罪片,http://live.metshop.top/huya/11352974?cdn=alicdn
@@ -529,18 +646,57 @@ CCTV文化精品,https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=b
 电影谍战片,http://live.metshop.top/huya/21059587?cdn=alicdn
 电影贺岁,http://live.metshop.top/huya/11601971?cdn=alicdn
 电影高分动作,http://live.metshop.top/huya/11352884?cdn=alicdn
-神雕侠侣,http://live.metshop.top/yy/1351762426
 罪犯电影,https://live.metshop.top/huya/11352962
 西游记2,https://live.metshop.top/huya/29465859
-谍战电影,https://live.metshop.top/huya/21059585
 贺岁电影,https://live.metshop.top/huya/11601986
 野蛮亲家,https://live.metshop.top/huya/23863796
 金庸武侠,https://live.metshop.top/huya/11342435
 金枝欲孽,https://live.metshop.top/huya/29465847
 鉴证实录,https://live.metshop.top/huya/23903183
 陀枪师姐,https://live.metshop.top/huya/29465857
-鹿鼎记,https://live.metshop.top/huya/23650774
 黄渤电影,https://live.metshop.top/huya/11352876
+
+斗鱼,#genre#
+竹叶的熊猫 - 音乐MV点播,https://live.metshop.top/douyu/3870925
+橙記Orange丶 - ─「 橙記 最人气港剧间 」─,https://live.metshop.top/douyu/4549169
+龍組队长天昊 - 幸福的童年治愈一生，不幸的童年用一生治愈,https://live.metshop.top/douyu/1487654
+你是我的真爱吗m - RM轮播&点播,https://live.metshop.top/douyu/4184217
+伊太刀刀 - 【女神金】一起来看剧啦！,https://live.metshop.top/douyu/747764
+baby丶贝贝 - 【贝贝】今日4倍亲密度~升级下牌子呗~,https://live.metshop.top/douyu/431460
+奇兮兮悄陌 - 新治愈篇美食家 点餐美食,https://live.metshop.top/douyu/953193
+蕃薯粥粥煮好了 - 【西关大院】粤语学习,https://live.metshop.top/douyu/11878141
+Poison丶冰冰 - 【冰】平安顺遂~~~,https://live.metshop.top/douyu/74374
+当燕双鹰遇见李元芳 - 【神 剧】的直播间,https://live.metshop.top/douyu/3439096
+蓝翔新三国 - 【蓝翔】弹幕天团,https://live.metshop.top/douyu/5908256
+贾贵队长真男神 - 鼎香楼的故事,https://live.metshop.top/douyu/299854
+飘洋过海来 - 祝大家马年大吉大利,https://live.metshop.top/douyu/9548850
+当幽兰剑遇上链子刀 - 元芳到底看不看,https://live.metshop.top/douyu/6027991
+牛奶味的梦猪猪 - 【超清3】人气港剧天地,https://live.metshop.top/douyu/5261342
+师落 - 家有诤子&nbsp;&nbsp;不败其家,https://live.metshop.top/douyu/6911044
+彼岸心属MADEIN伊藤美优 - 五代第一男solo崔然竣,https://live.metshop.top/douyu/40471
+蓝翔老三国 - 【蓝翔】。,https://live.metshop.top/douyu/7459925
+疯狂尛瀦瀦 - 【超清1】经典港剧天地,https://live.metshop.top/douyu/4290711
+当铁手团遇到光复社 - 【神 剧】,https://live.metshop.top/douyu/5875025
+懒猫是只喵 - 懒猫 美食家 点播,https://live.metshop.top/douyu/260322
+聚聚聚一个月 - 【倍速播放】快乐会加倍！,https://live.metshop.top/douyu/4105989
+白了个痴 - 正常开播，欢迎欢迎,https://live.metshop.top/douyu/319576
+dw151295068 - 神探狄仁杰,https://live.metshop.top/douyu/12655359
+牛叔说电影 - 【牛叔】N分钟带你看完大片,https://live.metshop.top/douyu/2758565
+万事通熊猫 - 范闲：第二部什么时候可以播？,https://live.metshop.top/douyu/7812810
+粤语电影丶 - 【粤语电影】粤电视剧 禁止弹幕报任何剧名,https://live.metshop.top/douyu/1226741
+疯狂小潴潴 - 【超清2】热门港剧天地,https://live.metshop.top/douyu/5522351
+gslaini - 贾队长搞笑抗战情景剧,https://live.metshop.top/douyu/6997954
+Only丶邵氏 - 【经典剧场】经典武侠 动作 老剧你懂的,https://live.metshop.top/douyu/4246519
+火龙果说电影 - 【更新】最全斗牌、麻将剧集解说,https://live.metshop.top/douyu/9559158
+菠萝屋的海绵宝宝 - 大星与海绵方块,https://live.metshop.top/douyu/3949681
+苹果Zei妖 - 【动作】武侠 经典 古装,https://live.metshop.top/douyu/2793084
+米尼影院 - 【米尼影院】经典电视剧,https://live.metshop.top/douyu/7642724
+剧能下饭鹰 - 燕双鹰の下饭专场：我赌你碗里没菜,https://live.metshop.top/douyu/11931032
+狄胖胖与李乖乖 - 狄仁杰:元芳你怎么看,https://live.metshop.top/douyu/12183882
+小毅主播e - （小毅）你的童年我的童年好像不一样,https://live.metshop.top/douyu/11851549
+JhZj丶天明 - 为夫私访记,https://live.metshop.top/douyu/1006179
+萌小鬼 - 【萌小鬼】剧,https://live.metshop.top/douyu/3928
+十七岁的道姑 - 【阿七点歌台】MV 热歌 经典 流行,https://live.metshop.top/douyu/3186217
 
 少儿频道,#genre#
 CCTV14,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -563,3 +719,5 @@ CCTV-14,http://74.91.26.218:82/live/cctv14hd.m3u8
 CCTV-15,http://74.91.26.218:82/live/cctv15hd.m3u8
 CCTV-17,http://74.91.26.218:82/live/cctv17hd.m3u8
 凤凰资讯,http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+
+# 分组,#genre#
