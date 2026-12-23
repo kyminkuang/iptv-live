@@ -31,5 +31,24 @@
       "epg": "http://epg.51zmt.top:8000/e.xml"
     }
   ],
-  "sites": []
+  "sites": [
+    {
+      "key": "zy360",
+      "name": "🎬┃360┃点播",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "haohua",
+      "name": "🎬┃豪华┃点播",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
 }
