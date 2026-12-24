@@ -1035,12 +1035,6 @@ http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA TV（加拿大）
 http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 灰熊 vs 猛龙 - 阿伦
-https://3cf60a13-zbpull3.sdhuahang.net/live/1592451855976244397.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 雄鹿 vs 森林狼 - 开哥
-https://3cf60a13-zbpull3.sdhuahang.net/live/1592501782763534747.flv
-#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 鹈鹕 vs 雷霆 - 甜甜酱
-https://3cf60a13-zbpull3.sdhuahang.net/live/1592547835905117138.flv
 #EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 太阳 vs 步行者 - 威哥
 https://3cf60a13-zbpull3.sdhuahang.net/live/1592591212662464728.flv
 #EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 湖人 vs 掘金 - 冠希
