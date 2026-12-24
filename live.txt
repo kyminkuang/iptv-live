@@ -1,5 +1,7 @@
 # TVBox 综合直播合集（内嵌中文分组，自动整合公开源）
-# 生成时间：2026-12-23 16:10
+# 生成时间：2026-12-24 08:10
+# 分组,#genre#
+
 # 分组,#genre#
 
 央视频道,#genre#
@@ -533,33 +535,8 @@ CCTV14,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0
 CCTV5,http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 
 篮球,#genre#
-NBA 老鹰 vs 活塞,https://3cf60a13-zbpull3.sdhuahang.net/live/1618214566308246867_sd.flv
-NBA 奇才 vs 骑士,https://3cf60a13-zbpull3.sdhuahang.net/live/1621081873424625589_sd.flv
-NBA 凯尔特人 vs 开拓者,https://3cf60a13-zbpull3.sdhuahang.net/live/1621138626260348890_sd.flv
-NBA 篮网 vs 马刺,https://3cf60a13-zbpull3.sdhuahang.net/live/1618338681704367353_sd.flv
-NBA 热火 vs 公牛,https://3cf60a13-zbpull3.sdhuahang.net/live/1618373493251485481_sd.flv
-NBA 尼克斯 vs 爵士,https://3cf60a13-zbpull3.sdhuahang.net/live/1620820194148805295_sd.flv
-NBA 76人 vs 火箭,https://3cf60a13-zbpull3.sdhuahang.net/live/1621197056888636501_sd.flv
-NBA 灰熊 vs 猛龙,https://4d8c61fa-zbpull2.xunwn.com/live/1642083019595201863_sd.flv
-NBA 雄鹿 vs 森林狼,https://4d8c61fa-zbpull2.xunwn.com/live/1630745904385240754_sd.flv
-NBA 鹈鹕 vs 雷霆,https://3cf60a13-zbpull3.sdhuahang.net/live/1618445731342590873_sd.flv
-NBA 太阳 vs 步行者,https://3cf60a13-zbpull3.sdhuahang.net/live/1618477554186778355_sd.flv
-NBA 湖人 vs 掘金,https://3cf60a13-zbpull3.sdhuahang.net/live/1621103434602354338_sd.flv
-NBA 国王 vs 独行侠,https://3cf60a13-zbpull3.sdhuahang.net/live/1618549661666891537_sd.flv
-NBA 快船 vs 勇士,https://3cf60a13-zbpull3.sdhuahang.net/live/1618584334359633929_sd.flv
-NBL 阿德莱德36人 vs 珀斯野猫,https://3cf60a13-zbpull3.sdhuahang.net/live/1618619969490698819_sd.flv
-韩篮甲 釜山宙斯盾 vs 原州东浦新世代,https://3cf60a13-zbpull3.sdhuahang.net/live/1618695344223277453_sd.flv
-韩篮甲 水原KT音速弹 vs 安养赤红火箭,https://3cf60a13-zbpull3.sdhuahang.net/live/1621341022304853575_sd.flv
-CBA 北控 vs 青岛,https://3cf60a13-zbpull3.sdhuahang.net/live/1621381873265209571_sd.flv
-韩篮甲 高阳索诺天枪 vs 蔚山现代太阳神,https://3cf60a13-zbpull3.sdhuahang.net/live/1641604796844536426_sd.flv
-韩篮甲 昌原LG猎隼 vs 大邱石油公社飞马,https://3cf60a13-zbpull3.sdhuahang.net/live/1641644151146093605_sd.flv
-韩篮甲 首尔SK骑士 vs 首尔三星雷电,https://3cf60a13-zbpull3.sdhuahang.net/live/1641738762617614946_sd.flv
-NBL 悉尼国王 vs 伊拉瓦拉老鹰,https://3cf60a13-zbpull3.sdhuahang.net/live/1641776898294384416_sd.flv
-CBA 宁波 vs 江苏,https://4d8c61fa-zbpull2.xunwn.com/live/1641440722939735359_sd.flv
-CBA 上海 vs 山东,https://3cf60a13-zbpull3.sdhuahang.net/live/1641817477361760195_sd.flv
-CBA 深圳 vs 广厦,https://3cf60a13-zbpull3.sdhuahang.net/live/1641852683549615203_sd.flv
-CBA 四川 vs 广州,https://3cf60a13-zbpull3.sdhuahang.net/live/1641891482421651663_sd.flv
-CBA 辽宁 vs 天津,https://3cf60a13-zbpull3.sdhuahang.net/live/1641928040576548562_sd.flv
+NBA TV（美国）,http://23.237.104.106:8080/USA_NBA/index.m3u8
+NBA TV（加拿大）,http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
 
 其他频道,#genre#
 CCTV-1,http://74.91.26.218:82/live/cctv1hd.m3u8
