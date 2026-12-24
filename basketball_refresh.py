@@ -1,41 +1,49 @@
 # -*- coding: utf-8 -*-
-"""篮球分组定时刷新脚本。
+"""篮球分组定时刷新脚本（修正版）。
 
-数据源：tjpanshan 体育站 /prod-api/match/list/new，type=2（篮球）。
-在播判据（收紧版）：
-  1. 排除图文动画流（name=动画 / 域名 namitiyu.com）；
-  2. 未开赛占位剔除（status_up_name=未开赛，或比分 0-0 且开赛时间在未来）；
-  3. 探测必须读到真实媒体字节（FLV 头 / TS sync byte 0x47）；
-     超时、HTTP 错误、空流、非媒体头一律判不可用，不再“不可判定即保留”。
-  4. 抓取为空或网络失败时，保留清单里原有篮球快照，不删除、不写入占位流。
-其余分组与条目原样保留，输出 live.txt / live.m3u。
-
-仅用标准库，便于在 GitHub Actions 中直接运行。
+数据源：说球帝系体育站 /prod-api/match/list/new，type=2 篮球，cid=1 NBA。
+- 接口参数补全 cid / ishot / zhuboType 等，兼容 gzip；
+- 在播判据兼容数字状态码与中文文案；排除图文动画流；
+- 探活：读到真实媒体字节（FLV 头 / TS 0x47）才算可用；超时等不可判定保守保留，
+  仅 404 / 空流 / 非媒体头剔除；
+- 抓取为空或网络失败时保留清单原有篮球快照，不删除、不写占位流。
+其余分组与条目原样保留，输出 live.txt / live.m3u。仅标准库，供 GitHub Actions 运行。
 """
 import collections
 import datetime
+import gzip
 import json
 import os
 import re
-import urllib.request
+import ssl
 import urllib.error
+import urllib.request
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 EPG = "http://epg.51zmt.top:8000/e.xml"
 
-API = "https://jzbv6d9m.tjpanshan.com/prod-api/match/list/new"
+# 主备接口域名（主站不通时轮换）
+API_HOSTS = [
+    "https://sqd3333pp.hefeiyizhu.com",
+    "https://jzbv6d9m.tjpanshan.com",
+]
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-    "Referer": "https://jzbv6d9m.tjpanshan.com/",
-    "Accept": "application/json",
+    "Accept": "application/json, text/plain, */*",
 }
-
 ORDER = ["央视频道", "卫视频道", "地方频道", "电影频道",
          "虎牙", "斗鱼", "少儿频道", "体育频道", "篮球", "其他频道"]
 
-REAL_FLV = re.compile(r"https://[^\s\"']+/live/\d+\.flv")
-ANIM_DOMAIN = "namitiyu.com"
+# 进行中 / 节间：数字码 2,3,4,5,6,7,8,9；中文文案同集
+LIVE_NUM = {2, 3, 4, 5, 6, 7, 8, 9}
+LIVE_CN = {"第一节", "第二节", "第三节", "第四节", "第一节完",
+           "第二节完", "第三节完", "加时", "加时赛"}
+ANIM_DOMAINS = ("namitiyu.com", "nami.com", "widgets-livetracker")
+
+CTX = ssl.create_default_context()
+CTX.check_hostname = False
+CTX.verify_mode = ssl.CERT_NONE
 
 
 def clean_name(n):
@@ -43,7 +51,7 @@ def clean_name(n):
     return re.sub(r"\s+", " ", n)
 
 
-# ---------- 读取现有清单 ----------
+# ---------- 现有清单 ----------
 
 def read_txt(path):
     groups = collections.OrderedDict()
@@ -82,123 +90,100 @@ def read_logo_map(path):
 
 # ---------- 拉取篮球场次 ----------
 
-def http_get(url, timeout=15):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
-
-
-def fetch_basketball():
-    items = []
-    page = 1
-    while True:
-        url = f"{API}?isfanye=1&type=2&pn={page}&ps=20&langtype=zh"
-        try:
-            raw = http_get(url)
-            data = json.loads(raw.decode("utf-8"))
-            dl = (data.get("data") or {}).get("dataList") or []
-        except Exception as e:  # 网络/解析异常：中断翻页，返回已拿到的部分
-            print(f"[warn] 第 {page} 页拉取失败: {e}")
-            break
-        if not dl:
-            break
-        items.extend(dl)
-        if len(dl) < 20:
-            break
-        page += 1
-        if page > 10:
-            break
-    return items
-
-
-def is_not_started(m):
-    """未开赛占位：状态=未开赛，或比分 0-0 且开赛时间在未来。"""
-    if (m.get("status_up_name") or "").strip() == "未开赛":
+def is_live(m):
+    raw = m.get("status_up_name")
+    s = str(raw).strip() if raw is not None else ""
+    if s.isdigit():
+        return int(s) in LIVE_NUM
+    if s in LIVE_CN:
         return True
-    score = (m.get("score") or "").strip()
-    matchtime = (m.get("matchtime") or "").strip()
-    if score in ("", "0-0") and matchtime:
-        try:
-            t = datetime.datetime.strptime(matchtime, "%Y-%m-%d %H:%M:%S")
-            if t > datetime.datetime.now():
-                return True
-        except Exception:
-            pass
     return False
 
 
-def real_streams(m):
-    out = []
-    for v in (m.get("live_urls") or []):
-        u = v.get("url") or ""
-        if v.get("name") == "动画":
-            continue
-        if ANIM_DOMAIN in u:
-            continue
-        if REAL_FLV.search(u) or u.endswith(".m3u8"):
-            out.append(v)
-    return out
+def is_anim(v):
+    u = v.get("url") or ""
+    if (v.get("name") or "").strip() == "动画":
+        return True
+    return any(d in u for d in ANIM_DOMAINS)
 
 
-def probe_stream(u):
-    """探测流是否真实可用。返回 (是否可用, 说明)。
-    只有读到真实媒体字节才判 True；超时/HTTP 错误/空流/非媒体头均判 False。"""
+def http_get(url, timeout=15):
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+        raw = r.read()
+        if r.headers.get("Content-Encoding") == "gzip":
+            raw = gzip.decompress(raw)
+    return raw
+
+
+def fetch_matches():
+    today = datetime.datetime.now().strftime("%Y-%m-%d")
+    for host in API_HOSTS:
+        items = []
+        try:
+            for pn in range(1, 11):
+                url = (f"{host}/prod-api/match/list/new?isfanye=1&type=2&cid=1&ishot=-1"
+                       f"&pn={pn}&ps=20&langtype=zh&starttime={today}"
+                       f"&pid=4&zoneId=Asia/Shanghai&zhuboType=0")
+                raw = http_get(url)
+                dl = (json.loads(raw.decode("utf-8")).get("data") or {}).get("dataList") or []
+                if not dl:
+                    break
+                items.extend(dl)
+                if len(dl) < 20:
+                    break
+            if items:
+                return items
+        except Exception as e:
+            print(f"[warn] {host} 拉取失败: {type(e).__name__} {e}")
+    return []
+
+
+def probe_stream(u, timeout=8):
+    """返回 (是否可用, 说明)。True=媒体头确认；False=剔除；None=不可判定，保守保留。"""
     try:
         req = urllib.request.Request(u, headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=8) as r:
-            body = r.read(4096)
+        with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+            body = r.read(1024)
         if not body:
-            return False, "空流 0B"
+            return False, "空流0B"
         if body[:3] == b"FLV":
             return True, "FLV"
         if body[0] == 0x47:
             return True, "TS"
-        return False, f"非媒体头 {len(body)}B"
+        return False, f"非媒体头{body[:4].hex()}"
     except urllib.error.HTTPError as e:
         return False, f"HTTP {e.code}"
     except Exception as e:
-        return False, f"不可判定 {type(e).__name__}"
+        return None, f"不可判定 {type(e).__name__}"
 
 
 def build_basketball():
-    matches = fetch_basketball()
+    matches = fetch_matches()
     print(f"拉取篮球场次: {len(matches)}")
     groups = []
-    seen = set()
     for m in matches:
-        if is_not_started(m):
-            continue
-        streams = real_streams(m)
-        if not streams:
+        if not is_live(m):
             continue
         home = clean_name(m.get("hteam_name"))
         away = clean_name(m.get("ateam_name"))
-        league = clean_name(m.get("name"))
         if not home or not away:
             continue
-        key = f"{home}-{away}"
-        if key in seen:
-            continue
-        # 主线路：优先高清 standardStream，否则原始 url
-        primary = streams[0]
-        url = primary.get("standardStream") or primary.get("url")
-        ok, note = probe_stream(url)
-        if not ok:
-            # 主线路不可用，尝试同场其他真人流
-            for alt in streams[1:]:
-                u2 = alt.get("standardStream") or alt.get("url")
-                ok2, note2 = probe_stream(u2)
-                if ok2:
-                    url, note = u2, note2
-                    break
-            else:
-                print(f"[skip] {league} {home} vs {away} 全部流不可用: {note}")
+        league = clean_name(m.get("name")) or "NBA"
+        for v in (m.get("live_urls") or []):
+            u = v.get("url") or ""
+            if not u or is_anim(v):
                 continue
-        seen.add(key)
-        logo = m.get("clogo") or m.get("hteam_logo") or ""
-        label = f"{league} {home} vs {away}" if league else f"{home} vs {away}"
-        groups.append({"name": label, "url": url, "logo": logo})
-        print(f"[live] {label}  ({note})")
+            if not (u.endswith(".flv") or u.endswith(".m3u8")):
+                continue
+            ok, note = probe_stream(u)
+            if ok is False:
+                print(f"[剔除] {league} {home} vs {away} {v.get('name')} {note}")
+                continue
+            zhubo = clean_name(v.get("name"))
+            label = f"{league} {home} vs {away}" + (f" - {zhubo}" if zhubo else "")
+            groups.append({"name": label, "url": u, "logo": ""})
+            print(f"[保留] {note} {label}")
     return groups
 
 
@@ -207,25 +192,24 @@ def gidx(g):
 
 
 def _strip_ts(text):
-    """剔除生成时间行，便于内容一致性比较。"""
     return "\n".join(l for l in text.splitlines() if not l.startswith("# 生成时间"))
 
 
 def write_files(groups, basketball):
-    # 回填现有 logo
     logo_map = read_logo_map(os.path.join(OUT, "live.m3u"))
     for glist in groups.values():
         for c in glist:
             if c["url"] in logo_map and not c["logo"]:
                 c["logo"] = logo_map[c["url"]]
 
+    old_bk = groups.get("篮球", [])
     if basketball:
-        groups["篮球"] = basketball
-    elif groups.get("篮球"):
-        # 本次抓取为空/网络失败：保留清单里原有篮球快照，不删除
+        # 保留现有固定基线（NBA TV 等非动态主播流），再并入新抓到的在打场次
+        keep_base = [c for c in old_bk if "NBA TV" in c["name"]]
+        groups["篮球"] = keep_base + basketball
+    elif old_bk:
         print("[warn] 本次未抓到可读篮球场次，保留原有篮球分组")
 
-    # ---- TXT ----
     lines = ["# TVBox 综合直播合集（内嵌中文分组，自动整合公开源）",
              f"# 生成时间：{datetime.datetime.now():%Y-%m-%d %H:%M}",
              "# 分组,#genre#"]
@@ -235,7 +219,6 @@ def write_files(groups, basketball):
             lines.append(f"{c['name']},{c['url']}")
     txt_new = "\n".join(lines) + "\n"
 
-    # ---- M3U ----
     m3u = [f'#EXTM3U x-tvg-url="{EPG}"']
     for g in sorted(groups.keys(), key=gidx):
         for c in groups[g]:
