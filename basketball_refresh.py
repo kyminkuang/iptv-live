@@ -2,10 +2,13 @@
 """篮球分组定时刷新脚本。
 
 数据源：tjpanshan 体育站 /prod-api/match/list/new，type=2（篮球）。
-在播判据：存在真人 FLV 流（排除图文动画、未开赛空流与 404）；
-不依赖站点 status 状态码（实测在播 CBA 为 status=1）。
-探测流真实可用后，重建清单里的独立「篮球」分组；其余分组与条目原样保留，
-输出 live.txt / live.m3u。
+在播判据（收紧版）：
+  1. 排除图文动画流（name=动画 / 域名 namitiyu.com）；
+  2. 未开赛占位剔除（status_up_name=未开赛，或比分 0-0 且开赛时间在未来）；
+  3. 探测必须读到真实媒体字节（FLV 头 / TS sync byte 0x47）；
+     超时、HTTP 错误、空流、非媒体头一律判不可用，不再“不可判定即保留”。
+  4. 抓取为空或网络失败时，保留清单里原有篮球快照，不删除、不写入占位流。
+其余分组与条目原样保留，输出 live.txt / live.m3u。
 
 仅用标准库，便于在 GitHub Actions 中直接运行。
 """
@@ -32,6 +35,7 @@ ORDER = ["央视频道", "卫视频道", "地方频道", "电影频道",
          "虎牙", "斗鱼", "少儿频道", "体育频道", "篮球", "其他频道"]
 
 REAL_FLV = re.compile(r"https://[^\s\"']+/live/\d+\.flv")
+ANIM_DOMAIN = "namitiyu.com"
 
 
 def clean_name(n):
@@ -107,35 +111,53 @@ def fetch_basketball():
     return items
 
 
+def is_not_started(m):
+    """未开赛占位：状态=未开赛，或比分 0-0 且开赛时间在未来。"""
+    if (m.get("status_up_name") or "").strip() == "未开赛":
+        return True
+    score = (m.get("score") or "").strip()
+    matchtime = (m.get("matchtime") or "").strip()
+    if score in ("", "0-0") and matchtime:
+        try:
+            t = datetime.datetime.strptime(matchtime, "%Y-%m-%d %H:%M:%S")
+            if t > datetime.datetime.now():
+                return True
+        except Exception:
+            pass
+    return False
+
+
 def real_streams(m):
     out = []
     for v in (m.get("live_urls") or []):
         u = v.get("url") or ""
         if v.get("name") == "动画":
             continue
-        if REAL_FLV.search(u):
+        if ANIM_DOMAIN in u:
+            continue
+        if REAL_FLV.search(u) or u.endswith(".m3u8"):
             out.append(v)
     return out
 
 
 def probe_stream(u):
-    """探测流是否真实可用。返回 (状态, 说明)。
-    404/空流/非 FLV 判 False；网络异常判 None（不可判定，不剔除）。"""
+    """探测流是否真实可用。返回 (是否可用, 说明)。
+    只有读到真实媒体字节才判 True；超时/HTTP 错误/空流/非媒体头均判 False。"""
     try:
         req = urllib.request.Request(u, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=8) as r:
             body = r.read(4096)
         if not body:
             return False, "空流 0B"
-        # FLV 头: F L V
         if body[:3] == b"FLV":
             return True, "FLV"
-        # 有些 CDN 不返回标准头但有数据，按非空保守纳入
-        return True, f"字节 {len(body)}"
+        if body[0] == 0x47:
+            return True, "TS"
+        return False, f"非媒体头 {len(body)}B"
     except urllib.error.HTTPError as e:
         return False, f"HTTP {e.code}"
     except Exception as e:
-        return None, f"不可判定: {e}"
+        return False, f"不可判定 {type(e).__name__}"
 
 
 def build_basketball():
@@ -144,7 +166,8 @@ def build_basketball():
     groups = []
     seen = set()
     for m in matches:
-        # 以真人 FLV 流是否存在作为在播判据，不再依赖 status 状态码
+        if is_not_started(m):
+            continue
         streams = real_streams(m)
         if not streams:
             continue
@@ -160,12 +183,12 @@ def build_basketball():
         primary = streams[0]
         url = primary.get("standardStream") or primary.get("url")
         ok, note = probe_stream(url)
-        if ok is False:
+        if not ok:
             # 主线路不可用，尝试同场其他真人流
             for alt in streams[1:]:
                 u2 = alt.get("standardStream") or alt.get("url")
                 ok2, note2 = probe_stream(u2)
-                if ok2 is not False:
+                if ok2:
                     url, note = u2, note2
                     break
             else:
@@ -200,7 +223,7 @@ def write_files(groups, basketball):
         groups["篮球"] = basketball
     elif groups.get("篮球"):
         # 本次抓取为空/网络失败：保留清单里原有篮球快照，不删除
-        print("[warn] 本次未抓到篮球场次，保留原有篮球分组")
+        print("[warn] 本次未抓到可读篮球场次，保留原有篮球分组")
 
     # ---- TXT ----
     lines = ["# TVBox 综合直播合集（内嵌中文分组，自动整合公开源）",
