@@ -1,9 +1,11 @@
 name: Refresh Basketball Group
 
 on:
-  # 每 30 分钟刷新一次（UTC 时间）
+  # 北京时间 07:00-12:00 每 30 分钟刷新；cron 按 UTC 计算（北京 = UTC+8），故对应 UTC 23:00 至次日 04:00
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0,30 23 * * *"   # UTC 23:00/23:30 → 北京 07:00/07:30
+    - cron: "0,30 0-3 * * *"  # UTC 00:00-03:30 → 北京 08:00-11:30
+    - cron: "0 4 * * *"       # UTC 04:00 → 北京 12:00
   # 也支持在 Actions 页面手动触发
   workflow_dispatch:
 
