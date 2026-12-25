@@ -1,6 +1,6 @@
 {
   "name": "综合 IPTV 直播合集",
-  "epg": "http://epg.51zmt.top:8000/e.xml",
+  "epg": "http://epg.51zmt.top:800/e.xml",
   "lives": [
     {
       "name": "中文直播合集(M3U)",
@@ -28,7 +28,7 @@
       "type": 0,
       "playerType": 1,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.txt",
-      "epg": "http://epg.51zmt.top:800/e.xml"
+      "epg": "http://epg.51zmt.top:8000/e.xml"
     }
   ],
   "sites": [
