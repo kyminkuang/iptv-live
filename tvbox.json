@@ -28,7 +28,7 @@
       "type": 0,
       "playerType": 1,
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/kyminkuang/iptv-live/main/live.txt",
-      "epg": "http://epg.51zmt.top:8000/e.xml"
+      "epg": "http://epg.51zmt.top:800/e.xml"
     }
   ],
   "sites": [
@@ -82,6 +82,51 @@
       "name": "🎬┃最大┃点播",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "guangsu",
+      "name": "🎬┃光速┃点播",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "feifan",
+      "name": "🎬┃非凡┃点播",
+      "type": 1,
+      "api": "http://api.ffzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "subo",
+      "name": "🎬┃速播┃点播",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "modu",
+      "name": "🎬┃魔都┃点播",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "hongniu",
+      "name": "🎬┃红牛┃点播",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
