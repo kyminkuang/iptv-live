@@ -1,5 +1,5 @@
 # TVBox 综合直播合集（内嵌中文分组，自动整合公开源）
-# 生成时间：2026-12-26 05:05
+# 生成时间：2026-12-26 05:08
 # 分组,#genre#
 
 央视频道,#genre#
@@ -532,13 +532,17 @@ CCTV14,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0
 体育频道,#genre#
 CCTV5,http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 
-日韩体育,#genre#
-J SPORTS 4（日）,https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
-tvN SPORTS（韩）,https://jmp2.uk/stvp-KRBC800015MH
-JTBC高尔夫（韩）,https://jmp2.uk/stvp-KRBD5200002XY
-K-STAR高尔夫（韩）,https://jmp2.uk/stvp-KRBB5000364M
-PGA Tour,https://jmp2.uk/stvp-KRBD3100007WB
-World Billiards,https://jmp2.uk/stvp-KRBC3200011N3
+日韩电视台,#genre#
+NHK総合（日）,https://nhk4.mov3.co/hls/nhk.m3u8
+TBS（日）,https://tbs5.mov3.co/hls/tbs.m3u8
+富士电视台（日）,https://fujitv4.mov3.co/hls/fujitv.m3u8
+日本电视台（日）,https://ntv5.mov3.co/hls/ntv.m3u8
+朝日电视台（日）,https://tvasahi.mov3.co/hls/tvasahi.m3u8
+东京电视台（日）,https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+Arirang TV（韩）,https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
+TV朝鲜（韩）,http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
+TBS首尔（韩）,https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+ABN（韩·庆南）,https://vod2.abn.co.kr/IPHONE/abn.m3u8
 
 篮球,#genre#
 NBA TV（美国）,http://23.237.104.106:8080/USA_NBA/index.m3u8
