@@ -34,7 +34,7 @@ HEADERS = {
     "Accept": "application/json, text/plain, */*",
 }
 ORDER = ["央视频道", "卫视频道", "地方频道", "电影频道",
-         "虎牙", "斗鱼", "少儿频道", "体育频道", "篮球", "其他频道"]
+         "虎牙", "斗鱼", "少儿频道", "体育频道", "日韩体育", "篮球", "其他频道"]
 
 # 进行中 / 节间：数字码 2,3,4,5,6,7,8,9；中文文案同集
 LIVE_NUM = {2, 3, 4, 5, 6, 7, 8, 9}
@@ -46,6 +46,16 @@ ANIM_DOMAINS = ("namitiyu.com", "nami.com", "widgets-livetracker")
 BASKETBALL_BASELINE = [
     {"name": "NBA TV（美国）", "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8", "logo": ""},
     {"name": "NBA TV（加拿大）", "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8", "logo": ""},
+]
+
+# 常驻日韩体育分组：公开可播、分片探活通过的日韩体育/垂直频道，随清单常驻保留
+JP_KR_BASELINE = [
+    {"name": "J SPORTS 4（日）", "url": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8", "logo": ""},
+    {"name": "tvN SPORTS（韩）", "url": "https://jmp2.uk/stvp-KRBC800015MH", "logo": ""},
+    {"name": "JTBC高尔夫（韩）", "url": "https://jmp2.uk/stvp-KRBD5200002XY", "logo": ""},
+    {"name": "K-STAR高尔夫（韩）", "url": "https://jmp2.uk/stvp-KRBB5000364M", "logo": ""},
+    {"name": "PGA Tour", "url": "https://jmp2.uk/stvp-KRBD3100007WB", "logo": ""},
+    {"name": "World Billiards", "url": "https://jmp2.uk/stvp-KRBC3200011N3", "logo": ""},
 ]
 
 CTX = ssl.create_default_context()
@@ -205,6 +215,8 @@ def _strip_ts(text):
 def write_files(groups, basketball):
     # 篮球组 = 常驻基线 + 本次在播场次；无在播时只留基线，旧完场快照不保留
     groups["篮球"] = [dict(b) for b in BASKETBALL_BASELINE] + basketball
+    # 日韩体育组常驻保留（公开探活通过的频道）
+    groups["日韩体育"] = [dict(b) for b in JP_KR_BASELINE]
 
     logo_map = read_logo_map(os.path.join(OUT, "live.m3u"))
     for glist in groups.values():
