@@ -6,7 +6,8 @@
 - 在播判据兼容数字状态码与中文文案；排除图文动画流；
 - 探活：读到真实媒体字节（FLV 头 / TS 0x47）才算可用；超时等不可判定保守保留，
   仅 404 / 空流 / 非媒体头剔除；
-- 抓取为空或网络失败时保留清单原有篮球快照，不删除、不写占位流。
+- 篮球组 = 常驻 NBA TV 基线 + 本次抓到的在播场次；无在播时只保留基线，
+  上一轮完场快照一律清空，不保留旧死流。
 其余分组与条目原样保留，输出 live.txt / live.m3u。仅标准库，供 GitHub Actions 运行。
 """
 import collections
@@ -40,6 +41,12 @@ LIVE_NUM = {2, 3, 4, 5, 6, 7, 8, 9}
 LIVE_CN = {"第一节", "第二节", "第三节", "第四节", "第一节完",
            "第二节完", "第三节完", "加时", "加时赛"}
 ANIM_DOMAINS = ("namitiyu.com", "nami.com", "widgets-livetracker")
+
+# 常驻篮球基线：NBA TV 两条，无论是否抓到在播场次都保留，不随快照清理被删
+BASKETBALL_BASELINE = [
+    {"name": "NBA TV（美国）", "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8", "logo": ""},
+    {"name": "NBA TV（加拿大）", "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8", "logo": ""},
+]
 
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
@@ -196,19 +203,17 @@ def _strip_ts(text):
 
 
 def write_files(groups, basketball):
+    # 篮球组 = 常驻基线 + 本次在播场次；无在播时只留基线，旧完场快照不保留
+    groups["篮球"] = [dict(b) for b in BASKETBALL_BASELINE] + basketball
+
     logo_map = read_logo_map(os.path.join(OUT, "live.m3u"))
     for glist in groups.values():
         for c in glist:
             if c["url"] in logo_map and not c["logo"]:
                 c["logo"] = logo_map[c["url"]]
 
-    old_bk = groups.get("篮球", [])
-    if basketball:
-        # 保留现有固定基线（NBA TV 等非动态主播流），再并入新抓到的在打场次
-        keep_base = [c for c in old_bk if "NBA TV" in c["name"]]
-        groups["篮球"] = keep_base + basketball
-    elif old_bk:
-        print("[warn] 本次未抓到可读篮球场次，保留原有篮球分组")
+    if not basketball:
+        print("[warn] 本次未抓到在播篮球场次，仅保留 NBA TV 基线")
 
     lines = ["# TVBox 综合直播合集（内嵌中文分组，自动整合公开源）",
              f"# 生成时间：{datetime.datetime.now():%Y-%m-%d %H:%M}",
