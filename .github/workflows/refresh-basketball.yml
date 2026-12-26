@@ -1,8 +1,11 @@
 name: Refresh Live Groups
 
 on:
+  push:
+    branches: [main]
+    paths: [basketball_refresh.py, .github/workflows/refresh-basketball.yml]
   schedule:
-    # 全天每 2 小时刷新酷狗颜值（UTC 整点，对应北京时间每 2h 整点）
+    # 全天每 2 小时刷新酷狗分组（UTC 整点，对应北京时间每 2h 整点）
     - cron: "0 */2 * * *"
     # 篮球晚高峰（北京 07:00-12:00）每 30 分钟加刷；UTC 23:00 至次日 04:00
     - cron: "0,30 23 * * *"
@@ -35,7 +38,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add live.txt live.m3u
           if ! git diff --cached --quiet; then
-            git commit -m "chore: 定时刷新篮球/酷狗颜值分组"
+            git commit -m "chore: 定时刷新篮球/酷狗分组"
             git push
           else
             echo "No changes to commit."
