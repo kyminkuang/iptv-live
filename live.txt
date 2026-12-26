@@ -1,5 +1,5 @@
 # TVBox 综合直播合集（内嵌中文分组，自动整合公开源）
-# 生成时间：2026-12-24 03:59
+# 生成时间：2026-12-26 02:47
 # 分组,#genre#
 
 央视频道,#genre#
@@ -535,12 +535,8 @@ CCTV5,http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&
 篮球,#genre#
 NBA TV（美国）,http://23.237.104.106:8080/USA_NBA/index.m3u8
 NBA TV（加拿大）,http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
-NBA 太阳 vs 步行者 - 威哥,https://3cf60a13-zbpull3.sdhuahang.net/live/1592591212662464728.flv
-NBA 湖人 vs 掘金 - 冠希,https://4d8c61fa-zbpull2.xunwn.com/live/1592719608838175644.flv
-NBA 湖人 vs 掘金 - 小鱼,https://4d8c61fa-zbpull2.xunwn.com/live/1592757641462495622.flv
-NBA 国王 vs 独行侠 - 久久,https://3cf60a13-zbpull3.sdhuahang.net/live/1592805459443042494.flv
-NBA 快船 vs 勇士 - 小熊,https://4d8c61fa-zbpull2.xunwn.com/live/1592865308713565216.flv
-NBA 快船 vs 勇士 - 老K,https://4d8c61fa-zbpull2.xunwn.com/live/1593117859526466442.flv
+NBA 森林狼 vs 雷霆 - 老默,https://3cf60a13-zbpull3.sdhuahang.net/live/136527301962432339.flv
+NBA 森林狼 vs 雷霆 - 红豆,https://3cf60a13-zbpull3.sdhuahang.net/live/136571639092966144.flv
 
 其他频道,#genre#
 CCTV-1,http://74.91.26.218:82/live/cctv1hd.m3u8
