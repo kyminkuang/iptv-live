@@ -1,6 +1,8 @@
 name: Refresh Live Groups
 
 on:
+  push:
+    branches: [main]
   schedule:
     # 全天每 2 小时刷新酷狗分组（UTC 整点，对应北京时间每 2h 整点）
     - cron: "0 */2 * * *"
