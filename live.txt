@@ -1,5 +1,5 @@
 # TVBox 综合直播合集（内嵌中文分组，自动整合公开源）
-# 生成时间：2026-12-26 02:47
+# 生成时间：2026-12-26 03:33
 # 分组,#genre#
 
 央视频道,#genre#
@@ -532,11 +532,22 @@ CCTV14,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0
 体育频道,#genre#
 CCTV5,http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
 
+日韩体育,#genre#
+J SPORTS 4（日）,https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+tvN SPORTS（韩）,https://jmp2.uk/stvp-KRBC800015MH
+JTBC高尔夫（韩）,https://jmp2.uk/stvp-KRBD5200002XY
+K-STAR高尔夫（韩）,https://jmp2.uk/stvp-KRBB5000364M
+PGA Tour,https://jmp2.uk/stvp-KRBD3100007WB
+World Billiards,https://jmp2.uk/stvp-KRBC3200011N3
+
 篮球,#genre#
 NBA TV（美国）,http://23.237.104.106:8080/USA_NBA/index.m3u8
 NBA TV（加拿大）,http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
 NBA 森林狼 vs 雷霆 - 老默,https://3cf60a13-zbpull3.sdhuahang.net/live/136527301962432339.flv
 NBA 森林狼 vs 雷霆 - 红豆,https://3cf60a13-zbpull3.sdhuahang.net/live/136571639092966144.flv
+NBA 勇士 vs 掘金 - 冠希,https://4d8c61fa-zbpull2.xunwn.com/live/136695550925097685.flv
+NBA 勇士 vs 掘金 - 小鱼,https://4d8c61fa-zbpull2.xunwn.com/live/136737275773497726.flv
+NBA 勇士 vs 掘金 - 老K,https://4d8c61fa-zbpull2.xunwn.com/live/136782570818920146.flv
 
 其他频道,#genre#
 CCTV-1,http://74.91.26.218:82/live/cctv1hd.m3u8

@@ -1031,6 +1031,18 @@ https://live.metshop.top/douyu/3186217
 http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="体育频道" ,CCTV5
 http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-logo="" group-title="日韩体育" ,J SPORTS 4（日）
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="日韩体育" ,tvN SPORTS（韩）
+https://jmp2.uk/stvp-KRBC800015MH
+#EXTINF:-1 tvg-logo="" group-title="日韩体育" ,JTBC高尔夫（韩）
+https://jmp2.uk/stvp-KRBD5200002XY
+#EXTINF:-1 tvg-logo="" group-title="日韩体育" ,K-STAR高尔夫（韩）
+https://jmp2.uk/stvp-KRBB5000364M
+#EXTINF:-1 tvg-logo="" group-title="日韩体育" ,PGA Tour
+https://jmp2.uk/stvp-KRBD3100007WB
+#EXTINF:-1 tvg-logo="" group-title="日韩体育" ,World Billiards
+https://jmp2.uk/stvp-KRBC3200011N3
 #EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA TV（美国）
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA TV（加拿大）
@@ -1039,6 +1051,12 @@ http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
 https://3cf60a13-zbpull3.sdhuahang.net/live/136527301962432339.flv
 #EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 森林狼 vs 雷霆 - 红豆
 https://3cf60a13-zbpull3.sdhuahang.net/live/136571639092966144.flv
+#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 勇士 vs 掘金 - 冠希
+https://4d8c61fa-zbpull2.xunwn.com/live/136695550925097685.flv
+#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 勇士 vs 掘金 - 小鱼
+https://4d8c61fa-zbpull2.xunwn.com/live/136737275773497726.flv
+#EXTINF:-1 tvg-logo="" group-title="篮球" ,NBA 勇士 vs 掘金 - 老K
+https://4d8c61fa-zbpull2.xunwn.com/live/136782570818920146.flv
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="其他频道" ,CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-logo="" group-title="其他频道" ,CCTV-2
