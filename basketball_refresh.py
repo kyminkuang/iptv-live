@@ -67,6 +67,8 @@ JP_KR_BASELINE = [
     {"name": "TV朝鲜（韩）", "url": "http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8", "logo": "", "referer": "http://broadcast.tvchosun.com/onair/on.cstv"},
     {"name": "TBS首尔（韩）", "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8", "logo": "", "referer": ""},
     {"name": "ABN（韩·庆南）", "url": "https://vod2.abn.co.kr/IPHONE/abn.m3u8", "logo": "", "referer": ""},
+    {"name": "济州MBC（韩·地方台）", "url": "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8", "logo": "", "referer": ""},
+    {"name": "BTN 佛教放送（韩）", "url": "https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8", "logo": "", "referer": ""},
 ]
 
 CTX = ssl.create_default_context()
