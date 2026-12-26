@@ -1,6 +1,12 @@
 name: Refresh Basketball Group
 
 on:
+  # 临时：响应工作流/脚本改动的 push，用于无登录态手动触发一次；跑完即还原为 schedule + workflow_dispatch
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh-basketball.yml"
+      - "basketball_refresh.py"
   # 北京时间 07:00-12:00 每 30 分钟刷新；cron 按 UTC 计算（北京 = UTC+8），故对应 UTC 23:00 至次日 04:00
   schedule:
     - cron: "0,30 23 * * *"   # UTC 23:00/23:30 → 北京 07:00/07:30
