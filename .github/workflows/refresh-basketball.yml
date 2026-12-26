@@ -8,6 +8,12 @@ on:
     - cron: "0 4 * * *"       # UTC 04:00 → 北京 12:00
   # 也支持在 Actions 页面手动触发
   workflow_dispatch:
+  # 临时：脚本/yml 变更时触发一次重建清单，完成后移除
+  push:
+    branches: [main]
+    paths:
+      - basketball_refresh.py
+      - .github/workflows/refresh-basketball.yml
 
 permissions:
   contents: write
