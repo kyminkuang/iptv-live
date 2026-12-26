@@ -34,7 +34,7 @@ HEADERS = {
     "Accept": "application/json, text/plain, */*",
 }
 ORDER = ["央视频道", "卫视频道", "地方频道", "电影频道",
-         "虎牙", "斗鱼", "少儿频道", "体育频道", "日韩体育", "篮球", "其他频道"]
+         "虎牙", "斗鱼", "少儿频道", "体育频道", "日韩电视台", "篮球", "其他频道"]
 
 # 进行中 / 节间：数字码 2,3,4,5,6,7,8,9；中文文案同集
 LIVE_NUM = {2, 3, 4, 5, 6, 7, 8, 9}
@@ -48,14 +48,21 @@ BASKETBALL_BASELINE = [
     {"name": "NBA TV（加拿大）", "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8", "logo": ""},
 ]
 
-# 常驻日韩体育分组：公开可播、分片探活通过的日韩体育/垂直频道，随清单常驻保留
+# 常驻日韩电视台分组：公开可播、分片探活通过的日本/韩国综合电视台，随清单常驻保留
+# referer 为播放器发起请求时需带的 Referer 头（mov3 镜像 / TV朝鲜需要），空串表示不需要
 JP_KR_BASELINE = [
-    {"name": "J SPORTS 4（日）", "url": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8", "logo": ""},
-    {"name": "tvN SPORTS（韩）", "url": "https://jmp2.uk/stvp-KRBC800015MH", "logo": ""},
-    {"name": "JTBC高尔夫（韩）", "url": "https://jmp2.uk/stvp-KRBD5200002XY", "logo": ""},
-    {"name": "K-STAR高尔夫（韩）", "url": "https://jmp2.uk/stvp-KRBB5000364M", "logo": ""},
-    {"name": "PGA Tour", "url": "https://jmp2.uk/stvp-KRBD3100007WB", "logo": ""},
-    {"name": "World Billiards", "url": "https://jmp2.uk/stvp-KRBC3200011N3", "logo": ""},
+    # 日本（mov3 镜像，需 Referer）
+    {"name": "NHK総合（日）", "url": "https://nhk4.mov3.co/hls/nhk.m3u8", "logo": "", "referer": "https://mov3.co/"},
+    {"name": "TBS（日）", "url": "https://tbs5.mov3.co/hls/tbs.m3u8", "logo": "", "referer": "https://mov3.co/"},
+    {"name": "富士电视台（日）", "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8", "logo": "", "referer": "https://mov3.co/"},
+    {"name": "日本电视台（日）", "url": "https://ntv5.mov3.co/hls/ntv.m3u8", "logo": "", "referer": "https://mov3.co/"},
+    {"name": "朝日电视台（日）", "url": "https://tvasahi.mov3.co/hls/tvasahi.m3u8", "logo": "", "referer": "https://mov3.co/"},
+    {"name": "东京电视台（日）", "url": "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8", "logo": "", "referer": "https://mov3.co/"},
+    # 韩国
+    {"name": "Arirang TV（韩）", "url": "https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8", "logo": "", "referer": ""},
+    {"name": "TV朝鲜（韩）", "url": "http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8", "logo": "", "referer": "http://broadcast.tvchosun.com/onair/on.cstv"},
+    {"name": "TBS首尔（韩）", "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8", "logo": "", "referer": ""},
+    {"name": "ABN（韩·庆南）", "url": "https://vod2.abn.co.kr/IPHONE/abn.m3u8", "logo": "", "referer": ""},
 ]
 
 CTX = ssl.create_default_context()
@@ -215,14 +222,16 @@ def _strip_ts(text):
 def write_files(groups, basketball):
     # 篮球组 = 常驻基线 + 本次在播场次；无在播时只留基线，旧完场快照不保留
     groups["篮球"] = [dict(b) for b in BASKETBALL_BASELINE] + basketball
-    # 日韩体育组常驻保留（公开探活通过的频道）
-    groups["日韩体育"] = [dict(b) for b in JP_KR_BASELINE]
+    # 日韩电视台组常驻保留（公开探活通过的综合台）；清理旧版"日韩体育"分组
+    groups.pop("日韩体育", None)
+    groups["日韩电视台"] = [dict(b) for b in JP_KR_BASELINE]
 
     logo_map = read_logo_map(os.path.join(OUT, "live.m3u"))
     for glist in groups.values():
         for c in glist:
             if c["url"] in logo_map and not c["logo"]:
                 c["logo"] = logo_map[c["url"]]
+            c.setdefault("referer", "")
 
     if not basketball:
         print("[warn] 本次未抓到在播篮球场次，仅保留 NBA TV 基线")
@@ -239,7 +248,9 @@ def write_files(groups, basketball):
     m3u = [f'#EXTM3U x-tvg-url="{EPG}"']
     for g in sorted(groups.keys(), key=gidx):
         for c in groups[g]:
-            m3u.append(f'#EXTINF:-1 tvg-logo="{c["logo"] or ""}" group-title="{g}" ,{c["name"]}')
+            ref = c.get("referer", "")
+            ref_attr = f' http-referrer="{ref}"' if ref else ""
+            m3u.append(f'#EXTINF:-1 tvg-logo="{c["logo"] or ""}" group-title="{g}"{ref_attr} ,{c["name"]}')
             m3u.append(c["url"])
     m3u_new = "\n".join(m3u) + "\n"
 
