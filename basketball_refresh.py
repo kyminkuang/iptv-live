@@ -1,14 +1,15 @@
 # -*- coding: utf-8 -*-
-"""篮球分组定时刷新脚本（修正版）。
+"""直播清单定时刷新脚本。
 
-数据源：说球帝系体育站 /prod-api/match/list/new，type=2 篮球，cid=1 NBA。
-- 接口参数补全 cid / ishot / zhuboType 等，兼容 gzip；
-- 在播判据兼容数字状态码与中文文案；排除图文动画流；
-- 探活：读到真实媒体字节（FLV 头 / TS 0x47）才算可用；超时等不可判定保守保留，
-  仅 404 / 空流 / 非媒体头剔除；
-- 篮球组 = 常驻 NBA TV 基线 + 本次抓到的在播场次；无在播时只保留基线，
-  上一轮完场快照一律清空，不保留旧死流。
-其余分组与条目原样保留，输出 live.txt / live.m3u。仅标准库，供 GitHub Actions 运行。
+分组：
+- 篮球：说球帝系体育站 /prod-api/match/list/new，type=2 篮球，cid=1 NBA。
+  接口参数补全 cid / ishot / zhuboType 等，兼容 gzip；在播判据兼容数字状态码与
+  中文文案，排除图文动画流；篮球组 = 常驻 NBA TV 基线 + 本次在播场次，无在播只留基线。
+- 酷狗颜值：繁星颜值分类在线房按实时观看人数降序取 TOP 200；列表/流地址接口匿名
+  可用，流为短时签名 FLV，每次刷新重新取最新签名流，下播/无流房间自然剔除。
+探活：读到真实媒体字节（FLV 头 / TS 0x47）才算可用；超时等不可判定保守保留，
+仅 404 / 空流 / 非媒体头剔除。其余分组与条目原样保留，输出 live.txt / live.m3u。
+仅标准库，供 GitHub Actions 运行。
 """
 import collections
 import datetime
@@ -17,8 +18,11 @@ import json
 import os
 import re
 import ssl
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 EPG = "http://epg.51zmt.top:8000/e.xml"
@@ -34,7 +38,7 @@ HEADERS = {
     "Accept": "application/json, text/plain, */*",
 }
 ORDER = ["央视频道", "卫视频道", "地方频道", "电影频道",
-         "虎牙", "斗鱼", "少儿频道", "体育频道", "日韩电视台", "篮球", "其他频道"]
+         "虎牙", "斗鱼", "酷狗颜值", "少儿频道", "体育频道", "日韩电视台", "篮球", "其他频道"]
 
 # 进行中 / 节间：数字码 2,3,4,5,6,7,8,9；中文文案同集
 LIVE_NUM = {2, 3, 4, 5, 6, 7, 8, 9}
@@ -68,6 +72,15 @@ JP_KR_BASELINE = [
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
+
+# 酷狗繁星「颜值」分组：全站在线房按实时观看人数降序取 TOP N，定时刷新。
+# 列表接口匿名可用；流地址由 streamaddr 接口按房间号签发（FLV，短时签名），
+# 每次刷新重新取最新签名流，下播/无流的房间自然剔除。
+KUGOU_CID = "1009"
+KUGOU_TOP = 200
+KUGOU_DEVICE = "f5cca2321cc84147e51e099fd325a998"
+KUGOU_LIST_HOST = "https://fx1.service.kugou.com/mfanxing-home/h5/cdn/room/index/list_v4"
+KUGOU_STREAM_HOST = "https://fx1.service.kugou.com/video/pc/live/pull/mutiline/streamaddr"
 
 
 def clean_name(n):
@@ -215,16 +228,126 @@ def gidx(g):
     return ORDER.index(g) if g in ORDER else 99
 
 
+# ---------- 酷狗繁星颜值 ----------
+
+def kugou_get(url, timeout=15):
+    headers = {"User-Agent": HEADERS["User-Agent"], "Referer": "https://fanxing.kugou.com/"}
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+        raw = r.read()
+        if r.headers.get("Content-Encoding") == "gzip":
+            raw = gzip.decompress(raw)
+    return raw
+
+
+def kugou_list_page(page):
+    q = {"pid": 0, "kugouId": 0, "doubleLiveFirst": 1, "sysVersion": 0,
+         "platform": 7, "device": KUGOU_DEVICE, "channel": 0, "version": 99999,
+         "longitude": 0, "latitude": 0, "appid": 1010, "liveTypeFilter": 0,
+         "isNew": 0, "entranceType": 0, "uiMode": 0, "page": page,
+         "cid": KUGOU_CID, "_": int(time.time() * 1000)}
+    url = KUGOU_LIST_HOST + "?" + urllib.parse.urlencode(q)
+    j = json.loads(kugou_get(url).decode("utf-8"))
+    return j.get("code"), j.get("data") or {}
+
+
+def fetch_kugou_rooms():
+    rooms = []
+    for page in range(1, 31):
+        try:
+            code, data = kugou_list_page(page)
+        except Exception as e:
+            print(f"[warn] 酷狗列表第{page}页失败: {type(e).__name__} {e}")
+            break
+        if code != 0:
+            break
+        for it in (data.get("list") or []):
+            d = it.get("data") or {}
+            try:
+                viewer = int(d.get("getViewerNum") or 0)
+            except (TypeError, ValueError):
+                viewer = 0
+            rooms.append({
+                "roomId": d.get("roomId"),
+                "kugouId": d.get("kugouId") or d.get("userId"),
+                "nickName": clean_name(d.get("nickName")),
+                "viewer": viewer,
+                "logo": d.get("imgPath") or "",
+            })
+        if not data.get("hasNextPage"):
+            break
+        time.sleep(0.3)
+    # 去重：同一主播（kugouId/roomId）保留观看数最高的一条
+    seen = {}
+    for r in rooms:
+        key = r["kugouId"] or r["roomId"]
+        if key not in seen or r["viewer"] > seen[key]["viewer"]:
+            seen[key] = r
+    rooms = sorted(seen.values(), key=lambda x: x["viewer"], reverse=True)
+    return rooms[:KUGOU_TOP]
+
+
+def kugou_stream(room_id):
+    q = {"std_rid": room_id, "std_plat": 7, "std_imei": KUGOU_DEVICE, "std_kid": 0,
+         "streamType": "1-2-4-5-8", "ua": "fx-flash", "targetLiveTypes": "1-5-6",
+         "version": 1000, "supportEncryptMode": 1, "appid": 1010,
+         "_": int(time.time() * 1000)}
+    url = KUGOU_STREAM_HOST + "?" + urllib.parse.urlencode(q)
+    j = json.loads(kugou_get(url).decode("utf-8"))
+    if j.get("code") != 0:
+        return None, j.get("msg")
+    for ln in (j.get("data") or {}).get("lines") or []:
+        for prof in ln.get("streamProfiles") or []:
+            flv = prof.get("httpsFlv") or prof.get("flv") or []
+            if flv:
+                return flv[0], "ok"
+    return None, "无流"
+
+
+def _kugou_work(r):
+    try:
+        url, note = kugou_stream(r["roomId"])
+        if not url:
+            return {**r, "url": "", "ok": None, "note": note}
+        ok, pnote = probe_stream(url)
+        return {**r, "url": url, "ok": ok, "note": pnote}
+    except Exception as e:
+        return {**r, "url": "", "ok": None, "note": f"异常 {type(e).__name__}"}
+
+
+def build_kugou():
+    rooms = fetch_kugou_rooms()
+    print(f"拉取酷狗颜值房间(候选): {len(rooms)}")
+    results = []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futs = [ex.submit(_kugou_work, r) for r in rooms]
+        for f in as_completed(futs):
+            results.append(f.result())
+    results.sort(key=lambda x: x["viewer"], reverse=True)
+    groups = []
+    for r in results:
+        if r["ok"] is True:
+            groups.append({"name": r["nickName"], "url": r["url"], "logo": r["logo"]})
+        elif r["ok"] is False:
+            print(f"[剔除] 酷狗 {r['nickName']} {r['note']}")
+        else:
+            print(f"[存疑] 酷狗 {r['nickName']} {r['note']}")
+    print(f"酷狗颜值保留: {len(groups)}")
+    return groups
+
+
 def _strip_ts(text):
     return "\n".join(l for l in text.splitlines() if not l.startswith("# 生成时间"))
 
 
-def write_files(groups, basketball):
+def write_files(groups, basketball, kugou):
     # 篮球组 = 常驻基线 + 本次在播场次；无在播时只留基线，旧完场快照不保留
     groups["篮球"] = [dict(b) for b in BASKETBALL_BASELINE] + basketball
     # 日韩电视台组常驻保留（公开探活通过的综合台）；清理旧版"日韩体育"分组
     groups.pop("日韩体育", None)
     groups["日韩电视台"] = [dict(b) for b in JP_KR_BASELINE]
+    # 酷狗颜值：本次抓到的在线 TOP N；无候选时清空，旧快照不保留
+    groups["酷狗颜值"] = kugou
 
     logo_map = read_logo_map(os.path.join(OUT, "live.m3u"))
     for glist in groups.values():
@@ -269,13 +392,15 @@ def write_files(groups, basketball):
         f.write(m3u_new)
 
     total = sum(len(v) for v in groups.values())
-    print(f"刷新完成，总条目: {total}，篮球分组: {len(groups.get('篮球', []))}")
+    print(f"刷新完成，总条目: {total}，篮球分组: {len(groups.get('篮球', []))}，"
+          f"酷狗颜值: {len(groups.get('酷狗颜值', []))}")
 
 
 def main():
     groups = read_txt(os.path.join(OUT, "live.txt"))
     basketball = build_basketball()
-    write_files(groups, basketball)
+    kugou = build_kugou()
+    write_files(groups, basketball, kugou)
 
 
 if __name__ == "__main__":
