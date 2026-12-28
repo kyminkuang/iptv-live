@@ -1,45 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
 #EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视频道" ,CCTV1
-https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" group-title="央视频道" ,CCTV2
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" group-title="央视频道" ,CCTV3
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv3_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" group-title="央视频道" ,CCTV4
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="央视频道" ,CCTV5
-https://ldcctvwbcdali.v.myalicdn.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="央视频道" ,CCTV5+
-https://ldcctvwbcdali.v.myalicdn.com/ldcctvwbcd/cdrmldcctv5plus_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" group-title="央视频道" ,CCTV6
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png" group-title="央视频道" ,CCTV7
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/CCTV8.png" group-title="央视频道" ,CCTV8
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" group-title="央视频道" ,CCTV9
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv9_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png" group-title="央视频道" ,CCTV10
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png" group-title="央视频道" ,CCTV11
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/CCTV12.png" group-title="央视频道" ,CCTV12
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/CCTV13.png" group-title="央视频道" ,CCTV13
-https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png" group-title="央视频道" ,CCTV14
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv14_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png" group-title="央视频道" ,CCTV15
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png" group-title="央视频道" ,CCTV16
-https://ldcctvwbcdali.v.myalicdn.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="央视频道" ,CCTV17
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="央视频道" ,CCTV4欧洲
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctveurope_1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="央视频道" ,CCTV4美洲
-https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctvamerica_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视频道" ,CCTV1
 http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" group-title="央视频道" ,CCTV1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -1245,416 +1205,430 @@ https://live.metshop.top/douyu/1006179
 https://live.metshop.top/douyu/3928
 #EXTINF:-1 tvg-logo="" group-title="斗鱼" ,十七岁的道姑 - 【阿七点歌台】MV 热歌 经典 流行
 https://live.metshop.top/douyu/3186217
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/20964d34222c67d0aef1ca568bd8161b.jpg" group-title="酷狗颜值" ,涉外北北同學
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1730935061.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438735058&txSecret=4c897e369b280841b995a6f410431653&txTime=6B32A80F&token=0-4624270-0-1010-7-1000-6b31ff4f-67e2c2835ff0805764b15c168772a956
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/31f3c8383b22bd28214db127434d97ab.jpg" group-title="酷狗颜值" ,Yuki苏云
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1341585892.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438735099&txSecret=fbc71c63fe959e44a5050a8f8c72796d&txTime=6B32A80F&token=0-2656409-0-1010-7-1000-6b31ff4f-f9accdcdba5f061e64ceac00843bb74b
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ca0fcdeadefaac49cd0e853d76b2e2e3.jpg" group-title="酷狗颜值" ,YL婷婷呀
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1181060925.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438735107&txSecret=0ea58ef1124498486210f8bda9d6a0a2&txTime=6B32A80F&token=0-4969570-0-1010-7-1000-6b31ff4f-5d6b5df9695bc0c398a3bbfd87dd81a9
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/20b6b5b024abdd25ba1f4cbe19340fcb.jpg" group-title="酷狗颜值" ,是小佩奇哇i
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2022295019.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438735145&txSecret=b72565868814e4cf6408c8236191e84b&txTime=6B32A80F&token=0-6906474-0-1010-7-1000-6b31ff4f-e43f6623176ff47d7052a758fc91614e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c077affffcd9596670e4bb67ca6ec721.jpg" group-title="酷狗颜值" ,招财柒朵出宝房
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1355235318.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438735146&txSecret=3de4f6a25bbfc207cd760487d8ef3067&txTime=6B32A80F&token=0-2710651-0-1010-7-1000-6b31ff4f-3654b87992ffc7187af98d78c71bd425
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a512dce9562b3ec2f7a76e5db1e1df6f.jpg" group-title="酷狗颜值" ,冥昱yiran
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1930544894.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438735060&txSecret=1c47903690a19d04235aaca0610a1e2b&txTime=6B32A80F&token=0-5923103-0-1010-7-1000-6b31ff4f-c839d8ebc13fa7ba1cb0c651723abe9e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/dadf1746866fcaa5156a306a828d01c4.jpg" group-title="酷狗颜值" ,Top恬柚
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_54720142.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438735068&txSecret=7d9dc105fd47f011a0ba8ccb923723f3&txTime=6B32A80F&token=0-3147274-0-1010-7-1000-6b31ff4f-b1867cf1484bffac31eab76c8722ca13
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/eb8635d8b9af78e91facca8a7c1b11ea.jpg" group-title="酷狗颜值" ,小盈我就这样
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2147133310.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438735060&txSecret=b7306167157c4adb6006dabede0c1cb0&txTime=6B32A80F&token=0-50372754-0-1010-7-1000-6b31ff4f-dcf9453cc8c6069d4e221c5036394380
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8d9b3645378f6c49de198cf843a380ec.jpg" group-title="酷狗颜值" ,恋心i草儿321
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_327495910.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736321&txSecret=828d3eb863fab04ea91b6bf55bf284ef&txTime=6B32A810&token=0-1519026-0-1010-7-1000-6b31ff50-9a87ce6c99252efd1413e1658d2b2535
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7f9e174dbdaf049cd5f04dde9f338f7f.jpg" group-title="酷狗颜值" ,歌手邓苹果
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_334367391.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736722&txSecret=d644a2e82e61c983b091010c2c559721&txTime=6B32A810&token=0-1309814-0-1010-7-1000-6b31ff50-75c416a2b32a13cc3cc52284f6605e28
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b1e52375447627a06a7d57378fc814fd.jpg" group-title="酷狗颜值" ,茶茶不喝茶o
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_175361887.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736760&txSecret=36f977b9d13562231d9b8ef0114454a0&txTime=6B32A810&token=0-50797686-0-1010-7-1000-6b31ff50-ba2ff58e7fe9efbdb860719cd2074516
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bd33751b6e62e50ff94c5c1e6b947bba.jpg" group-title="酷狗颜值" ,亦可可c
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1729280043.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736729&txSecret=d478baf9ebc63aa1d8d7d40655088bde&txTime=6B32A810&token=0-4690535-0-1010-7-1000-6b31ff50-4632a9a365199d3cc5b81877f5839038
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/793530ab572d6e5163ad7fe5b576111d.jpg" group-title="酷狗颜值" ,林静儿用心唱
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_26808050.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736772&txSecret=75c9dda2420e89a62bd1f659bd9d6376&txTime=6B32A810&token=0-1034149-0-1010-7-1000-6b31ff50-b24dbceca629c88301f04ba02ab810d3
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ef2fdd232d468b96694b50a93c6e252e.jpg" group-title="酷狗颜值" ,王小妹
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1205966976.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736775&txSecret=c1622a460537b43c1c8860bae0c26ff6&txTime=6B32A810&token=0-1526459-0-1010-7-1000-6b31ff50-a5fd41fdc54450adac8ac4212c23e55c
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5820772c6a5f24aad1ba946e927eb060.jpg" group-title="酷狗颜值" ,清粥唱甜歌
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1303493362.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736777&txSecret=d8e1398b8c1f798cb0b1e11656b7322f&txTime=6B32A810&token=0-2457549-0-1010-7-1000-6b31ff50-880748145731f8c8cd8a970b4cdb07b3
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c090ae77d8ed8bd24b647b29edc5ccf4.jpg" group-title="酷狗颜值" ,书明月
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_253222888.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736763&txSecret=ec1292ce317c625ee99addad0c74201f&txTime=6B32A810&token=0-5730952-0-1010-7-1000-6b31ff50-3de613f9976cee6b9c005d9682b026f5
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b45b647898c3980204dc83b9acc1b7d9.jpg" group-title="酷狗颜值" ,苏怡y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_306038838.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460265460&txSecret=487ed16879e1a627bec1ae5568a0d4c5&txTime=6B32FC29&token=0-3027076-0-1010-7-1000-6b325369-21608032317d7baed386e440d36cbadb
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a9395e5b694f52092dab081da3a2b13d.jpg" group-title="酷狗颜值" ,小佳
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_56596980.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460265450&txSecret=da4ab866a46fd617a2a8ddbc902f3b24&txTime=6B32FC29&token=0-1036128-0-1010-7-1000-6b325369-8e916fd6f6f468017fbdafa1f2e2ba3e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7de22a0667c6fb9011dd5550269f70ed.jpg" group-title="酷狗颜值" ,龚雨若
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1583371.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460265452&txSecret=3309aedb62a9d4b379fd28f75c35507d&txTime=6B32FC29&token=0-1013453-0-1010-7-1000-6b325369-88d4c7dbd6da32717b891b9e23d95dbb
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c2dbc6a76514079445092640147b51f6.jpg" group-title="酷狗颜值" ,龙玥颖
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1191069035.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438736997&txSecret=556876add306898c73deaff825c550b9&txTime=6B32A810&token=0-2794649-0-1010-7-1000-6b31ff50-faf3eb85e4e115b0070e02217de49d65
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4e86d988c4243ba563f3ca2d637e371f.jpg" group-title="酷狗颜值" ,莉儿77777
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1277621831.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438737411&txSecret=66d87e72ffee4c150f42ca0419261be1&txTime=6B32A811&token=0-4143585-0-1010-7-1000-6b31ff51-1e8ddd298f8fc9fb159c2badcd701a84
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e966ac24fe0a261e3ca7580e827a50a8.jpg" group-title="酷狗颜值" ,Smile萌宝兒
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1116847297.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438737465&txSecret=1935edf4484193a2bf34fa9dc747cafe&txTime=6B32A811&token=0-1412431-0-1010-7-1000-6b31ff51-605f2ce2534d78d2e4343294d4f3bb7d
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/462111166f11fa1a3909e03e16d2decb.jpg" group-title="酷狗颜值" ,亦非
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_358319309.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438737756&txSecret=a2c60edff39327b9ad6ca07576e2db57&txTime=6B32A811&token=0-1352537-0-1010-7-1000-6b31ff51-2d6e15f15044d4f68420d32e8a237927
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1191069035.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460265453&txSecret=8cb92a40c39ce1a474bdf72fb31b1bf8&txTime=6B32FC29&token=0-2794649-0-1010-7-1000-6b325369-e6af761031bc693c81670ca3889814a8
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c14ca4e9ca614e1fe8f5e37d133880eb.jpg" group-title="酷狗颜值" ,可清qq
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2307499069.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460265461&txSecret=2654e14c97aedfec3cca5108a817848c&txTime=6B32FC29&token=0-50824013-0-1010-7-1000-6b325369-e86c3393ed9fbab56d5ca4e594a2280c
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/09756628038858a06049555223f48463.jpg" group-title="酷狗颜值" ,恩宠
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_128727792.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460265489&txSecret=b3ec3958e3415888e1683a22e238b65a&txTime=6B32FC29&token=0-1061434-0-1010-7-1000-6b325369-89fbb0c30ec634e62db870942ce5022c
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/533a1346012d9d1c9bdbb54ee1a8d2da.jpg" group-title="酷狗颜值" ,小灰灰
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_201728579.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460265450&txSecret=1381265d6841b1dcbf1ebb8ddb863092&txTime=6B32FC29&token=0-1528949-0-1010-7-1000-6b325369-1905e2dd6baabbb2483a8fe3205a9737
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/37d248c081d27ede20d40e4e2441e2e5.jpg" group-title="酷狗颜值" ,歌手醒醒
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_370115449.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460265534&txSecret=9373ce561d36ed713a73892d566c6c68&txTime=6B32FC29&token=0-1368176-0-1010-7-1000-6b325369-d1be9fc549a83fb8cdab870c13ead33d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/425ceb0869cc8b885921a4c4c5aa0763.jpg" group-title="酷狗颜值" ,甜蜜且乖J
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1748624355.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460266884&txSecret=96af4374f6090e5eca7005df7fa49a7a&txTime=6B32FC2A&token=0-4814927-0-1010-7-1000-6b32536a-2058d74c3889855578783b2f0d3b6543
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7cda52c918801ee347b1e338a8298fb3.jpg" group-title="酷狗颜值" ,奶酪小样
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1316504965.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460267021&txSecret=02ade05de2c802ddc2b57d39242ce8cf&txTime=6B32FC2B&token=0-5241637-0-1010-7-1000-6b32536b-e47e02ad15ac4155574245d9de5123af
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/15605d68922f6feca7d92c05c84b383b.jpg" group-title="酷狗颜值" ,井瑶儿hm
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_313486363_low_avc.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438737791&txSecret=2b1909d583e6ac7ed716e5c538aca426&txTime=6B32A811&token=0-5239589-0-1010-7-1000-6b31ff51-c7d75d8ec865410887f6d09485f4ec3b
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/16fa07caab97166a2958c4705eeb1c2e.jpg" group-title="酷狗颜值" ,AR笑唯
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_382732347_low_avc.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438737833&txSecret=53f34c3eee634f03ceba9b51d60119e9&txTime=6B32A811&token=0-1382695-0-1010-7-1000-6b31ff51-41d3227005e283888a6ea3fff1f477e1
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_313486363_low_avc.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460266918&txSecret=1b33290f31322554a0a5b9189b4b4425&txTime=6B32FC2A&token=0-5239589-0-1010-7-1000-6b32536a-45ebf4e98678da91c60818d5193a50cf
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/27a07fac4e3f0fddbb59923def67a332.jpg" group-title="酷狗颜值" ,简梦
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_37673308.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438737794&txSecret=de4cc313f6a5cc691bea97697632dd9a&txTime=6B32A811&token=0-1026142-0-1010-7-1000-6b31ff51-9ae3b037996e6234b278bdb19a55434d
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0de64ea529c4d7552c1db94a09161e0a.jpg" group-title="酷狗颜值" ,Jz苗苗
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1424780719.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438737836&txSecret=4aec9e138695bb37ffba39b2b9a8f3ac&txTime=6B32A811&token=0-51204157-0-1010-7-1000-6b31ff51-4a1e9f2147fd7df05479549dc99f4c27
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ce73e9c36d29ac069f758590542598bd.jpg" group-title="酷狗颜值" ,星娅
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1218482844.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438738281&txSecret=b7c4e4c727d856260cd4f13c6f56e5b4&txTime=6B32A812&token=0-1656286-0-1010-7-1000-6b31ff52-527f425f065328785ec114d4e8aef9d7
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/601bb753735bcae781ac570a68a6ae8a.jpg" group-title="酷狗颜值" ,柠檬星星I
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_851632401.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438738237&txSecret=0b56a5758c163b658e631fdafe034752&txTime=6B32A812&token=0-50812046-0-1010-7-1000-6b31ff52-cac4fd8885ce9e29f1e6f7ee216af589
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f890fff7f14c2e1dda11571b1dd9390d.jpg" group-title="酷狗颜值" ,DM张七喜
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1881215842.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438738245&txSecret=a095d0a4597060cedf74bb250a0d424f&txTime=6B32A812&token=0-6957842-0-1010-7-1000-6b31ff52-b30ec2e83f6da6b64685071d487cd027
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_37673308.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460267059&txSecret=d66989b69577bc94562215443628a21d&txTime=6B32FC2B&token=0-1026142-0-1010-7-1000-6b32536b-a34761251358e17ba48ca12664daa297
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/00b606228a51cc480fc6f50dc06c7018.jpg" group-title="酷狗颜值" ,伊朵女子
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_4403518.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438738799&txSecret=9c56f7c18deeeb491cd3bbb8fbddf5e1&txTime=6B32A812&token=0-1231340-0-1010-7-1000-6b31ff52-6e236fc56f217461408e1424923c8f8b
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e9df21e13cf519f49778b07ae6f12b1f.jpg" group-title="酷狗颜值" ,小兮
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_283079226.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438738855&txSecret=fd97155afd8e593344df0277178b068e&txTime=6B32A812&token=0-1260393-0-1010-7-1000-6b31ff52-8eebb0f7a84f4a3f04395a5df1777d5d
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2fbf0c7f1ba4d99cb9df1b4038dde253.jpg" group-title="酷狗颜值" ,小匆匆
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_10987615.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438738924&txSecret=164e8bd39301dce210d527c4c2f4016b&txTime=6B32A812&token=0-2703121-0-1010-7-1000-6b31ff52-67e905f0986b16968fd5866e12c26fe0
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8de5a24ea22f97e27b915eb904826a34.jpg" group-title="酷狗颜值" ,Top唱歌苏清儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_152361922.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438738952&txSecret=f4d082095bcfe2b76a9f3aff2bcf1615&txTime=6B32A812&token=0-1076197-0-1010-7-1000-6b31ff52-6194accac4c385a4049ef65de88660dc
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b2655bb7ffae56221cce8e9eaf4daa0b.jpg" group-title="酷狗颜值" ,宋景儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1532979379.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438739193&txSecret=d3a508f253f8cbda19ec20330cabc59f&txTime=6B32A813&token=0-4631687-0-1010-7-1000-6b31ff53-bde89c543084eb760a28a23dd3559379
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/efbe195942ca9a56ec89903260bb7d98.jpg" group-title="酷狗颜值" ,恋秋888888
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2026100981.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438739365&txSecret=dbcf22a9bdf1409533832eafec41eb22&txTime=6B32A813&token=0-6967809-0-1010-7-1000-6b31ff53-c967ddedf3c026f553b0c0b8d62a38e0
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0adf07d994f5dac77d9faa5e4026e6ff.jpg" group-title="酷狗颜值" ,奶茶吖88899
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1240549783.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438739457&txSecret=d91f83d332dfd431cb207975075ffe16&txTime=6B32A813&token=0-5362038-0-1010-7-1000-6b31ff53-125ab3553dc6bb657ce070cdf5381e5a
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/18fdbe665f2715c653c333614c87de4f.jpg" group-title="酷狗颜值" ,琪琪8888888
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_311651688.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438739684&txSecret=3990211bdcd03158f16402eebcdde948&txTime=6B32A813&token=0-5642145-0-1010-7-1000-6b31ff53-0687f90187f176c7322b5f23f1e87809
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0052012534ccbb3912dc9414b42bd562.jpg" group-title="酷狗颜值" ,十月9999999
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1304326859.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438739818&txSecret=67524e48f4ffd95d09cfb06d9549cafa&txTime=6B32A813&token=0-50702357-0-1010-7-1000-6b31ff53-4fd84c2547574226bf4b3fbd2a98dd88
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e399483726e6dd8c92e35bbbdc2aea92.jpg" group-title="酷狗颜值" ,沐芊栀
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2381537070.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438739869&txSecret=c39a6d013a9489c7bc5a2eca9797a79f&txTime=6B32A813&token=0-51083925-0-1010-7-1000-6b31ff53-e27816227819113841f62ed55de5da6c
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a63a4eba64cfb2bce4a34978631db300.jpg" group-title="酷狗颜值" ,Lulu小猪
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1489218089.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438739975&txSecret=c984cb726def6cf3859e70d4b9616039&txTime=6B32A813&token=0-50314179-0-1010-7-1000-6b31ff53-3b880413feecfc8ac9020dc9949bf26e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7947d667d93deba9a143a33366ee7871.jpg" group-title="酷狗颜值" ,Hello小倩
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_392012668.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438740057&txSecret=ff63e69667353dfafd1b0f6ce20d8529&txTime=6B32A814&token=0-5352840-0-1010-7-1000-6b31ff54-0d5d2d0ffcee4d9376e873a460e47ebc
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0ba3cade1f0f01add71e635604eb04fe.jpg" group-title="酷狗颜值" ,烟雨少女团
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2182419516.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438740288&txSecret=78a4ae91a6a61db977cbde5ee2b52b20&txTime=6B32A814&token=0-51204216-0-1010-7-1000-6b31ff54-ec42a0050b7dcc928dc0e6752d9dbd63
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/699901366aa5ef56491f91f638587f42.jpg" group-title="酷狗颜值" ,甜甜yay
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1828648834.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438740356&txSecret=ee91e25760006cadd91de898f129e2d0&txTime=6B32A814&token=0-5236890-0-1010-7-1000-6b31ff54-acd99979eb994bdf0c044c0e8117527c
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ce147de42fbd8aaf6364c3a16492e619.jpg" group-title="酷狗颜值" ,芬达Sep
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2066847498.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438740735&txSecret=e664cc76221c3ec193d326f57c5b413d&txTime=6B32A814&token=0-7276575-0-1010-7-1000-6b31ff54-6f77138cb6a596e49aa5a91eba968dbd
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/28f8c678e337795604f1d366aa3b73f3.jpg" group-title="酷狗颜值" ,Xc诺诺
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_110839544.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438740630&txSecret=7657bb3881d7d97a1c3dbb41ca694192&txTime=6B32A814&token=0-51098270-0-1010-7-1000-6b31ff54-6bd49f2e3990f7543ed634414f806445
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f0d599a405a18867370a1ce68269492a.jpg" group-title="酷狗颜值" ,小铁锤呢
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1311650423.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438740599&txSecret=a98ff819a06523326e6145a59eddfd53&txTime=6B32A814&token=0-2483594-0-1010-7-1000-6b31ff54-133d8a2ad014a4a5ee9805f893d398d4
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bf9cb02998374b0eb591a6ed72064081.jpg" group-title="酷狗颜值" ,简小思
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_127185989.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438740992&txSecret=f86e7ee1c118bca5c2d5885fac4f04c4&txTime=6B32A814&token=0-1061640-0-1010-7-1000-6b31ff54-1b20c663cc8dc0187fce3d585bb7d763
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0ee1149cd94949ccf0334edadbaf3860.jpg" group-title="酷狗颜值" ,Guard妍妍
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_22598253.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741293&txSecret=d8fde296e2cf6359e4de85457fce9056&txTime=6B32A815&token=0-1041486-0-1010-7-1000-6b31ff55-a458802fdf77bb9dd0a76c78c05fa46a
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/51da26a64611eec1b1113edfef6aafe5.jpg" group-title="酷狗颜值" ,小依赖up
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1142050825.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741293&txSecret=52647fd168f3142722d90c2c036b3654&txTime=6B32A815&token=0-7369406-0-1010-7-1000-6b31ff55-479d4f31ca97f2c1450690cec4c2fbab
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/59a9328a32aaafadfec7b3d14d37ef5e.jpg" group-title="酷狗颜值" ,GK锦怡
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2514494221.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741329&txSecret=400b6df8fa0311a3e67598faac9c244d&txTime=6B32A815&token=0-51052870-0-1010-7-1000-6b31ff55-4e9abf2c5195971132bef0d5514c96d3
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/157e4896646ccb8481ca124f2cd13fde.jpg" group-title="酷狗颜值" ,妮吖吖
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1169609051.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741429&txSecret=513afa5a3df1c0ed07f3317ed0002120&txTime=6B32A815&token=0-3243805-0-1010-7-1000-6b31ff55-778e42ff3666721181738dcddfb7f716
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5f9875df0b661bd2c18cc22f7649eaa5.jpg" group-title="酷狗颜值" ,沈清琳u
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_14293452.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741665&txSecret=60169864eff2004259bdebc45555697e&txTime=6B32A815&token=0-51049283-0-1010-7-1000-6b31ff55-fe315f55988fa12fa9d88d32aaad2c03
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/470576f7109738af3c7871e108b22764.jpg" group-title="酷狗颜值" ,甄甄真不错
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_952799744.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741781&txSecret=70c7bbad33ff0534d88761867a2de809&txTime=6B32A815&token=0-7361468-0-1010-7-1000-6b31ff55-fe2a56a326b1312aee8dea8b06637b96
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5cc318c8d776b7d07215fab6959ab5a8.jpg" group-title="酷狗颜值" ,桃小橙28生日哇
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2532230498.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741963&txSecret=c1356b1a9fb9bf060a612a1cd4c9cf05&txTime=6B32A815&token=0-51083543-0-1010-7-1000-6b31ff55-fef2179206be7ead6c3967763d3df241
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/64d4011e95fcc6e431d18dc166f57dba.jpg" group-title="酷狗颜值" ,小在Ya
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2151984313.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741705&txSecret=b79fd2b1c6450401db227b0fc136bfae&txTime=6B32A815&token=0-50465796-0-1010-7-1000-6b31ff55-bb22eee405123f6a9c0057985e1a8606
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/3145f3d73d4cedd831cf5f5657dbb46a.jpg" group-title="酷狗颜值" ,京剧演员小花旦
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1245476430.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438742043&txSecret=eb49f834dbb922be50630098bb3b4223&txTime=6B32A816&token=0-1591013-0-1010-7-1000-6b31ff56-e92002500afc3180805c0623536c7010
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/00ce096d126c242447f3f93089267d1c.jpg" group-title="酷狗颜值" ,囡囡N
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2568250402.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438741956&txSecret=378ad53e2191e06bff7e0c56c2367315&txTime=6B32A815&token=0-51081260-0-1010-7-1000-6b31ff55-1d4b2575b29361e71b34426b2ae8e351
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fa76c7041e0d2b09b91b1dfd32d6ff1c.jpg" group-title="酷狗颜值" ,江图南
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_387388887.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438742551&txSecret=733394736bfae94d5529082a627520ad&txTime=6B32A816&token=0-6946492-0-1010-7-1000-6b31ff56-0607aa25f9ea3245d4005f463f892273
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/54ca95853e635786ce78c178939e975d.jpg" group-title="酷狗颜值" ,二小
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_955756625.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438742377&txSecret=4f630b14ea95441263a0016f94437ac9&txTime=6B32A816&token=0-1473170-0-1010-7-1000-6b31ff56-c759fe59dc7f5121267c9a7cae2af387
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5bdeb595aa44a44fe724586967c013b2.jpg" group-title="酷狗颜值" ,江卿月888
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1321507693.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438743012&txSecret=3cd2e7d04d87bcbcf07619ea4424fa3d&txTime=6B32A817&token=0-50624253-0-1010-7-1000-6b31ff57-8ae031399201754e8153b00d2392a443
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c46f903af5533f5df4c04dd80c09935a.jpg" group-title="酷狗颜值" ,槿繁I
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_282613510.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438742888&txSecret=8e9da0e94952810fdc9d8086aa1f708b&txTime=6B32A816&token=0-4937538-0-1010-7-1000-6b31ff56-cef94e4010dea7fb9d9d83c580487e83
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b41e054fd4019572fa1e6c8dc5b03f83.jpg" group-title="酷狗颜值" ,倾晨cC
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1504239274.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438743027&txSecret=a2c0f7144e9c8aeaa4ed0121f7221418&txTime=6B32A817&token=0-3568784-0-1010-7-1000-6b31ff57-5e6951233d46190035c043b7cf2ecbc7
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/99dc4654b195afbe5870e2fe2c7f8afa.jpg" group-title="酷狗颜值" ,苏文l彬彬无礼
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_335157992.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438742883&txSecret=f6a332ccb3145f2bd99f2cd5644a037f&txTime=6B32A816&token=0-4529859-0-1010-7-1000-6b31ff56-c378d0504b69c6ac0fb8733cb884694f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ba0028defddd6ed78c0f3b04c8e1baa2.jpg" group-title="酷狗颜值" ,新人苏汐玥
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2280926053.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438743117&txSecret=0790a121fbe33522dd8cde5cd84e52f1&txTime=6B32A817&token=0-51207929-0-1010-7-1000-6b31ff57-da78210dec765f4a0eb2260fa056f4bd
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f53bbbf73f1b12ee53e6356745691c0a.jpg" group-title="酷狗颜值" ,小慧慧hh
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2270572271.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438743109&txSecret=8ff3e40d41f07b2961087ecb277915f0&txTime=6B32A817&token=0-50967236-0-1010-7-1000-6b31ff57-97d84202b81acb0cea23efd829c0f1d2
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/3db0486fa736f7ab21ba66f2bedf58d0.jpg" group-title="酷狗颜值" ,柯予馨
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_380266393.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438743351&txSecret=e860dc2638a0654672325dae881f8984&txTime=6B32A817&token=0-4890981-0-1010-7-1000-6b31ff57-0f4116e50ebbe101bc96195606032801
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/823fcd49cbf40a3fb7359f3fb6191acd.jpg" group-title="酷狗颜值" ,Lian廉婷
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_344730947.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438743982&txSecret=830ae5f7dad601e6d58a8c2b54026a97&txTime=6B32A817&token=0-2853878-0-1010-7-1000-6b31ff57-8ba6af434ab2eeb067fdc378dc36508f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/22247372cb32c5faaba1e200cd331e96.jpg" group-title="酷狗颜值" ,金环惠
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1476274931.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438743581&txSecret=1beb3e3b70aabbb0c050266f13397b37&txTime=6B32A817&token=0-3280638-0-1010-7-1000-6b31ff57-63465e29d648a6f624a3f3d5b8ec865f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/3ad21eb53d34fb87a131aa273d00c719.jpg" group-title="酷狗颜值" ,冯晴薇
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_116115709.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438744086&txSecret=e87ba6cc2218f466d4fa62f507a611a7&txTime=6B32A818&token=0-2512305-0-1010-7-1000-6b31ff58-3f3748283f66452b6275001cfe8a76ce
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5f2ec27ad7d8c9a018349c4814622996.jpg" group-title="酷狗颜值" ,一然666666
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_352504037.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438744119&txSecret=4d9abc5ccd67d8995efb05700b9e591c&txTime=6B32A818&token=0-1606127-0-1010-7-1000-6b31ff58-9e935b71069a533b85337aa60471b17e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0f5a0f170afae97eec8a823ea7fa79e2.jpg" group-title="酷狗颜值" ,挽珊珊
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1508933193.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438744250&txSecret=bec364b8edf930144404a83db3f795bc&txTime=6B32A818&token=0-3590780-0-1010-7-1000-6b31ff58-885da79e4039552ed868b3dd40025d09
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/74e5df25045b07ecdb817bde1ae5cc35.jpg" group-title="酷狗颜值" ,小蛋糕II
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1978787329.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438744349&txSecret=e678798b953acb74d2742cb64f7ddfce&txTime=6B32A818&token=0-51041316-0-1010-7-1000-6b31ff58-942e93d4df859ec6c33f72a0c2381bff
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/aa71e1971045b3dd1b55b78f32041299.jpg" group-title="酷狗颜值" ,GK夏夏
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2544364025.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438744602&txSecret=41df0be77e43c241ccf243215b9eb9e3&txTime=6B32A818&token=0-51073460-0-1010-7-1000-6b31ff58-2a4d28d1e939bb011a303de6443a130f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e0c29cedfe72d5e07bb849efd2eb269b.jpg" group-title="酷狗颜值" ,新人姜姜好
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1889933784.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438744484&txSecret=9a40f66b6a1f31cbcbe95983e6afb2dd&txTime=6B32A818&token=0-51206567-0-1010-7-1000-6b31ff58-b529480ae755aba3180f71c69d8ba7cf
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/34e585ffd3bd26062f9d2c393612dbf0.jpg" group-title="酷狗颜值" ,歌手洛璇
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1141409150.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438744743&txSecret=5a5d9c1e04a9070fc8dc587a8c72130b&txTime=6B32A818&token=0-7379298-0-1010-7-1000-6b31ff58-48f6b32da8593f34489d4334d392f852
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9a1a746ddc66563bcc6d1b32aa681cc1.jpg" group-title="酷狗颜值" ,方思心
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_128808770.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438744620&txSecret=80dcb95556fb5a3ad8cf655882817089&txTime=6B32A818&token=0-1410567-0-1010-7-1000-6b31ff58-3f3ec663d3cef0cbcf4918252ec27bc1
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fae36a12bd33c69b91aaa1981e3f1045.jpg" group-title="酷狗颜值" ,晴儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1117600493.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438745054&txSecret=e86f6e7abd601c4cb247fd78c4c81e54&txTime=6B32A819&token=0-1416492-0-1010-7-1000-6b31ff59-eafdb88b29276b8a7e79673e192c4eb5
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0736eb344cf5e093567d3c0754c0c610.jpg" group-title="酷狗颜值" ,李悠可r
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1821774191.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438745452&txSecret=59f1a08bd7f8fb78467e799045b5a004&txTime=6B32A819&token=0-5767269-0-1010-7-1000-6b31ff59-93a00ad38cbb0e3e52c04b240656cecf
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b941d649badf9e422bfe3dbfa75b6875.jpg" group-title="酷狗颜值" ,甜昕TX
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_336430609.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438745094&txSecret=e710fb1be1dad293214396aade2d4abd&txTime=6B32A819&token=0-1314601-0-1010-7-1000-6b31ff59-008716bc645a7c100bc3322f84e571d0
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0a6c5be0fb91623fcb0699adcda5534f.jpg" group-title="酷狗颜值" ,婷宝oil
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2366174651.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438745319&txSecret=d42101abd39baabb3de3e006c144dd07&txTime=6B32A819&token=0-50901710-0-1010-7-1000-6b31ff59-562d1dac98ce542af4c0e1326d7610cd
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/69410814790ad9146f15ea5c7dc6852b.jpg" group-title="酷狗颜值" ,DM梦梦i
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1061077382.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438745678&txSecret=ed0f6533ff8ed0fd42dcaff3393373a7&txTime=6B32A819&token=0-50247353-0-1010-7-1000-6b31ff59-911afa50156835b13a2758003a1e9b46
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/36a40838c4ff1c9b1e628396e5c70a61.jpg" group-title="酷狗颜值" ,我是一心我怕谁
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_134529549.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438745680&txSecret=9df7ad854e0e2177c605cf55a6c6beab&txTime=6B32A819&token=0-1078189-0-1010-7-1000-6b31ff59-2b02800ed2ee9f533684dd8e097cc1f7
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/1b19f556484676f5c58393f5543ac6ec.jpg" group-title="酷狗颜值" ,漂亮居居
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1331491244.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438745564&txSecret=8d36cd30f35bbd34cdae8264bd588461&txTime=6B32A819&token=0-2649210-0-1010-7-1000-6b31ff59-8e006ec79a2211aa4fdf81b67d517799
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/cc874e0f42c21f78821cc94977cdc849.jpg" group-title="酷狗颜值" ,小猫Ya
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1782803745.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438745756&txSecret=163153782a58ff2076bd1e0644f9557b&txTime=6B32A819&token=0-50439742-0-1010-7-1000-6b31ff59-bb1f7f9fc573fa3f0954d24ff189655e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/87b616e4cbfe4d19a052e6b3b15570c9.jpg" group-title="酷狗颜值" ,是漫漫哦
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1844247064.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438746108&txSecret=586a6cd72916609b2aafe1cab5a880fe&txTime=6B32A81A&token=0-7415328-0-1010-7-1000-6b31ff5a-c72916d108a4748865b7b833f8768b46
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/d32b7749fbceb8bc6695424a9ec3eac6.jpg" group-title="酷狗颜值" ,66水蜜桃66
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1984481606.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438746617&txSecret=fdde478aa1af3943e3950886c21e46e7&txTime=6B32A81A&token=0-51078176-0-1010-7-1000-6b31ff5a-9926f047e30b7b9621429b59296089a8
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/54592e73f96da18e95e373473e827ab1.jpg" group-title="酷狗颜值" ,YH香楚楚呀
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2066356071.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438746730&txSecret=3753db1b942bfc13528f10511ef0cf61&txTime=6B32A81A&token=0-51069275-0-1010-7-1000-6b31ff5a-e0c540b8a7ef75192da5887934f46fb6
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bbd74c23ad9944d06744beb4bfd001fa.jpg" group-title="酷狗颜值" ,你好梦涵
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_312763824.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438746592&txSecret=a0eaad0d7eaac6340c3ed00af36b0ad3&txTime=6B32A81A&token=0-1290752-0-1010-7-1000-6b31ff5a-482277c7d964cd52161147f43006cca4
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/61e80544b5f59f72eb3d91935284ac98.jpg" group-title="酷狗颜值" ,钮祜禄短尾
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_123471452.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438746620&txSecret=9acc248cda6c0e753d52e54f90c16669&txTime=6B32A81A&token=0-51204948-0-1010-7-1000-6b31ff5a-50e609a35772e8e12ea57d32073caa82
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/eb364c8ef97de7a244279e30bd3ca9c5.jpg" group-title="酷狗颜值" ,苏禾安
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1482154889.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438746679&txSecret=1fd4119b0d8a08cf9eb4fa8ca35df22f&txTime=6B32A81A&token=0-3497210-0-1010-7-1000-6b31ff5a-5b8f153ae33cf4957774ffe989b3df78
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5b0a3ac56bfedf886f9bf3d56681b247.jpg" group-title="酷狗颜值" ,腾东恋菲儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1569552853.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438746813&txSecret=5d06edb1c98e055299aa68e32366ddb4&txTime=6B32A81A&token=0-3841303-0-1010-7-1000-6b31ff5a-39994d9d5d2f91aafcfa35298edb2474
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/248c35882f36d185fbf309a85b7e6aec.jpg" group-title="酷狗颜值" ,唯一z王国
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1260832714.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438747039&txSecret=347fd842ae08f93d841662b2ecd6832b&txTime=6B32A81B&token=0-1597291-0-1010-7-1000-6b31ff5b-3ba5c77949e5793587dd3a5c8a411af1
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a51074a5a3e3d36d780d624b02a7df06.jpg" group-title="酷狗颜值" ,郑七安安
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1289936226.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438746693&txSecret=e84562da5892f8a67b27b2a13fdc2fbe&txTime=6B32A81A&token=0-3275238-0-1010-7-1000-6b31ff5a-6af7d16ca900b11b2539fb4ca6759df7
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/856e3b91240e3ac06cadd9bf235677bf.jpg" group-title="酷狗颜值" ,雅荞ll
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2162160637.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438748036&txSecret=26cd79ecbb1686a72e05f33ad0caf383&txTime=6B32A81C&token=0-50429374-0-1010-7-1000-6b31ff5c-732024986b3f698a0a16edeaae042ec2
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/22c72f4977424c43bceab9b0cccd218a.jpg" group-title="酷狗颜值" ,璐小乖Cute
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1413712836.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438748033&txSecret=0abb8872062a92f874f1d6f3a7ab4726&txTime=6B32A81C&token=0-3017164-0-1010-7-1000-6b31ff5c-c2abd8cd3bf3f28798dd296ae8b6499d
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/14f4844579ef155163a76b173131025e.jpg" group-title="酷狗颜值" ,DM懒羊羊
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1329829065.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438748033&txSecret=8f3a83c1176cb85ea298eb6112684cbb&txTime=6B32A81C&token=0-50549895-0-1010-7-1000-6b31ff5c-303df936463b4e17d7257c3d5f9a2a73
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0bc5d8ebf3dfcf63bd6b11bf253e4bfd.jpg" group-title="酷狗颜值" ,Moon爆爆
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1030304483.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438748038&txSecret=4c27e7c8b1e2ed9516a83627deb0c77f&txTime=6B32A81C&token=0-4187067-0-1010-7-1000-6b31ff5c-e7fe5ccca9c9dd890ee04b63b13c9d7b
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c610e138ecafe93a2661037da50fb13c.jpg" group-title="酷狗颜值" ,猕猴桃R
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2112782200.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438748031&txSecret=2e2d8ef4e890b4be575bdc9b6a92f5f5&txTime=6B32A81C&token=0-51090820-0-1010-7-1000-6b31ff5c-d599639e8f9233148b3bd98f09032070
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8c776b2adf784e82c39e6ade2fe5219d.jpg" group-title="酷狗颜值" ,昭昭agv
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1237123399.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438748071&txSecret=b0348e4d84b170be718f873d55bda9ff&txTime=6B32A81C&token=0-51068273-0-1010-7-1000-6b31ff5c-e72aa6eedf58b6b8a6b55bde47559526
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e508d6136f043581edc7574c2a242d50.jpg" group-title="酷狗颜值" ,HR应子88883
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1237178253.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438748096&txSecret=dfb324c92cf9ad5d5fbcc634dd56d587&txTime=6B32A81C&token=0-50369108-0-1010-7-1000-6b31ff5c-63174d145ae1e915d4ffde6da442eed1
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/36046f539c100c5430d8071c82a362db.jpg" group-title="酷狗颜值" ,是小阿星吖
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1223058942.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438748122&txSecret=85df00b7827505845cad11512b2ba621&txTime=6B32A81C&token=0-51054369-0-1010-7-1000-6b31ff5c-d42adfab2ea4b7cf5587d30adad8246e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b2ed3770e4c38301f046ee448428545d.jpg" group-title="酷狗颜值" ,气质乖宝
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1260804267.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749107&txSecret=b17703776ed023550ce6c5d1233276dd&txTime=6B32A81D&token=0-1597018-0-1010-7-1000-6b31ff5d-aac92b542ed6fb7f34e025a3c3ad367c
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8a89da7166770448b6548a53294e4e5f.jpg" group-title="酷狗颜值" ,叶子柒9
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_620367666.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749187&txSecret=579345ca69fea48476e71d68c757d193&txTime=6B32A81D&token=0-3891464-0-1010-7-1000-6b31ff5d-66ba468f41c848f93cae78b156e16829
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/45c3c960d4e360ae41c7ca6304471312.jpg" group-title="酷狗颜值" ,李诗瑶y
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1540536359.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749138&txSecret=10acff3a2d20b17289cd0030b663c09c&txTime=6B32A81D&token=0-3684819-0-1010-7-1000-6b31ff5d-3a7e363486a79b0666879175e5b5370b
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4ad6d34e0aec55baa6643879ca4b5355.jpg" group-title="酷狗颜值" ,是依依吖Ji
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2612605457.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749097&txSecret=97d6b5eadd04a2ae9de5c3163188adc4&txTime=6B32A81D&token=0-51201986-0-1010-7-1000-6b31ff5d-5ae4204d44d3099b1dc6eef899f24a2f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/1f327a8005e0d8d16d79ce552a80f485.jpg" group-title="酷狗颜值" ,星冉mm
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_362304295.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749090&txSecret=9ab00541f545415e366d59b84a5793d7&txTime=6B32A81D&token=0-6847243-0-1010-7-1000-6b31ff5d-0affebe9fa5ceaa4dde9e71db3361f74
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/44fb6c60920e425474979c8f11201caa.jpg" group-title="酷狗颜值" ,小栀晚吖
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_289657022.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749179&txSecret=35fce08174cef51036bbb6f8488c9ed2&txTime=6B32A81D&token=0-51068532-0-1010-7-1000-6b31ff5d-4151de81f1103c578747ae6a0dc0572f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a9dfbe532a2e67d49e8b302cba7555d6.jpg" group-title="酷狗颜值" ,是夏末呀
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1975335359.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749332&txSecret=d4e01843f96cd2764a529305f72eb8e8&txTime=6B32A81D&token=0-6183971-0-1010-7-1000-6b31ff5d-744b2b58aca3a9cc84ad1c170939dd06
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/466590c1c283ab015b4656c22881b5f5.jpg" group-title="酷狗颜值" ,模特可儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_351366805.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749934&txSecret=2f748dde77eaaa42bacd1dca54a8d27f&txTime=6B32A81D&token=0-1343641-0-1010-7-1000-6b31ff5d-dfcdf7f14909a5a5b282762f48edf9dc
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/91a18d4c7e40f3f1d18831de91ebb1bf.jpg" group-title="酷狗颜值" ,Top麋鹿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_146434624.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749773&txSecret=3fd6e380e7fdce6b8e4e0cbfdec20c00&txTime=6B32A81D&token=0-1628193-0-1010-7-1000-6b31ff5d-ed34a4a963c6f90edd8f69b53a307aa8
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/de44861f7cd5cd10df49de0fff90cddc.jpg" group-title="酷狗颜值" ,M米小米
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_23539296.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438750224&txSecret=73506a6fc8f23ad4af9ac6cadf5e31e6&txTime=6B32A81E&token=0-1018371-0-1010-7-1000-6b31ff5e-d645fac685a2f15c08ee318f405ba2f2
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/56c4016c3f4914fb3909ab32c10d67ee.jpg" group-title="酷狗颜值" ,慕妍My
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1286892992.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438750069&txSecret=8d6258bc66462973f15f20e0e04548c1&txTime=6B32A81E&token=0-5352508-0-1010-7-1000-6b31ff5e-6d583eb9f7262bf81a96cb5890fba9db
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2b86b168e19de1971bd3c92621a66dec.jpg" group-title="酷狗颜值" ,恋心i刘小伊
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1380043547.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438749943&txSecret=65ff09c248698f4a823ffa794bc6b180&txTime=6B32A81D&token=0-2850136-0-1010-7-1000-6b31ff5d-07ad94c5a99b3e109670bb39e1a36dd5
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/13795257456f898205513860811d47d9.jpg" group-title="酷狗颜值" ,Gy嫣然
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1503137891.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438750223&txSecret=fc3f609b4f3313381323976b2441606f&txTime=6B32A81E&token=0-50719812-0-1010-7-1000-6b31ff5e-d2dae7dabc4db704dd1f14503bfb6162
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bddab8cecc498ff54a92297219f60818.jpg" group-title="酷狗颜值" ,艾梦钰
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1668035369.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438750674&txSecret=b4bcfc6b35166a68635c6d0a41cce69c&txTime=6B32A81E&token=0-4316569-0-1010-7-1000-6b31ff5e-b87a304f450a1f1d47d4b9b237304077
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/d2bf7608c2844625036ef5ac7adb590f.jpg" group-title="酷狗颜值" ,DM小敏儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1049144546.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438750735&txSecret=e71c56a5699339bb106f673c17ae4562&txTime=6B32A81E&token=0-4578086-0-1010-7-1000-6b31ff5e-9fbbcdc562916842f6fc96c7636a08f6
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/555cade7d7aa45526446aeec53181f98.jpg" group-title="酷狗颜值" ,安宁ALin
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1255517257.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438750960&txSecret=32257dab6c98c68fe3b5c0a1cd492ed8&txTime=6B32A81E&token=0-5242980-0-1010-7-1000-6b31ff5e-2aa3bc32e4319e2ca9c833e8eced2b6e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/eddaaee0f1b972acf062a61da1d467fc.jpg" group-title="酷狗颜值" ,GK软软
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1651043544.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438751038&txSecret=652222ad050333f465b0f443094e97e4&txTime=6B32A81F&token=0-50971806-0-1010-7-1000-6b31ff5f-7ba353344c65fb1328db79f0fea0ce58
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/14c0ef7f9d33f112cbe2fb5ba696aa96.jpg" group-title="酷狗颜值" ,GK金初一
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2570560373.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438750727&txSecret=b853114c74b8a846dd9438bbe51edf84&txTime=6B32A81E&token=0-51081587-0-1010-7-1000-6b31ff5e-7935dd02fec9b6c85c304dc29e04ed4f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/82400ec88beec256acd7d293518f8138.jpg" group-title="酷狗颜值" ,江月诗ab
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2198197259.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438751014&txSecret=260efe331cb671b118f29bb207ce5cfb&txTime=6B32A81F&token=0-50634159-0-1010-7-1000-6b31ff5f-dea7399d8859b3c9be7dfec05ce9119b
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ec265da240c1af492d588d4991c56872.jpg" group-title="酷狗颜值" ,月儿儿儿儿儿儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1775544166.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438750987&txSecret=1a97866d71bf0060a8a970a2b8c630bb&txTime=6B32A81E&token=0-5716493-0-1010-7-1000-6b31ff5e-6478178f7649e25ddb3f3e58d663a770
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fe9a8c048a57dd344169bce86b39fafb.jpg" group-title="酷狗颜值" ,唯念静语
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2258358693.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438751581&txSecret=12d78e8ec3e295ca8e475df2b8e429a5&txTime=6B32A81F&token=0-51027618-0-1010-7-1000-6b31ff5f-e6a387e7da32d241229054c9d1594795
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/04f205c3fc5f57f8345d13f09aac740f.jpg" group-title="酷狗颜值" ,单纯的傻xin
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_954615635.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438751679&txSecret=29d92940475cc84602bf41cb3a00171c&txTime=6B32A81F&token=0-2726792-0-1010-7-1000-6b31ff5f-0d21777cc8fac6b7fe4a07ff7c5f47e5
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b2c53f5111b2533198d222b2d65af1ca.jpg" group-title="酷狗颜值" ,桃子wow
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1622954277.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438751766&txSecret=d72ca41c9fc352cd41087b61208c7e79&txTime=6B32A81F&token=0-51208023-0-1010-7-1000-6b31ff5f-fc3c00038ac0d21f6922551b1bb65d95
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/dc4d09ea6ad8769aefd2cbed1a40bec1.jpg" group-title="酷狗颜值" ,新人小虎牙Ss
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_234651658.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438751966&txSecret=2772326c1f660b631542c80900913cae&txTime=6B32A81F&token=0-51206703-0-1010-7-1000-6b31ff5f-d53e0f78e38145e6ec977abfb4de4e97
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ebcafb1b85aa0fa88d9708dcd0eb6ff9.jpg" group-title="酷狗颜值" ,Jz甜豆
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1933230190.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438751962&txSecret=d6e917fd6b53d7dc1d022ce4c26fe486&txTime=6B32A81F&token=0-51204315-0-1010-7-1000-6b31ff5f-b67a5b9d3fc85bb92f95dd0407ace5fe
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8c82f8bb02e51734006c3e42dfc8ff62.jpg" group-title="酷狗颜值" ,夏语心Lucky
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1853296893.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438752112&txSecret=0d69f567374c32f8c3e54e11c155b85f&txTime=6B32A820&token=0-51092575-0-1010-7-1000-6b31ff60-3b48e57fffee195d710f36cca2c96561
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4148823d61f94c0dea8bc512b43cc4fd.jpg" group-title="酷狗颜值" ,恋心i安瑶
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1823715355.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438752261&txSecret=86a2eb7b1b298e3b7cc2594c4031a678&txTime=6B32A820&token=0-5254059-0-1010-7-1000-6b31ff60-bf29d1f81649e18444b1f6e35a3e55b1
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ad9d81de2e161332b629b55178f0df3c.jpg" group-title="酷狗颜值" ,半夏丫ii
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1673033151.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438752295&txSecret=a9a139170dfc9d69114ba57bc59cfdf9&txTime=6B32A820&token=0-51081214-0-1010-7-1000-6b31ff60-01d31ece0a1236fb9fa03e04f5c8403a
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/1faa63530427261a4c0e313a23096f60.jpg" group-title="酷狗颜值" ,柠檬老师o
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2403599111.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438752639&txSecret=732c07ba6d697648a33392eb4b2c7ba5&txTime=6B32A820&token=0-50939429-0-1010-7-1000-6b31ff60-adf203dd247aa3039d52359f4e8d4355
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5927561415f6c6725d2b584cf4d4922b.jpg" group-title="酷狗颜值" ,灵铱28号生日
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2449008052.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438752798&txSecret=21cfe5edb1cf8587ec2532e9b9e8175e&txTime=6B32A820&token=0-51054347-0-1010-7-1000-6b31ff60-10cf506f260168ea87c0533d61d36fcf
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/117aad11215299a5abfb2b6ebcdd8a1e.jpg" group-title="酷狗颜值" ,DM妍妍I
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2394110715.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438752921&txSecret=588907fabeac684106db27db31f7d781&txTime=6B32A820&token=0-50930294-0-1010-7-1000-6b31ff60-6a006535dcffef48eabb1e898c509902
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f98588b913d982a256733972a6263722.jpg" group-title="酷狗颜值" ,林知宜
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1955969051.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438753088&txSecret=bf9eb1df4a79f7cb24fd9a71778dd077&txTime=6B32A821&token=0-6019129-0-1010-7-1000-6b31ff61-084fb46c96d5daa6e466c7be10ba7a12
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8f0f79c4ae6e2c743af1e30bbd4d9375.jpg" group-title="酷狗颜值" ,小思默
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_744910196.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438753256&txSecret=688751e204c2182c5457d580b4ca5096&txTime=6B32A821&token=0-2157060-0-1010-7-1000-6b31ff61-bbfa07b86e9c95091c24e38c96eebc06
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5043a8f94609977a014578d6f8e89145.jpg" group-title="酷狗颜值" ,z月亮呀
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2554112079.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438753016&txSecret=89bf3eac19e118c3b4f8ed5d61acd144&txTime=6B32A821&token=0-51090627-0-1010-7-1000-6b31ff61-167998f3fceb51e74f2879873833ac34
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2c9e7383d9a031f5a28615580f975c0a.jpg" group-title="酷狗颜值" ,沐心就要喝奶茶
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2200641079.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438753152&txSecret=13e77a263876cfb37ac2cf27e58dd472&txTime=6B32A821&token=0-50596402-0-1010-7-1000-6b31ff61-7f634b4ab27fc590582a572d4a0f4ba7
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0b9561b1abb4bc34b9ad619546540923.jpg" group-title="酷狗颜值" ,Z岑柠
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2609425046.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438753466&txSecret=d21745e22d4c149bc1fb844ba5045d13&txTime=6B32A821&token=0-51096753-0-1010-7-1000-6b31ff61-ef5747af5da88d1d5d220dfb4d91e868
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6bdee4ef31624ec4b7eb632680da810d.jpg" group-title="酷狗颜值" ,周周同学ioi
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_796811871.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438753887&txSecret=21b185c07e1e20e0e5b4813591326d9c&txTime=6B32A821&token=0-51019591-0-1010-7-1000-6b31ff61-387d89b74ef50fd48bd22556bbc81fbf
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/512e317b4cb3a14aaf124649ff894d1a.jpg" group-title="酷狗颜值" ,小七好甜i
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2167305224.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438753805&txSecret=53b32c2556246e95432fb9849f476285&txTime=6B32A821&token=0-50543038-0-1010-7-1000-6b31ff61-32e6683265d1482c4f3f3ead7c8181a1
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8dcca9a16a81896f3ee5cee677a1a4ae.jpg" group-title="酷狗颜值" ,维多利亚的蜜蜜
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2151559445.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438754050&txSecret=5b4c11d427f75ac39eaa740c273b5b38&txTime=6B32A822&token=0-51086073-0-1010-7-1000-6b31ff62-5f2afe1bde154cb65cf0a6fd575a8fc7
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6a8553b037c6dfc74cf099be9fed21e7.jpg" group-title="酷狗颜值" ,恋心i爱笑的北北吖
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1167061014.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438754225&txSecret=2cffb933811f5e37423bcdd6c246a452&txTime=6B32A822&token=0-3964014-0-1010-7-1000-6b31ff62-08af37ed7b5c56cc34ae0e5924d55cf2
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/875414e81e2d92696e00f30d650e36ce.jpg" group-title="酷狗颜值" ,逸艺111
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1841555515.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438754257&txSecret=420864ea56d343cfa389d0a2359ba880&txTime=6B32A822&token=0-5357275-0-1010-7-1000-6b31ff62-7103d328295420a50b8658686f21dc6a
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/d54d18e2ed3ed2ae9e9f5b521482be22.jpg" group-title="酷狗颜值" ,许瑾瑶A
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2473502057.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438754419&txSecret=5fb0a4d41baa06cbb8c2c96b5d7e65f2&txTime=6B32A822&token=0-51024728-0-1010-7-1000-6b31ff62-ef7eeeee5d138c065ad023fced38fa72
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/013438f9332a58e0f6bafe1a732d7c97.jpg" group-title="酷狗颜值" ,潮汕饭橙橙
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1335841473.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438754186&txSecret=ab92065b86717dd6e5949bae005b702a&txTime=6B32A822&token=0-3102696-0-1010-7-1000-6b31ff62-fff15108194168d68ce72fdc2a87c520
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_4403518.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460267070&txSecret=b22356278b5280281bdd0592c66e66bd&txTime=6B32FC2B&token=0-1231340-0-1010-7-1000-6b32536b-3fe9c09b69955a4f8366dd056aaec0d0
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/3157fb4d719772c570907b68061d4250.jpg" group-title="酷狗颜值" ,DS啤得水
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1337695936.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460267075&txSecret=4e63266e7ab69a43be39518453a4a09c&txTime=6B32FC2B&token=0-50721415-0-1010-7-1000-6b32536b-744a12c389eca9cbc73bd36276cd9a1e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c1962841e10f1a8770c83e611817b3b7.jpg" group-title="酷狗颜值" ,新人兮兮07
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_364291738.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460267024&txSecret=3fc4d9ffaff4dcf72d19f3ddfe9964cc&txTime=6B32FC2B&token=0-51204071-0-1010-7-1000-6b32536b-74f643f32350d1e02fdc173af4fe55f0
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/d0a7520449937e1226caf3ff80190759.jpg" group-title="酷狗颜值" ,李俞子
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2014772064.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460267175&txSecret=bb2057531507d679616cdf71a341cd0d&txTime=6B32FC2B&token=0-7380276-0-1010-7-1000-6b32536b-1398c698ab7b37f57dee327cddb241c2
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/665f7bd01d25ca5f80b98771a539bb95.jpg" group-title="酷狗颜值" ,叶宁宁y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1227129076.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460267833&txSecret=defa5a1f3143504d4e90b2b6d82b315c&txTime=6B32FC2B&token=0-1547072-0-1010-7-1000-6b32536b-57051be401c32fcabe23f85592f01f6e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0a352518a284a5be7a39ed082362000e.jpg" group-title="酷狗颜值" ,.青青.
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1357196557.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460268019&txSecret=e7d98a1e339ff229bba31f4c653acce4&txTime=6B32FC2C&token=0-3268742-0-1010-7-1000-6b32536c-a1b495f0a798cb7ef7e9cd17674f3b14
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f48f7e27f56ec1b0b86c0f8deb4d686f.jpg" group-title="酷狗颜值" ,开心楠歌
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_43385401.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460267984&txSecret=994dddbff02b179e9300116404b274e4&txTime=6B32FC2B&token=0-1028641-0-1010-7-1000-6b32536b-f121be7fffe1e7f11ea7456312148846
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a512dce9562b3ec2f7a76e5db1e1df6f.jpg" group-title="酷狗颜值" ,冥昱yiran
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1930544894.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460268102&txSecret=488675c31426dfb7e6d34782c506fdcd&txTime=6B32FC2C&token=0-5923103-0-1010-7-1000-6b32536c-ab826c4f2134b77a9d08e2b5227a6c50
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2263b6aa79bdb9800ac82ebf8b051b12.jpg" group-title="酷狗颜值" ,缘来是朗朗Y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_319781943.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460268132&txSecret=a32123695056aaa95d153dcb94efb3ae&txTime=6B32FC2C&token=0-5135387-0-1010-7-1000-6b32536c-a0dfc8374dd8767b7751ecaa8a34b6a0
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5cfed860128ccbb5dbc74fe4fbebf342.jpg" group-title="酷狗颜值" ,贝贝呀y
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1994997579.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438754224&txSecret=5b7c24283e3b6ab20fbb1bb26650fff9&txTime=6B32A822&token=0-50953687-0-1010-7-1000-6b31ff62-eab8b4680e3be95e646b4521159aecc4
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c9637b23c6514a9e495b19558fea90b2.jpg" group-title="酷狗颜值" ,WJ小菲菲丫
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1948008977.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438754952&txSecret=6527777a93331f01b5ee8a4cdad3c363&txTime=6B32A822&token=0-5973429-0-1010-7-1000-6b31ff62-0b381569a1145e9cf6944b6bf5570787
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5068f08a366e28c8f7a3517b521e77a2.jpg" group-title="酷狗颜值" ,GK垚垚
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2519731293.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438755124&txSecret=00b004d0f61b3d122f31665401f10470&txTime=6B32A823&token=0-51062508-0-1010-7-1000-6b31ff63-778b6a08e1166d59409c894919abb74c
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/343c5922812d4d7265ca1991d9c0a5bc.jpg" group-title="酷狗颜值" ,DM恩汐
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1573196776.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438754953&txSecret=728436a81219243dfd3ae4dae4812372&txTime=6B32A822&token=0-3857308-0-1010-7-1000-6b31ff62-cc3faea6476911d91c754cc572e9bfac
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9ff0e817f93cbb20e91396cc8408f375.jpg" group-title="酷狗颜值" ,90念初
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2397097423.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438755462&txSecret=cabfc6d3b5c1d027f995bdb12a56f2fb&txTime=6B32A823&token=0-50932085-0-1010-7-1000-6b31ff63-c600eec2d24fcac580c0e051cc3d55f3
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/951887971064a5d522c5030dcf411930.jpg" group-title="酷狗颜值" ,永雏困困iii
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2517944669.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438755471&txSecret=f73315db47d3d03ff915363a361a3ff6&txTime=6B32A823&token=0-51054981-0-1010-7-1000-6b31ff63-2a7d93514377f032671cca083930d026
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e8dcb70809c41067608f64bd381565c6.jpg" group-title="酷狗颜值" ,舒染Zz
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2221679554.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438755489&txSecret=c3130bff5e8a63e1604256327616a14e&txTime=6B32A823&token=0-50672071-0-1010-7-1000-6b31ff63-0f2e81558c2a177de6c3efbd2f5ef2f4
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bfb2dbd121c1dab3e05238efe1271d55.jpg" group-title="酷狗颜值" ,YX小瑜儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2005015836.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438755527&txSecret=350258e8e186828b88737e8627733515&txTime=6B32A823&token=0-51089674-0-1010-7-1000-6b31ff63-b70d953679a35dc287bc924b68523060
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c5b82f57fa26031bf0a9a23daabbce8f.jpg" group-title="酷狗颜值" ,赖赖ll
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2033401793.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438755523&txSecret=dee6c20c66de41cf509afb37b9606347&txTime=6B32A823&token=0-50345182-0-1010-7-1000-6b31ff63-42a9e61cda9097ba2542f4699658cad5
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/20f9f5ecc7ade177ab26692d9621eb58.jpg" group-title="酷狗颜值" ,涔衿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_973624781.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438756155&txSecret=3db19b3d6d703b76d0a0d265b81fde8e&txTime=6B32A824&token=0-4613415-0-1010-7-1000-6b31ff64-3a71c1282295824b175a767159b43670
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/43642750b17d8c96af80284e37eaf6f2.jpg" group-title="酷狗颜值" ,DM苏念
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2137321675.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438755998&txSecret=4642340f7ac2df160e9d0e57e0c529ae&txTime=6B32A823&token=0-50325373-0-1010-7-1000-6b31ff63-b75601c2d54652fbcc8cff3b5ed297de
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fbd25ed7913c400910025d7eb1bab0f0.jpg" group-title="酷狗颜值" ,Ss拾壹fairy
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_329121811.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438756191&txSecret=daf9c9ac29177b12569d5c235c34bffb&txTime=6B32A824&token=0-50537631-0-1010-7-1000-6b31ff64-83f6b85e5d810d9f910871d967fd8632
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/679d3a6dffd7f8700bdf72cfc149e595.jpg" group-title="酷狗颜值" ,7多金7
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1782530498.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438756365&txSecret=cbd9889fdacedc2f15401703638f4507&txTime=6B32A824&token=0-6168959-0-1010-7-1000-6b31ff64-fb846257c6a90f610a1982ff5ace0fb8
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5b2d2fbc3c84f81344fcf1659a1a468a.jpg" group-title="酷狗颜值" ,淼淼n
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2610414023.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438756713&txSecret=9590e4e835820b4323e775aaaddd05b6&txTime=6B32A824&token=0-51097592-0-1010-7-1000-6b31ff64-c8f0d7cf4ce1c060da469a395915fde7
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7f0ddfd91d2bd3891e9ca0176cd61192.jpg" group-title="酷狗颜值" ,小晚io
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2577423441.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438756595&txSecret=080c69a6bb0ae16ac28271f654a3873e&txTime=6B32A824&token=0-51097352-0-1010-7-1000-6b31ff64-7ea27e5b40340bf048ac2c791b07aac9
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e0164b4bea2092842c37fa90c023d720.jpg" group-title="酷狗颜值" ,HR新人小泡n
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2594572201.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438756602&txSecret=a0a9c5404b4210df7e8e2a35fb6fb5cb&txTime=6B32A824&token=0-51093919-0-1010-7-1000-6b31ff64-406d7809a30fb67315fda91be74dffe9
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/64cc9f8f3e44ffe57f5b50418e5a4a04.jpg" group-title="酷狗颜值" ,SZ艺罗
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_295746509.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438756759&txSecret=9de0fe64e57d148366ef691e26f4eda7&txTime=6B32A824&token=0-51091613-0-1010-7-1000-6b31ff64-bb9cd65c80805df25156440b9218a76b
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c5f9959538011bc7e454a8d0310089fc.jpg" group-title="酷狗颜值" ,新人沫漓
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2624823057.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438757137&txSecret=9e9281c71596b82ec69de854b5158d81&txTime=6B32A825&token=0-51203195-0-1010-7-1000-6b31ff65-a43a39a8509e6af62e8d59ff64e74049
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/097c85e392d2bea66b5d53d95d2c885e.jpg" group-title="酷狗颜值" ,你的八月baby
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1221611442.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438757249&txSecret=8c24dc0bea09fa94fad697c5c1584b6f&txTime=6B32A825&token=0-5276315-0-1010-7-1000-6b31ff65-ac9f3621945be8063dfb791faa1a1e3e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0b6af21dcea97dbc4aa167c7270745d4.jpg" group-title="酷狗颜值" ,小鑫1127
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_343927029.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438757997&txSecret=d383c6bb4e0201d94975403e921286ea&txTime=6B32A825&token=0-51047902-0-1010-7-1000-6b31ff65-8d3746c4d75287640aa68eaa411b437b
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1994997579.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460268015&txSecret=37c1933f166da57d4a433ae794d5afc5&txTime=6B32FC2C&token=0-50953687-0-1010-7-1000-6b32536c-05bf85813a036132e4018c3b428c3207
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2b9ad61a338301d029d4c27dcbc6f309.jpg" group-title="酷狗颜值" ,MJ奶桃
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1839422915.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460268122&txSecret=bb6b2d7b4dfef5156de11243d6ebcba1&txTime=6B32FC2C&token=0-5290180-0-1010-7-1000-6b32536c-27efa15e64daa0cc399611502a94ebb4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/63684b91a51bbea6ca91f4f3b9295e2f.jpg" group-title="酷狗颜值" ,蜜诗诗
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1798202410.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460268474&txSecret=1595ae1305af13be1d70ebd28f2a1a58&txTime=6B32FC2C&token=0-6905368-0-1010-7-1000-6b32536c-4606a904223b25737962a4c184b8a7ef
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c18098d6b2773246c03689ab161c2312.jpg" group-title="酷狗颜值" ,狸仙子
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1002510086.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269055&txSecret=8c8e83cac1af68acfb90a25a383357e9&txTime=6B32FC2D&token=0-2814161-0-1010-7-1000-6b32536d-777f51f9f10a59af125828af4e67640f
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/afd71cd27255e0f7342a2ad2c5249dc3.jpg" group-title="酷狗颜值" ,yoyo酱紫
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1188069005.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460268922&txSecret=4917cff8b97d5e643b556d00fb200dbe&txTime=6B32FC2C&token=0-3921067-0-1010-7-1000-6b32536c-4fd04043384563ea0926f55acfc2cb3f
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/38a9e94d3d033716ab2707c81599c43d.jpg" group-title="酷狗颜值" ,锦鲤歌者萬辰熙
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_170631612.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460268951&txSecret=8666d58c90d29dc396b871e0317cfef8&txTime=6B32FC2C&token=0-2454619-0-1010-7-1000-6b32536c-ea5f91628e5c8988bc8205fa6e6716d4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9aad50bb8cd17d7bb5a0b62b725e8fe2.jpg" group-title="酷狗颜值" ,巧乐兹吖
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_324786241.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269170&txSecret=e8cb15f7369b45d07bcb3cb10b1efb50&txTime=6B32FC2D&token=0-1303610-0-1010-7-1000-6b32536d-da09b2d32f73452d246bc40ba3678a48
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c838c37c0bcec94e6282916539edf1d3.jpg" group-title="酷狗颜值" ,丹妮Y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1197102722.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269127&txSecret=e1f69767080ab0de0f9d090dd0e078d5&txTime=6B32FC2D&token=0-1525963-0-1010-7-1000-6b32536d-0c5c7704393c4bcd247965b6fd94b38f
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ed22fbf201426a199847575aa326f9e8.jpg" group-title="酷狗颜值" ,7y王晴韵
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_977264374.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269199&txSecret=c445cbf4147b94628c0999a3971db384&txTime=6B32FC2D&token=0-7176938-0-1010-7-1000-6b32536d-67dcdfd4ebd702649f84d31c622ea0f6
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f890fff7f14c2e1dda11571b1dd9390d.jpg" group-title="酷狗颜值" ,DM张七喜
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1881215842.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269156&txSecret=807c11249e25268671d0eeabcdd0d7a8&txTime=6B32FC2D&token=0-6957842-0-1010-7-1000-6b32536d-a234cb34d0635a410a42218a5ffa0436
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e4266d6fc7bf2db37c4834236dc989af.jpg" group-title="酷狗颜值" ,洛淼淼77
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1421540612.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269461&txSecret=b9ed4949b7c0dde568fa0d0b2c1121b8&txTime=6B32FC2D&token=0-2960621-0-1010-7-1000-6b32536d-be98b28bbab66be291302c08fc36f834
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/33512dcfce44a400da2cc8665e5c410e.jpg" group-title="酷狗颜值" ,兔兔很幸运
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2056976699.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269681&txSecret=613b0c9f2720a1de10adeca88b1b7a2d&txTime=6B32FC2D&token=0-7283170-0-1010-7-1000-6b32536d-1ba717197fca9ca6e7a6f24eb264ed28
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/157e4896646ccb8481ca124f2cd13fde.jpg" group-title="酷狗颜值" ,妮吖吖
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1169609051.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269950&txSecret=aa7e0951edf21f149fcb004a7922825a&txTime=6B32FC2D&token=0-3243805-0-1010-7-1000-6b32536d-7a65e963b261631ee93b1a75c22f37e3
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/aaca0c5054e40dd80ba00db54a3f8357.jpg" group-title="酷狗颜值" ,腾东姜南
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2256239228.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460269890&txSecret=8dff6b5ee7ef28b31cc4bdfa3b8a9c8f&txTime=6B32FC2D&token=0-50782545-0-1010-7-1000-6b32536d-97189c772bfa4b1455a7f00bbd3f8c87
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7e5e9798e10f73729f54195272457937.jpg" group-title="酷狗颜值" ,关文迪Venti
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_92021975.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460270276&txSecret=c481c10d0d19609ae16e1b53bffd860c&txTime=6B32FC2E&token=0-1051218-0-1010-7-1000-6b32536e-4f5a748f4168c99f8d081fdd71a889ba
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b1e52375447627a06a7d57378fc814fd.jpg" group-title="酷狗颜值" ,茶茶不喝茶o
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_175361887.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460270130&txSecret=ff83421216c6b6e7ce6c4f036002a284&txTime=6B32FC2E&token=0-50797686-0-1010-7-1000-6b32536e-2d2bfdc54364f282d2a8731ea327a069
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b1d05d1e5c1fa6133f8706331205d41e.jpg" group-title="酷狗颜值" ,歌手乐乐yh
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1387988889.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460270408&txSecret=2a8f3db2944f0bec6badae96a93e3f4b&txTime=6B32FC2E&token=0-50791314-0-1010-7-1000-6b32536e-0246013f27a152a398ea4b2cda39842b
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/94e7a39cc2c8cfd31f866aacd7a43dc4.jpg" group-title="酷狗颜值" ,苏苏哎I
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1504633354.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460270379&txSecret=f4c8d7dc82a82b8557539696386d413d&txTime=6B32FC2E&token=0-3572376-0-1010-7-1000-6b32536e-33d005c4fdcb682bad222458511e8c30
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/61e80544b5f59f72eb3d91935284ac98.jpg" group-title="酷狗颜值" ,钮祜禄短尾
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_123471452.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460270629&txSecret=3df62e2605a1d7a9cf94cac8f84f56a6&txTime=6B32FC2E&token=0-51204948-0-1010-7-1000-6b32536e-f85d408d803c8048be20e5b7e0b59935
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bf25f40fd9906be895ed1bd2c20a93e0.jpg" group-title="酷狗颜值" ,玥猫子
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1855515218.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460270589&txSecret=98771240d67c94a28f652547f05230fa&txTime=6B32FC2E&token=0-5439731-0-1010-7-1000-6b32536e-83cb9f70b114da1048f3917b2e0e048b
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/351ee502e6d9b531301cdfc38faeedc9.jpg" group-title="酷狗颜值" ,玲宝o
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2024674526.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460271050&txSecret=d4aa5a8e6dd8e61c9d22fc1da9989b61&txTime=6B32FC2F&token=0-6980151-0-1010-7-1000-6b32536f-9e737c3f0fa1ac03947494236fb37f70
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fd6d5f1bc2dc52980356d99595c25341.jpg" group-title="酷狗颜值" ,羊娜娜c
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1262580606.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460270960&txSecret=e41b10824921ff117cf9c05b0e2133f1&txTime=6B32FC2E&token=0-1597934-0-1010-7-1000-6b32536e-8493784f0065c2b3b61c7fb60e467c50
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9b999329eb4e4c787647dabef6cf5bd0.jpg" group-title="酷狗颜值" ,Mar空气
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_108581901.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460271431&txSecret=460bfa82f3365ce94fb6e3d4b4ce3c8d&txTime=6B32FC2F&token=0-1052670-0-1010-7-1000-6b32536f-f75627b34a24b6f29159b19386ca5751
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b755e457974860c324f16b45ed932243.jpg" group-title="酷狗颜值" ,晨冰
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_907868064.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460271304&txSecret=bd974c35626ba149a637c8fbd538f76d&txTime=6B32FC2F&token=0-1647258-0-1010-7-1000-6b32536f-4710f49cc6dd11e972b51a741e22ad00
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/cf77686a58b3e922518d8f8222636d26.jpg" group-title="酷狗颜值" ,童雪棋
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_168806171.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460271565&txSecret=321de0b6be8f580f7e032a6bb6950407&txTime=6B32FC2F&token=0-1086702-0-1010-7-1000-6b32536f-ae44a717a047c16db6a25e640f93547b
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0bb4b099d26e5cbc130c49a30151fd47.jpg" group-title="酷狗颜值" ,李大仙OST
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1391886117.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460271672&txSecret=1d8d8a44e2640d94ab40d41e7a1b58e0&txTime=6B32FC2F&token=0-3693495-0-1010-7-1000-6b32536f-e9e52f76bf8ce95ef0e42323c482542e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fad02b1ab0c26a77afe31d70d721f1d8.jpg" group-title="酷狗颜值" ,宛初初
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_197638125.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460271431&txSecret=9369f2b75e6a1e0820d0137b6869e7c6&txTime=6B32FC2F&token=0-1794328-0-1010-7-1000-6b32536f-036237e3d25b9b6c5385c27cdb80791e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4e67751955471a4f705189a89c6c8345.jpg" group-title="酷狗颜值" ,7y珞柒
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1416044875.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460271725&txSecret=e308cbeb536b33285bb3aaf5ac10b4f4&txTime=6B32FC2F&token=0-3020654-0-1010-7-1000-6b32536f-c54045a284985991dcb939f687ff18c0
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0ba3cade1f0f01add71e635604eb04fe.jpg" group-title="酷狗颜值" ,烟雨少女团
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2182419516.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460272180&txSecret=c40d5c6fea7e05b823532dcc79f600aa&txTime=6B32FC30&token=0-51204216-0-1010-7-1000-6b325370-ad74cdf025d1dc5190cdf21a3e09cc5f
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/aab7568f07f166604f805396fd9a1ad7.jpg" group-title="酷狗颜值" ,Dr靜兒
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1354172502.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460272437&txSecret=40a8e828bd8e8b89be264c5df95fd951&txTime=6B32FC30&token=0-5212063-0-1010-7-1000-6b325370-943982ee1ebbb0c8b0253d2b063d8915
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/49a30fbaabd8789fc9ae3066f9f3dd07.jpg" group-title="酷狗颜值" ,幸运久儿92
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_28134460.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460272595&txSecret=6a403c2cf1dcf10a33608cee1607fc32&txTime=6B32FC30&token=0-1026948-0-1010-7-1000-6b325370-27006b710e4df02253e0642803e58880
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a73c096c2be422c081a181b59d1479f8.jpg" group-title="酷狗颜值" ,DS软糖1
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2610407110.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460272419&txSecret=6c2295f4f95bfad12dc116ddda3c2097&txTime=6B32FC30&token=0-51097587-0-1010-7-1000-6b325370-9111f602c93029e0b600d023113ba881
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/584d6cd61e094a392a4408d5596b34ca.jpg" group-title="酷狗颜值" ,水晶娃娃0606
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_302010640.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460272614&txSecret=21094e35600cfa05157fe247169d3e7b&txTime=6B32FC30&token=0-2762605-0-1010-7-1000-6b325370-a39a6e0fff5c0d9ed761c337830eb8dd
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e787806591853032dbd6375f805bac7e.jpg" group-title="酷狗颜值" ,薇薇
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_139848935_low_avc.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460272193&txSecret=c232f7c0beaf889773f3c6eb7986416c&txTime=6B32FC30&token=0-1069053-0-1010-7-1000-6b325370-4a4280af10ca861958dc470bb4b43d28
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2b3a1c87a45cae173519e83fd36cc289.jpg" group-title="酷狗颜值" ,猪猪侠zzZ
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_670862816.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460272587&txSecret=3bec5b8fe9f7ace0efe0195c5285cd1d&txTime=6B32FC30&token=0-4630165-0-1010-7-1000-6b325370-15353a6ce663f3daf75f546ba5c51b5e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a9dfbe532a2e67d49e8b302cba7555d6.jpg" group-title="酷狗颜值" ,是夏末呀
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1975335359.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460272734&txSecret=5e81e7d91f3cabb74c1aabb5d8cc1ca3&txTime=6B32FC30&token=0-6183971-0-1010-7-1000-6b325370-19d652f2b492887c01b81bf3bd96c02c
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/489295cc39cb5fdf47a11759ac36f088.jpg" group-title="酷狗颜值" ,最爱琴三岁
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1328638784.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273075&txSecret=dccd4e3e6d7ff4bb0fabc2cefac4910f&txTime=6B32FC31&token=0-3536178-0-1010-7-1000-6b325371-d71f4d6614a1006b9da29f707979b4d9
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c06be65a70f81a5ec0728c1da8992cba.jpg" group-title="酷狗颜值" ,尹酥酥Mua
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_249773158.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438757635&txSecret=9536190e6978274b7b3b13efbeaa0580&txTime=6B32A825&token=0-1408319-0-1010-7-1000-6b31ff65-17f79052ee7c0c091c11a974d8f2f2db
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bb4676909528608fabecabfb76a7c63c.jpg" group-title="酷狗颜值" ,XN小虎牙新主播
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2581256594.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438757634&txSecret=68f24a79d67d900f58838f07e61f397a&txTime=6B32A825&token=0-51084296-0-1010-7-1000-6b31ff65-3e1c2193556d11a13340e18f11ffc6f9
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9b722b72adc7d3399eceb19e90a19dbc.jpg" group-title="酷狗颜值" ,可可Mm
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2291475328.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438757450&txSecret=46b7cf44678d8fa43b836a0386528c02&txTime=6B32A825&token=0-50867270-0-1010-7-1000-6b31ff65-324ae48b87535b8046b9c62ada0c3565
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/87ddfbc729e0bb543d752d6fde7d7bd3.jpg" group-title="酷狗颜值" ,幺幺少
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2607135748.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438758069&txSecret=f13949f831be6651ebf5c68c9c9a49fd&txTime=6B32A826&token=0-51096395-0-1010-7-1000-6b31ff66-4cea16122d24a5096fb73e9277a7b303
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/48f0cdb6568011959b9d9c50f0167a11.jpg" group-title="酷狗颜值" ,苏小麦66
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2578263094.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438757999&txSecret=07789f8cc86dbd88214165b9efb79a54&txTime=6B32A825&token=0-51203064-0-1010-7-1000-6b31ff66-aae04fe8b2e1e69f1bd01b44f6b9e333
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b897113b1400bf99a535b36000aaa7cf.jpg" group-title="酷狗颜值" ,o小喵碎碎冰o
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2614350399.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438758376&txSecret=67aed11d8a33792343b5d7e00fae82ef&txTime=6B32A826&token=0-51201523-0-1010-7-1000-6b31ff66-cdb80b51feae198f116d7568230872c6
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f10adc6aa670f55d1a8b93a7dc9554c2.jpg" group-title="酷狗颜值" ,是乔儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_262374595.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438758468&txSecret=ca005c11aaa016d869cb1b8b959dad9d&txTime=6B32A826&token=0-3716091-0-1010-7-1000-6b31ff66-86258403cb981198d591f7d9a45ce3d9
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/09eb72b7c012f1b00571f478c8b9665e.jpg" group-title="酷狗颜值" ,a圆圆的团团
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2509754480.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438758416&txSecret=dc4dae31327f1bdf30020a0c319e463a&txTime=6B32A826&token=0-51080793-0-1010-7-1000-6b31ff66-2ac1bf74f871a9a06b7a9bd275b4444a
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/07b4c29390eeec28df019a438dd70cdf.jpg" group-title="酷狗颜值" ,XN七月耶
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2388999574.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438758682&txSecret=165d18e2284aa934a5668f0568c243bb&txTime=6B32A826&token=0-50924707-0-1010-7-1000-6b31ff66-f7787c221f6ed7c68482eed3f20d59ae
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b1da856a6c5ff71c7c61887f97f06c6f.jpg" group-title="酷狗颜值" ,开心昂丶
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1511371312.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438758955&txSecret=a3e52d1616386c38029a964dd4d6e466&txTime=6B32A826&token=0-7035027-0-1010-7-1000-6b31ff66-ec5d101ccda17690be2095e47715d5df
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/1506e3780c627af63c72c571c51bb28d.jpg" group-title="酷狗颜值" ,小玖儿A
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1149039732.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438758747&txSecret=e2004b1857ef9d9b5c2d571eec7d434c&txTime=6B32A826&token=0-50972027-0-1010-7-1000-6b31ff66-8a9337ae61df9970bdd9af3343f60068
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_249773158.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273451&txSecret=af893978fb0c3375bda40ce620d37f7c&txTime=6B32FC31&token=0-1408319-0-1010-7-1000-6b325371-5a0c8b3adc66ef774759dbdec0f14d79
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/dc6c9764ece30ea5f06df3f19565e423.jpg" group-title="酷狗颜值" ,CS穆帅桂英
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2574218407.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273556&txSecret=50e20e4f9bc74370667115687a40ef36&txTime=6B32FC31&token=0-51083194-0-1010-7-1000-6b325371-c672e3450d10fb838131e37d01d634ea
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0700432e7e325979220ab186e9034471.jpg" group-title="酷狗颜值" ,一奈奈o一
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2073795391.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273564&txSecret=8242857417bf83cb36538e041dabc04d&txTime=6B32FC31&token=0-50872989-0-1010-7-1000-6b325371-f7eb5e6e04ce867cd4f74df42011ba88
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/954877b8a981d5f04db5c4a63d906053.jpg" group-title="酷狗颜值" ,是一只鱼呀Y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2575474142.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273613&txSecret=bfa147577248a898be8936b717dac7c4&txTime=6B32FC31&token=0-51097590-0-1010-7-1000-6b325371-ef3cd5e35750fc85fed998fbd20ac300
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fd4bfdacdbdb8641077b6d8b514ea9d2.jpg" group-title="酷狗颜值" ,奶糖可奈斯吖
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2015706249.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273727&txSecret=55f18bbb94de92b5f30d0cd39f5140e8&txTime=6B32FC31&token=0-51080569-0-1010-7-1000-6b325371-c1eaf2a12fa5ff2ed3c9ace1d66ff3b5
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/205630a9f42337590cda5242ef9372ec.jpg" group-title="酷狗颜值" ,依小涵一nikeer
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1628234119.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273701&txSecret=1b6bbf5b3f707da356aaa085d67c83e1&txTime=6B32FC31&token=0-4134386-0-1010-7-1000-6b325371-3f7c783c55d9370fd6415acffb416d60
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6c34a65795d38346f92d646658ba620f.jpg" group-title="酷狗颜值" ,YH哈尼o3o
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2483528838.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273996&txSecret=4e51255efe0aea13db622903c0191102&txTime=6B32FC31&token=0-51032494-0-1010-7-1000-6b325371-6810488d82f6c464400b7d2f50d83830
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fa76c7041e0d2b09b91b1dfd32d6ff1c.jpg" group-title="酷狗颜值" ,江图南
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_387388887.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460273905&txSecret=bb2381f35fbd154d7154472852213c7e&txTime=6B32FC31&token=0-6946492-0-1010-7-1000-6b325371-2eda9205c63ba622c4a69177c1c84cf6
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8ed13b8431de0ad4b4364652a71cf670.jpg" group-title="酷狗颜值" ,卡卡崽o
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2219577516.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460274649&txSecret=85ba4f51c308648dfef403d276057b09&txTime=6B32FC32&token=0-50670956-0-1010-7-1000-6b325372-1adb6ccc2242db6a848a9a3988bb2e66
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b5175ec499edc30a74d72944378875fa.jpg" group-title="酷狗颜值" ,洋柳儿r
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_235630400.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460274499&txSecret=84aa0db3377e50c28ec4db76ddf7d9ec&txTime=6B32FC32&token=0-1216424-0-1010-7-1000-6b325372-194251f9ee4b64ec8de970ba785fc8d0
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c48510b3948ae85b6396f25a38ed87e4.jpg" group-title="酷狗颜值" ,慕斯
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_330632637.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460274477&txSecret=be7e4b0edd04a50dec37d506227c9de2&txTime=6B32FC32&token=0-1540950-0-1010-7-1000-6b325372-10a5c1835dfaf45d423110651354f526
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/1ac087288134dfc29d7ff100af058dbe.jpg" group-title="酷狗颜值" ,我好想进步阿
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1205564458.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460274547&txSecret=ebfb97f57ea68441bd7def8304c06be4&txTime=6B32FC32&token=0-1525789-0-1010-7-1000-6b325372-8c8a37d6ce694400a4657079ddcae024
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4063cfb453ac92ca739cedbc5a4b0361.jpg" group-title="酷狗颜值" ,穗穗平安L
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2083625152.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460274813&txSecret=9846c1ac7c1015483d7e9b809788731a&txTime=6B32FC32&token=0-7349439-0-1010-7-1000-6b325372-e1c8ec71152808042086587f06ba64b2
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/20b66fe881d09c92d48af646b566b7f2.jpg" group-title="酷狗颜值" ,湖北岗岗
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_243198542.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460274762&txSecret=d00bfce7710e239642975d4fe3056309&txTime=6B32FC32&token=0-1349072-0-1010-7-1000-6b325372-5b2a72dc1cf26cf3ec0d12807d989918
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/07e384c4d6930473cee85517a7dae10a.jpg" group-title="酷狗颜值" ,顾仟荨y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_732235269.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275026&txSecret=1b59b1f5c55ea984ec0f0b1a33fbafb9&txTime=6B32FC33&token=0-3961510-0-1010-7-1000-6b325373-6c1a2d6a4d9245f03c000970c23ddd54
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4eba2f391355b04bfce67e91abfe3c89.jpg" group-title="酷狗颜值" ,DS元元
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2577606752.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275088&txSecret=8ba2d7b232cf15b936b44c163c3d780a&txTime=6B32FC33&token=0-51098576-0-1010-7-1000-6b325373-39c6c73d9e2afeb424a441f067d6e522
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ed7fdca83455d6ad03114c9bef7d7379.jpg" group-title="酷狗颜值" ,九月ar
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_84825783.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275477&txSecret=8806c01f6f87a9c5074591d65b449c06&txTime=6B32FC33&token=0-51204862-0-1010-7-1000-6b325373-8e0e8272a66ca016f9f83b481ee53fc4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/047f2f7cddd7d164f1f6e9524fb4a700.jpg" group-title="酷狗颜值" ,I唐瑶
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2504157636.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275621&txSecret=404b0cd200a810fbfbbb0a47d4749c63&txTime=6B32FC33&token=0-51048598-0-1010-7-1000-6b325373-2a59c1535dd369c995b4f3ccbf26a989
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/18ff5b08f0b0b75971de9bd45bfb069f.jpg" group-title="酷狗颜值" ,L泠娜
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2625651849.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275665&txSecret=dc8c608cff3ef584caec54e6a3010fb7&txTime=6B32FC33&token=0-51203862-0-1010-7-1000-6b325373-14327ea8dba9310a8428a150e7f35523
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/65687626195f95ae57236b76807aaf4e.jpg" group-title="酷狗颜值" ,南乔Echo
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1408418332.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275609&txSecret=ddec36f097f1454440c0b747205d267b&txTime=6B32FC33&token=0-51206395-0-1010-7-1000-6b325373-06dff7388a2040838754c57648c8f250
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/64e81688ff55e692d98c43d26ad0c913.jpg" group-title="酷狗颜值" ,刘茉莉cc
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_351135122.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275837&txSecret=d616a6b90f380c140357f710ff95e19f&txTime=6B32FC33&token=0-1343081-0-1010-7-1000-6b325373-c178c100d844af52ccbe5030101cabf3
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f470ca46680471ba497c557e38ab308d.jpg" group-title="酷狗颜值" ,子杰seven
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1380770018.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275968&txSecret=357938a9e17e0f7be292845e1cdce3ae&txTime=6B32FC33&token=0-2850829-0-1010-7-1000-6b325373-edc4f77ab08a114e0c40a483dcc18039
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5043a8f94609977a014578d6f8e89145.jpg" group-title="酷狗颜值" ,z月亮呀
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2554112079.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460275719&txSecret=2945a9756ffb7670e72ace8708aa95c3&txTime=6B32FC33&token=0-51090627-0-1010-7-1000-6b325373-bf0cda455278bcb0c6398bb752e09682
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9a9999fbc243f9e3dfd2c2c5c5014b9d.jpg" group-title="酷狗颜值" ,婷子
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1265664415.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460276127&txSecret=1416f36f7353e42f6cbda9ca4e114f88&txTime=6B32FC34&token=0-1626075-0-1010-7-1000-6b325374-ebb93071ea06f927891c9345c7b2dd18
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9c2af282273fcc935107f59a2866a035.jpg" group-title="酷狗颜值" ,糖狗狗不狗
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_58723053.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460276413&txSecret=556397a09a05d1fd28e415fef264ae14&txTime=6B32FC34&token=0-6197293-0-1010-7-1000-6b325374-c62ab4e5a38457a77157052bfd704e73
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5927561415f6c6725d2b584cf4d4922b.jpg" group-title="酷狗颜值" ,灵铱28号生日
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2449008052.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460276674&txSecret=fae501fe9b61d7e4e4a2f74ad5bda2cf&txTime=6B32FC34&token=0-51054347-0-1010-7-1000-6b325374-5503cf9534d45448adf1e74ae97307f0
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f0d599a405a18867370a1ce68269492a.jpg" group-title="酷狗颜值" ,小铁锤呢
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1311650423.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460276723&txSecret=cf7cb611033725dc8ae9f8895165b356&txTime=6B32FC34&token=0-2483594-0-1010-7-1000-6b325374-2973685e2418190741b2bcbc7d083061
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/400582457512b7a7c582e2704afe4697.jpg" group-title="酷狗颜值" ,林栖月o
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2258250478.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460276875&txSecret=dda8e22b80d648d867471416c6ed7f5e&txTime=6B32FC34&token=0-50825159-0-1010-7-1000-6b325374-517e01838400eec3cc56247ebf628ee4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/44fb6c60920e425474979c8f11201caa.jpg" group-title="酷狗颜值" ,小栀晚吖
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_289657022.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460276937&txSecret=06ccda1a2d574c8a71c1c34caa95f544&txTime=6B32FC34&token=0-51068532-0-1010-7-1000-6b325374-8e082cda4c6a0768030dcd17e9efde28
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/248c35882f36d185fbf309a85b7e6aec.jpg" group-title="酷狗颜值" ,唯一z王国
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1260832714.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460277085&txSecret=472b268fc961eb4fa4b15e5fa2ab8c0a&txTime=6B32FC35&token=0-1597291-0-1010-7-1000-6b325375-7d31c7679f437eb36193c036d88d6f0d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0f641c4985d800fbc990fa160fa96250.jpg" group-title="酷狗颜值" ,古筝包包
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1258577883.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460276938&txSecret=a7a21e8df0f5bcc4dfa68e0f3afd5633&txTime=6B32FC34&token=0-1619729-0-1010-7-1000-6b325374-8c791664402f6caa2cdff32ac3aa6afd
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5c075529f0a51665fc2c5646d3a90995.jpg" group-title="酷狗颜值" ,AM柏柏
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1579189152.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460277224&txSecret=5bde37001aba414e00416ef0e3d01ec0&txTime=6B32FC35&token=0-3869314-0-1010-7-1000-6b325375-9ca6399ec504e8710e52aba155a85f10
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8de5a24ea22f97e27b915eb904826a34.jpg" group-title="酷狗颜值" ,Top唱歌苏清儿
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_152361922_low_avc.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460276681&txSecret=3bd937afdb8ecb5ac72d8ee77e8ef19c&txTime=6B32FC34&token=0-1076197-0-1010-7-1000-6b325374-98aa7c018d122ed1590857299c11a622
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/742c947b46810fd40d7917551c839475.jpg" group-title="酷狗颜值" ,Hero阿首
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_69215621.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460277556&txSecret=43a509a393771e2778581c7cf5a76d00&txTime=6B32FC35&token=0-1481623-0-1010-7-1000-6b325375-bbf711662cb77927c16c2b2ce73422a5
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5e3836c69443b7e661722e99038f5a1a.jpg" group-title="酷狗颜值" ,S穗穗s
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2528668505.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278111&txSecret=a573951c8275241334d1b4cef3ea1fc8&txTime=6B32FC36&token=0-51062646-0-1010-7-1000-6b325376-c0ac47f32d539b2d71cd89cc4251e284
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/31a6da8d87e7561dc9e08371303d9350.jpg" group-title="酷狗颜值" ,银耳汤o
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1079980297.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460277719&txSecret=017f8a4a919c02aa33061f051c6f7f27&txTime=6B32FC35&token=0-3151389-0-1010-7-1000-6b325375-0436714f79c947a94ad21678edf34bca
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f4b0a3b1a34e5cdce7c8416243f76eb8.jpg" group-title="酷狗颜值" ,a小晴儿
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_387933105.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460277949&txSecret=313b0d7443c0ed9f503daad28614a291&txTime=6B32FC35&token=0-50627975-0-1010-7-1000-6b325375-c845b2173f7e83466ccd71da43e37d00
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7e410c3a2809db8cd97920a32c388150.jpg" group-title="酷狗颜值" ,夏达达a
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1130282791.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460277939&txSecret=8a125c4a613d14d58833e6a1172bbc8d&txTime=6B32FC35&token=0-1412804-0-1010-7-1000-6b325375-51c899d26a282af312feef5f01aeca7c
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c1076a7effdbf1553a9e445f60bd6212.jpg" group-title="酷狗颜值" ,SS温饱饱
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2606069979.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278098&txSecret=3f9f4fb92578487e0296537000d3a0e0&txTime=6B32FC36&token=0-51097576-0-1010-7-1000-6b325376-ce2312b4bf81b8c98109975787c6bef9
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7c647db56849a7911ab7ab3cfde45fbe.jpg" group-title="酷狗颜值" ,顾六一baby
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2082985000.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438758735&txSecret=5cc156c5411bed2d4188c35d3f12d623&txTime=6B32A826&token=0-7328575-0-1010-7-1000-6b31ff66-c18a1ee3361d798c093b9328d79a5d6e
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a540adf61588d9a7fc8a13cc6b58e774.jpg" group-title="酷狗颜值" ,少御礼礼i
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1406267290.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438759173&txSecret=80fb697a018f59286fcf1df4ade586ef&txTime=6B32A827&token=0-6984610-0-1010-7-1000-6b31ff67-5e05af68fa0960f35c6e3264fbcc9af2
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e50544a7ce7bc1cd4177468308bd257c.jpg" group-title="酷狗颜值" ,yw雅寻
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_104498095.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438759841&txSecret=1f838ac2573bb8fe474fc80c390c1ade&txTime=6B32A827&token=0-6029785-0-1010-7-1000-6b31ff67-c03529341f9e2d60526da23d0a8a62ce
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7e7b8dc62f41c57a2128d6fff37ecba6.jpg" group-title="酷狗颜值" ,广东诗婷
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1055547998.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438759381&txSecret=8ddc73540cf4fee28d6004bd6128cf0f&txTime=6B32A827&token=0-5190452-0-1010-7-1000-6b31ff67-171b16af18babe3084451f8a83b899cb
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8a3d3f1c5475660e5d3e36260a1a13a1.jpg" group-title="酷狗颜值" ,Vv琳儿
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1194298246.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438759413&txSecret=8610f7807015a51b7ec37e615c7a362d&txTime=6B32A827&token=0-1505827-0-1010-7-1000-6b31ff67-c4e609605d6f7e5b37c64c1e4effe914
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/632fe9a80671b9bbbf7fc81b584c127b.jpg" group-title="酷狗颜值" ,山东大酒窝
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_380585097.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438759653&txSecret=a7cc9744f59236e258a17c95b4de2bf7&txTime=6B32A827&token=0-1379802-0-1010-7-1000-6b31ff67-ac2f8510acf62372e0002f074b754d35
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/93fd9d7c13fd22d70d7f6882c67bd2ee.jpg" group-title="酷狗颜值" ,七月Peishan
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2074843926.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438759343&txSecret=9e75d7f328fb425d06d5b8b284c3c8ac&txTime=6B32A827&token=0-51090323-0-1010-7-1000-6b31ff67-61b431a8972db106d7fa223be79c34ed
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0f027c34e0b0aaecfa3202ff7cf05495.jpg" group-title="酷狗颜值" ,新人典典吖
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2571703696.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438759868&txSecret=de3dd6b13b63d674c442e7ac28e804ff&txTime=6B32A827&token=0-51082704-0-1010-7-1000-6b31ff67-5e2b361e7e4dd6533a4a21226816fb7c
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8bef72c86eb4ef9a07b29882fa7877f6.jpg" group-title="酷狗颜值" ,艳子a丫
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1315706512.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438760455&txSecret=96e4fcf7f609308f6bbcc7916f66bc47&txTime=6B32A828&token=0-2518691-0-1010-7-1000-6b31ff68-8380a15d7247a4e74c3cf0832bc64fa6
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4cd4d504ba29a56f84dee71160a40949.jpg" group-title="酷狗颜值" ,真名有雪x
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2086175923.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438760235&txSecret=cbc842d2c7edca506770d5df7cd2abbb&txTime=6B32A828&token=0-50376141-0-1010-7-1000-6b31ff68-0cc6e3adcd0f0e6884021ddff7d5f2ff
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2082985000.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278224&txSecret=84fc220fa70928ca6181d663e5797beb&txTime=6B32FC36&token=0-7328575-0-1010-7-1000-6b325376-bbb197a739a2185921c77b2200998e87
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/39ffb7940d24ef141b58673bc9f8ef12.jpg" group-title="酷狗颜值" ,小鱼鱼Felix
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2285314056.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278248&txSecret=238b93de4c85a9d03b537c61d5fa2f21&txTime=6B32FC36&token=0-50846192-0-1010-7-1000-6b325376-7d52e920dd6702c11ba3a5de96f43b43
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b9e45aa6a30c0e0972b8dad0f780514d.jpg" group-title="酷狗颜值" ,惊鸿仙子
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_392251291.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278557&txSecret=f816b638581f2928a54311fd2af96667&txTime=6B32FC36&token=0-1489526-0-1010-7-1000-6b325376-1732fa826d8d57030051f4490163c5d1
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/56f63069170e96818b0b34b7d4ab2c07.jpg" group-title="酷狗颜值" ,四川罗婷儿
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_241077344.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278496&txSecret=5888ad34ae7fe4a75d1886030416e9e9&txTime=6B32FC36&token=0-1241623-0-1010-7-1000-6b325376-0c35d66cbda1d233e5ae31d995015699
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bbd74c23ad9944d06744beb4bfd001fa.jpg" group-title="酷狗颜值" ,你好梦涵
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_312763824.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278817&txSecret=c043bac790dd74e2cc3f6968ad10be60&txTime=6B32FC36&token=0-1290752-0-1010-7-1000-6b325376-f36b3f144bb99fe3c10915651d1ac168
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/13395ae09f8c0c00f96a894aba12f7fb.jpg" group-title="酷狗颜值" ,一小玉米一
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_381526501.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460279012&txSecret=c4075a2367e41604c5e9de15246921f6&txTime=6B32FC37&token=0-2428485-0-1010-7-1000-6b325377-6d6505618c06df36f3e819e382587ac3
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f951563616bd986ef228b2eb9cc7d9cd.jpg" group-title="酷狗颜值" ,滚滚d
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1136130742.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278961&txSecret=c173e103bf1fafe071574ad0939d4966&txTime=6B32FC36&token=0-50817841-0-1010-7-1000-6b325376-69113fdbd0c6a0ba67ac3f6daca3ecf2
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/faf036f8a010f9d74ef587f29eb8d577.jpg" group-title="酷狗颜值" ,7R梓宁
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2179756105.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460278975&txSecret=814b1a243849e7a7143ac3d7ea0b03e7&txTime=6B32FC36&token=0-50561749-0-1010-7-1000-6b325376-65997e435fa573ed29113d0aa64ef033
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/75bec8174dc0c0736746c959c33cd198.jpg" group-title="酷狗颜值" ,心动小曲u
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1991920676.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460279299&txSecret=211b2c1c38c11575e6e21df404b2aee0&txTime=6B32FC37&token=0-6732769-0-1010-7-1000-6b325377-125ff3b568d21c15a18f1b8eeaae614a
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5f4f40a17e06eba4f4c2e285f40adce3.jpg" group-title="酷狗颜值" ,恋心i丹颖
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_393751320.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460279315&txSecret=caafae7aff5872998816bef36fd31c26&txTime=6B32FC37&token=0-1404728-0-1010-7-1000-6b325377-672e2f85f5597f40fbfa424329c0ac7c
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f609e28712adfcd0d0ccbf8e947c6cd5.jpg" group-title="酷狗颜值" ,GK呦呦
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2395870223.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460279454&txSecret=d456c6c3850cdba7c674bd4eb065089e&txTime=6B32FC37&token=0-50929868-0-1010-7-1000-6b325377-e41f2a9f07d97d5cb8612da62410ded4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/470576f7109738af3c7871e108b22764.jpg" group-title="酷狗颜值" ,甄甄真不错
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_952799744.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460279500&txSecret=c864810684335cdf2241ae03d60af559&txTime=6B32FC37&token=0-7361468-0-1010-7-1000-6b325377-1cfa5e66c24cdfefb0ee5f3ce4600d49
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ac07a3ba2e34a813f5573dd8d616a37b.jpg" group-title="酷狗颜值" ,陆十亿DDA
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2076027062.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460279842&txSecret=ca3d9b08e03b0b2e921b8a6e6d7cd36b&txTime=6B32FC37&token=0-7393174-0-1010-7-1000-6b325377-563837dbb1b59b7903f56cc5bc0713c3
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2ea522b36d4f306f1aeae198ab791372.jpg" group-title="酷狗颜值" ,金鲤七七
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1520421328.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460279953&txSecret=a8d3d92a697c22047a0447cdce6df5ec&txTime=6B32FC37&token=0-50739048-0-1010-7-1000-6b325377-52261d85dfdff39ecef23f76784b26b4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/d91fc797a31bbd7d1175ce50f053b2b5.jpg" group-title="酷狗颜值" ,沈予恩312
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2162211787.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460279948&txSecret=1d1d60472d98f5e94d8c36331fd13870&txTime=6B32FC37&token=0-50582624-0-1010-7-1000-6b325377-ba911f9093f725c7a9468e842af0cb60
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2c9cd095e1e8878b4532ac361c5be823.jpg" group-title="酷狗颜值" ,xm小星鑫
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1350009762.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460280005&txSecret=8a55b6fb8359acca98339e42b767c81a&txTime=6B32FC38&token=0-50695876-0-1010-7-1000-6b325378-dc05cfe286552a67382b21ec32aed5c4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/91b2bb4b99c19cf4cc95e951d7a6f5fb.jpg" group-title="酷狗颜值" ,招财猫m888888
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1263101816.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460280119&txSecret=ec802944402ed769e4233d5e34c18ad3&txTime=6B32FC38&token=0-3282647-0-1010-7-1000-6b325378-63c47d5e63217f1b2dd121f83128655e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f96153a8fe4d5324441e3b935e7cf063.jpg" group-title="酷狗颜值" ,杨小琪y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_359958729.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460280179&txSecret=460bb9f6d9b665e69248d47ef2a2afc8&txTime=6B32FC38&token=0-5061696-0-1010-7-1000-6b325378-25e2951f1d5dd18a8fa2b82d99c1993e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/12aec8f9e63a27111c483a21cc448a7a.jpg" group-title="酷狗颜值" ,恋心i史什么国
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1155764701.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460280329&txSecret=88805809d2252d8b8d72aae47faf6ef5&txTime=6B32FC38&token=0-3802741-0-1010-7-1000-6b325378-5b93f149e1b97a840a95b3bc216d87d4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fa60bdd752c360a12e54bf56e776adb1.jpg" group-title="酷狗颜值" ,女神依依Ya
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_739428850.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460280879&txSecret=90423000f041906fac105cecdfdfcab0&txTime=6B32FC38&token=0-5630329-0-1010-7-1000-6b325378-338f2893f95301127683ef68a077e58a
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/87d4fecbe34d390f8722edf913efa59e.jpg" group-title="酷狗颜值" ,张亦安y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_988618648_low_avc.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460280463&txSecret=86a6c24ff51a1211161ad07f9c963936&txTime=6B32FC38&token=0-3826403-0-1010-7-1000-6b325378-387b5d414de3f3f49ed887f8de96df1d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/83a2f9df6b66290f9b0ced6bb4cdd8ca.jpg" group-title="酷狗颜值" ,QY晴
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2597372909.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460281029&txSecret=5d9217a9b8d929f77d78885aca59bea0&txTime=6B32FC39&token=0-51207952-0-1010-7-1000-6b325379-d95a470dca1e04ccacc1af7dca83c2b6
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ec91e98ef3024fc8fd99c430cb304fc4.jpg" group-title="酷狗颜值" ,小叶子Zzzo
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1469298650.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460281024&txSecret=3360ad0c34072d34b931c5fbddc4cbee&txTime=6B32FC39&token=0-50972476-0-1010-7-1000-6b325379-dd3ae3f9e95781755eb6763a45d1d95f
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4b9bf255493da772e5db83e4eb8d6ef9.jpg" group-title="酷狗颜值" ,苏颜ss
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2576896190.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460281036&txSecret=815c7a2fa9265a4b9e01e35ca5caeb42&txTime=6B32FC39&token=0-51094720-0-1010-7-1000-6b325379-98ef9e2bf7233a4f18961e7f31a0675f
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a56d6b6cd7e1efd3342321e87504632b.jpg" group-title="酷狗颜值" ,星瑶RJ
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2432322452.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460281126&txSecret=ab1302fe8f1ad446bdb3c72daac36aae&txTime=6B32FC39&token=0-50962871-0-1010-7-1000-6b325379-50f0aea8336367edb2fb8dbc56f2d30e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/d552c36a8ac4234e169396bde768bd72.jpg" group-title="酷狗颜值" ,暖暖Ya
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2369229551.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460281296&txSecret=325fec8d0adcc63d527faecb517d8a06&txTime=6B32FC39&token=0-50901048-0-1010-7-1000-6b325379-b6f6d3773ca230fc4d2db175c50d392d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/65df7b86fe773a5e7bb828f712233387.jpg" group-title="酷狗颜值" ,DS小福
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1909867233.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460281225&txSecret=ee2dd6d6cbc8b185f886443e6c976e86&txTime=6B32FC39&token=0-51049179-0-1010-7-1000-6b325379-613c30a54fd73fc52c65dd4c6b0a24d8
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6152d9cfff3ef1fe31e50fbd1bd5d7db.jpg" group-title="酷狗颜值" ,DS竹蜻蜓
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2107845930.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460281885&txSecret=84bbc8592998763f150c4db201218a2c&txTime=6B32FC39&token=0-51204898-0-1010-7-1000-6b325379-bda13781db8dda8d0e761a0c1d4b8c96
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b3cf3dbf0ee1451026decce682c285e3.jpg" group-title="酷狗颜值" ,苏黎ovo
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2046574996.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460281951&txSecret=3f36eb1a7499cf4876197e6fe8e07745&txTime=6B32FC39&token=0-51205752-0-1010-7-1000-6b325379-72507d359a9065ee739822070b939377
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/19bd68a7d3ca184c4affcae6d0c8cea4.jpg" group-title="酷狗颜值" ,七分野lll
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1141349399.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460282054&txSecret=ee2265671de821fb6fa9546bda40f57d&txTime=6B32FC3A&token=0-6206387-0-1010-7-1000-6b32537a-9f776dabceeaa9655895bfb3cf24b509
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/00ce096d126c242447f3f93089267d1c.jpg" group-title="酷狗颜值" ,囡囡N
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2568250402.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460282002&txSecret=e56940a016c188e036878d65dcf43ec2&txTime=6B32FC3A&token=0-51081260-0-1010-7-1000-6b32537a-1e5e259ae3746392ebed23087ff7b0d8
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/05f1957e4dc2c19b08a54bcaefba8065.jpg" group-title="酷狗颜值" ,热舞小舞酱
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2073593337.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460282056&txSecret=04de863bee3b5eb4f13db932280cd13c&txTime=6B32FC3A&token=0-50861524-0-1010-7-1000-6b32537a-5fbc64cad30b6044143315c10d96ff70
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/cefb3b0055e419e32a84a7d6f4ae9fb3.jpg" group-title="酷狗颜值" ,川陌枍
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1846650458.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460282267&txSecret=dd7e00e93f8c3237f6461c7837927306&txTime=6B32FC3A&token=0-5803875-0-1010-7-1000-6b32537a-83c9ef61eb3aa326e001f7802d550dfe
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/53e9b8c12c38ae572f9cc9836c259e7b.jpg" group-title="酷狗颜值" ,小鱼宝a
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2209757999.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460282255&txSecret=69d4dd15d8ac534274fdbd3b4c7aba10&txTime=6B32FC3A&token=0-50678562-0-1010-7-1000-6b32537a-0d0f3e9b23bc2f259cad914e0f83bd61
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6cde303127ef6ddc1cd4e918c58e4d54.jpg" group-title="酷狗颜值" ,DS尐布丁
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_3118424530.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460282054&txSecret=6b1fd85c98127d1dd6e54f397a062625&txTime=6B32FC3A&token=0-50541718-0-1010-7-1000-6b32537a-f81975d75a49cc7d0a7306e811f19fa4
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6f058ae8fc5b25428f8cd8f2fc129ab9.jpg" group-title="酷狗颜值" ,琉璃啊啊啊
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_327649376.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438760569&txSecret=74e4c4bfc92d48f945259147996eb637&txTime=6B32A828&token=0-1375768-0-1010-7-1000-6b31ff68-258a23067f07c173c8a1ebd05fd846de
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/1eea0dfbf8c7b4ed0c9c22b7f963a260.jpg" group-title="酷狗颜值" ,阿一
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_69961660.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438760511&txSecret=c9828bf852094ae97bf077fb49b0b07b&txTime=6B32A828&token=0-1041207-0-1010-7-1000-6b31ff68-42e024854e15f87560c5443af8c27778
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e808d12fea85cc86fe8dc03cb4b4885c.jpg" group-title="酷狗颜值" ,戴心怡y
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1550956800.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438760897&txSecret=a8b90d565d5ec1e0e05160a4ff0f4fc0&txTime=6B32A828&token=0-4106525-0-1010-7-1000-6b31ff68-d209c871bdafb434b8d5c5ceada54518
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bf3a998b0edcce68aa85bf11cf254818.jpg" group-title="酷狗颜值" ,林小夕a
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1583791915.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438760869&txSecret=692e5ec5e33b918cb55921bdf9c7d272&txTime=6B32A828&token=0-50865147-0-1010-7-1000-6b31ff68-3f3fe0d3ff7fbf3ce86275b6bfed33db
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/defdc660545108f28cc792169022ab3e.jpg" group-title="酷狗颜值" ,墨蒅88888888
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_112114692.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438760884&txSecret=0b8a22c7691c74bf504daf8a0f6e3708&txTime=6B32A828&token=0-5163902-0-1010-7-1000-6b31ff68-fe15c7274a17507abc101c7c88f1dcd1
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f89da25c2f2c25fdf523a3163272d84b.jpg" group-title="酷狗颜值" ,o鱼乐
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2372465673.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438760836&txSecret=1e45ed25625589a96bd8287cdf5dfa1f&txTime=6B32A828&token=0-50905149-0-1010-7-1000-6b31ff68-138f38dcb2cbe8b794865930d3ae6a3f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/901083dd9f64e2a21df5e240e9b8896e.jpg" group-title="酷狗颜值" ,小羊欣欣7
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_855864009.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438761379&txSecret=a427331b057d83653f970cdb560e42ea&txTime=6B32A829&token=0-51202830-0-1010-7-1000-6b31ff69-254dfa866f269053f4096fb45070604a
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a8cff007094a800a07da24c2a38da5a2.jpg" group-title="酷狗颜值" ,YH意口甜888
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1826743583.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438761423&txSecret=67ecc0edf80d3fe17439868557642890&txTime=6B32A829&token=0-51038352-0-1010-7-1000-6b31ff69-d683bc7b0d390b0593aa2726103d194f
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b6f24588176d1f2d41393e54520d2bd6.jpg" group-title="酷狗颜值" ,知夏超幸运
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2367179560.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438761596&txSecret=321f05be84682f737a03798cdb93095a&txTime=6B32A829&token=0-50894730-0-1010-7-1000-6b31ff69-2056480bba21d77afff4df0bde954999
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/616a95c1ca66c477631e1c490b92c262.jpg" group-title="酷狗颜值" ,广州依雯
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_385048197.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438761967&txSecret=55feb9514b92286762a5100abdbee1c7&txTime=6B32A829&token=0-1409695-0-1010-7-1000-6b31ff69-d4d81e402c6f9fb49e85de00e85b8095
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ca37489d1afcce351114a79df0ebb1e6.jpg" group-title="酷狗颜值" ,一姜冬阳一
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1288519386.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438761466&txSecret=3856fb5de4d634a117fa5d1c85f3bf30&txTime=6B32A829&token=0-2432371-0-1010-7-1000-6b31ff69-1c94ab548b92bbb32606f04600155f6b
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/dd176c67e03aefdadab6c579c4ca8d89.jpg" group-title="酷狗颜值" ,a姜姜不吃姜
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2119078941.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438762165&txSecret=c62b483a079ada3ec740ab16afe20fb0&txTime=6B32A82A&token=0-50560839-0-1010-7-1000-6b31ff6a-0c0c5afd69e80da2cfe9bf0dc2f6a6e7
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/d0f048538165ff32d3670d9c694833d1.jpg" group-title="酷狗颜值" ,小孟孟888888888
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1719846085.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438761888&txSecret=568042bbe5a3532bc7e75d3a382ce9e3&txTime=6B32A829&token=0-4635716-0-1010-7-1000-6b31ff69-1675c9e62e7ec32ded1f0520456adfe9
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/366352d94613f892939539bf6f7eb681.jpg" group-title="酷狗颜值" ,十一勒
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2602233168.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438762200&txSecret=ef3ed38de89d2a1ef6b2defaa7e24026&txTime=6B32A82A&token=0-51093528-0-1010-7-1000-6b31ff6a-3f5cf2d9a7f9a30ab26f34cf99533a03
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_327649376.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460282713&txSecret=73e6ce563792090ea0c1dbed8108b6a1&txTime=6B32FC3A&token=0-1375768-0-1010-7-1000-6b32537a-1700a9319b06e3d12604b291b572335e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9117af77fad83ac711ab84e4994d4e20.jpg" group-title="酷狗颜值" ,JX慧猪
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1296909343.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283048&txSecret=abca10d6c90ecd5c44498ad5906de5d5&txTime=6B32FC3B&token=0-51025378-0-1010-7-1000-6b32537b-450b0987bef1b72ee82a5e75c628f272
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2b86b168e19de1971bd3c92621a66dec.jpg" group-title="酷狗颜值" ,恋心i刘小伊
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1380043547.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283253&txSecret=bb5d090ae16d007456df89617c7db5d5&txTime=6B32FC3B&token=0-2850136-0-1010-7-1000-6b32537b-f4a554101d6a2a1aeee0530f08dfcb13
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2c63a618f2259c1402cc60b3340175a3.jpg" group-title="酷狗颜值" ,DM芽芽
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_149021685.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283013&txSecret=ed1f65878f74e6e534736e9c3a631853&txTime=6B32FC3B&token=0-3731727-0-1010-7-1000-6b32537b-c4dea78a69d5f3298f8fa873b62c2140
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ab5ec9ca755fe040916c80a09501c339.jpg" group-title="酷狗颜值" ,Tz娜娜小紐
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1664830120.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283240&txSecret=60e3c030968bb2caaa35b446d7e7a67a&txTime=6B32FC3B&token=0-4348745-0-1010-7-1000-6b32537b-7f5dddf723c5fff66ed3d0ecd7ea324c
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/10463d3d66c765e2d860a7666d7be3ee.jpg" group-title="酷狗颜值" ,柚子老师吖
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1878615590.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283428&txSecret=b03124f5328c2f4b67e27e6bb6478e97&txTime=6B32FC3B&token=0-50327649-0-1010-7-1000-6b32537b-e9170818f73aa064d752bf62e82cf156
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9f02c23b3f7876a4ca722a051ccc5a07.jpg" group-title="酷狗颜值" ,By秦七七7777777
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1236801650.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283301&txSecret=ec7b5397e5b242a89f29caa0b7754feb&txTime=6B32FC3B&token=0-1567532-0-1010-7-1000-6b32537b-299cb8e5b4d3f965ca1196f47490d405
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a57a2cc56a51cff94a27c3434fa20683.jpg" group-title="酷狗颜值" ,W沈晚
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1588501683.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283512&txSecret=32ecb3d24466c482683cde7234d9a935&txTime=6B32FC3B&token=0-3930594-0-1010-7-1000-6b32537b-21fb70be247102b89b74e08cc4df4f36
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/34f981ccd479639d81c22319e4d1aa81.jpg" group-title="酷狗颜值" ,涵团柒音
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1735218862.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283597&txSecret=067d9d282f532fa39890e6b31c3a6807&txTime=6B32FC3B&token=0-5049767-0-1010-7-1000-6b32537b-616f5e8e7a5aea1293d140d5de83b72d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7311c84c28eafd345a65294c90662552.jpg" group-title="酷狗颜值" ,Ss念瑶
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_269293998.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460283936&txSecret=cf047ab41642bc30ec86178749b09774&txTime=6B32FC3B&token=0-51201494-0-1010-7-1000-6b32537b-6a1a7430711b268e5037af3940e6ea9e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2515970ad47b435fa90261281a4abbec.jpg" group-title="酷狗颜值" ,赵影影1
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1000839624.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460284040&txSecret=b6e952f87adf00700d1f3c5d090ab519&txTime=6B32FC3C&token=0-3017412-0-1010-7-1000-6b32537c-109c70e55ae7c292957add6cdad33327
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/d289440982808a57d313dabfdc18fec2.jpg" group-title="酷狗颜值" ,新人一菲怡
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2589601832.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438762666&txSecret=4d8ce562e7876235121de4d69b3d0beb&txTime=6B32A82A&token=0-51089192-0-1010-7-1000-6b31ff6a-7a854d9de547ed296896e2d8c1d662d6
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0d4e4c62f6dae195a63186bad62d71d9.jpg" group-title="酷狗颜值" ,婉柔iu
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2267086155.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438762627&txSecret=15f987e5ad388b93bf3655ff70f54aa3&txTime=6B32A82A&token=0-50793826-0-1010-7-1000-6b31ff6a-fead8f1c7eaf1fd964a24a96d8f868b8
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2589601832.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460284140&txSecret=291ba66f2ff5481aca7a2633c994bf19&txTime=6B32FC3C&token=0-51089192-0-1010-7-1000-6b32537c-713ae8b47999a0b81492a16d8f8e82fa
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c4a7670bd52c877ef1858d00ae39a41f.jpg" group-title="酷狗颜值" ,金米莱吖
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2416917115.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438762799&txSecret=ea32a8a87973b0eec0be0ab411d4f355&txTime=6B32A82A&token=0-51023857-0-1010-7-1000-6b31ff6a-cebdb469c68d14837e8f143865db0fe8
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/58904d957d9e03f2a3a5efc9579c51c8.jpg" group-title="酷狗舞蹈" ,热舞妹娘
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1298008693.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438764371&txSecret=7df5d1a6fc5a2c703ced0c94da3d1763&txTime=6B32A82C&token=0-2437456-0-1010-7-1000-6b31ff6c-43227edf24cbd21d4afeb53791147f72
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6026db03860f0760ce1bd93af89b6951.jpg" group-title="酷狗舞蹈" ,新人沫沫170
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2653894750.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438764351&txSecret=d757964b4c76be611ff4dfa03a12b386&txTime=6B32A82C&token=0-51213428-0-1010-7-1000-6b31ff6c-6e240571e761c085cc29d6c8181119fc
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2416917115.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460284106&txSecret=6a46eaa92803b351fea08408b7de0256&txTime=6B32FC3C&token=0-51023857-0-1010-7-1000-6b32537c-c94284b0b7909369632d624154c40d7c
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/544340f8d7c449a586ee9fdb2cab422a.jpg" group-title="酷狗颜值" ,蓝兰澜
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_90152719.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460284328&txSecret=edd855713042f4ebee438c23eabc7cc0&txTime=6B32FC3C&token=0-1043505-0-1010-7-1000-6b32537c-cfa422f0b50895d46129fab93668a5e9
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/27b6f519f199a06da08857fc1fb5bcc9.jpg" group-title="酷狗颜值" ,邹茉愉快
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1445106848.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460284222&txSecret=35dfa423fad19146c18f24a4f25418c6&txTime=6B32FC3C&token=0-4936901-0-1010-7-1000-6b32537c-6559507fc84167a86de5207ab96352ba
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ed83f84dbe0f77eddc7b0324bf95d038.jpg" group-title="酷狗颜值" ,梓伊666
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1948993452.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460284532&txSecret=03f52123fd06d6ef1be4fc68ef355624&txTime=6B32FC3C&token=0-5954560-0-1010-7-1000-6b32537c-e0092fc49706aae072b3ed0cea13a557
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/117aad11215299a5abfb2b6ebcdd8a1e.jpg" group-title="酷狗颜值" ,DM妍妍I
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2394110715.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460284956&txSecret=e8092a1d7443f79f348111e0ba1fe4e1&txTime=6B32FC3C&token=0-50930294-0-1010-7-1000-6b32537c-606d04d381c9b7dc6ffd701b98e0ebe8
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e04c1656382067cd04f65adbc5a9aaa6.jpg" group-title="酷狗颜值" ,汉堡oi
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2608451570.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460285022&txSecret=0ef0ddba3b1ff9cea53921047751af2a&txTime=6B32FC3D&token=0-51097634-0-1010-7-1000-6b32537d-1b4c8edf055d98feefe8608b7f5f8888
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e16511ced07e44aa81c79abf4d166061.jpg" group-title="酷狗颜值" ,甜喵ayy
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1433108850.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460285157&txSecret=5e6a1cb240eee42d73d0deabdc529733&txTime=6B32FC3D&token=0-3091640-0-1010-7-1000-6b32537d-976acb9ca5381acecae32d9c0e660450
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7e08d63a5650318744b338e3edfe81f3.jpg" group-title="酷狗颜值" ,j小耳朵
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1916884512.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460285032&txSecret=3e13595f673856a911019e1e21434594&txTime=6B32FC3D&token=0-5878398-0-1010-7-1000-6b32537d-b2325cae0fc718dd08afd11c1473bffa
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/991010941319716e457d552f01fa0253.jpg" group-title="酷狗颜值" ,小胡小胡呀
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1733634978.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460285179&txSecret=d8250a6faa28af17fb54e0339c9df0a0&txTime=6B32FC3D&token=0-50519032-0-1010-7-1000-6b32537d-bf089df8145835603710d99cd51f0caa
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/532bfdf0d65e3437571abb46f8f2dce3.jpg" group-title="酷狗颜值" ,李尹薇
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_742273291.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460285247&txSecret=06e2e3cc067ea5ead4c0fd7b5427fce4&txTime=6B32FC3D&token=0-1508512-0-1010-7-1000-6b32537d-07a993974762be9769c499597c473eeb
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/29ac7232b7fbd4cb5bd13da4d28aa27f.jpg" group-title="酷狗颜值" ,无盐阿猪
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_490432607.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460285266&txSecret=f93ef51552e622ff1a0176b9dee2fda4&txTime=6B32FC3D&token=0-3591578-0-1010-7-1000-6b32537d-9968ed4e147fb41e5af1e18ad350f039
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8f83db98aee6eb9ee5ee5f7b3aa08bfd.jpg" group-title="酷狗颜值" ,周温柔a
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1355929020.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460285596&txSecret=5097b6c2a80fa2ba04e994b3bcfd4879&txTime=6B32FC3D&token=0-2712391-0-1010-7-1000-6b32537d-83a81bcea5dd81d4fa81da6e9d21e403
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/2b89be42deca5893d4a760dd85b2c09f.jpg" group-title="酷狗颜值" ,DS星婉
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2258084729.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286014&txSecret=6e93ec3fd8f9f98e8eb36571447537d4&txTime=6B32FC3E&token=0-51086939-0-1010-7-1000-6b32537e-303ebab974e1ea185ffdc75f66741de0
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/26b85327a146bf125257a5c16cea5a63.jpg" group-title="酷狗颜值" ,鱼美人Y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_821282100.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286003&txSecret=7a26ea539e130b0e27058583f78b17a0&txTime=6B32FC3E&token=0-4623495-0-1010-7-1000-6b32537e-8fab03db933613d15d98f20eed008551
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0736eb344cf5e093567d3c0754c0c610.jpg" group-title="酷狗颜值" ,李悠可r
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1821774191.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286067&txSecret=2f85ad9f4d6f6a6e46f192db63bae692&txTime=6B32FC3E&token=0-5767269-0-1010-7-1000-6b32537e-f153b41a310ed466a9f0739a423c292a
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ffc2672f87ea47e25dd110ca637547b2.jpg" group-title="酷狗颜值" ,虞舒桐
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_138759867.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286182&txSecret=0ec670e6ac9ad60d6be9928646f1747a&txTime=6B32FC3E&token=0-1271725-0-1010-7-1000-6b32537e-ae0b060f90f60273bcc0749fda73dbc4
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bc630192be8a1e8d7411db79811487fb.jpg" group-title="酷狗颜值" ,新人可艾i
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2600832332.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286297&txSecret=8cfa8d70f0449aa027324cd41231e8d1&txTime=6B32FC3E&token=0-51091845-0-1010-7-1000-6b32537e-e1d4ef6574d40eed90c30dc94241daad
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4bcd32ee3ffc419199efe128edcbdfe6.jpg" group-title="酷狗颜值" ,梦昕瑤
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_197989255.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286282&txSecret=693448be464ff05ac3c65a0cbe7f88f7&txTime=6B32FC3E&token=0-1523175-0-1010-7-1000-6b32537e-73377f4b9805432a4464f373d7186ca7
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/04c9d458a4da23553b493b74b0fe3623.jpg" group-title="酷狗颜值" ,DS西米露
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2605359013.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286433&txSecret=4156b8cc951cc00b08f23857622bed82&txTime=6B32FC3E&token=0-51094658-0-1010-7-1000-6b32537e-3fca80c5ec4a20098d858520bd984517
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/289e9d0614be492fa57b0c18e313424d.jpg" group-title="酷狗颜值" ,小缘圆圆y
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2477837596.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286646&txSecret=01dcedd6f3c7fb8efad63a57d4be934e&txTime=6B32FC3E&token=0-51207030-0-1010-7-1000-6b32537e-5eb02eae1fa3e9a62dfb4abe94d982cb
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/37d224e529d4c76f2c1850f1b243f77a.jpg" group-title="酷狗颜值" ,90.姿呦
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1400265553.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286980&txSecret=dd8e95d686ea82b7c8e5020aa4f18bc6&txTime=6B32FC3E&token=0-2918373-0-1010-7-1000-6b32537e-7043c1437c81c7676e9f53051a03e4ae
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7d9ac68303b99ff4ebc9ebefee844c43.jpg" group-title="酷狗颜值" ,HR椰椰汁
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2587320560.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460286980&txSecret=99455ea4ae09187dcaf0e2eb1770a0ec&txTime=6B32FC3E&token=0-51208417-0-1010-7-1000-6b32537e-36b6b50151b17e68f0901470b6a2394d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4393d35e465abd9ce9c457917fd0cd2e.jpg" group-title="酷狗颜值" ,三七二十一n
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1538638711.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460287186&txSecret=d7facff17b1b5881e874d18c86f77e5d&txTime=6B32FC3F&token=0-50595748-0-1010-7-1000-6b32537f-78f4c99dae8391b65a1c0eab87c548c2
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9c1f50770a3d7f05875e56b61469d9a2.jpg" group-title="酷狗颜值" ,G李欢喜
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1225555977.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460287104&txSecret=e09db52267e1a7f30a7b7ce2205b0c58&txTime=6B32FC3F&token=0-2678328-0-1010-7-1000-6b32537f-e4dd064ba6ba7c0f2665ef747a7f831d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/5e7d95e554b0c74df6db7ea12743cdaf.jpg" group-title="酷狗颜值" ,By白梦汐
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_481709456.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460287364&txSecret=e92197cd5275fd6a446ad23ae3a3020d&txTime=6B32FC3F&token=0-50359367-0-1010-7-1000-6b32537f-2f5e6b900d783151d255827b7d53d363
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/47552c7ee9b12ca6cf4a65aaa994ac68.jpg" group-title="酷狗颜值" ,妮妮ono
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1363896401.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460287257&txSecret=bfe8c9ca958705749a1661974b37e40c&txTime=6B32FC3F&token=0-5763494-0-1010-7-1000-6b32537f-63fa3c564e78761e94239e7ab6a0199d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/cf1d60ec96984bd206adc8bb32905fdd.jpg" group-title="酷狗颜值" ,李若萱Li
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2155415870.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460287525&txSecret=cd55c85959d458daa0c9f59d372396de&txTime=6B32FC3F&token=0-50394936-0-1010-7-1000-6b32537f-66a9f22741cec7e09d151431f9e7c9c9
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c9f909a05eb2bb027967e461155d8475.jpg" group-title="酷狗颜值" ,Tz九九
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2127810380.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460287750&txSecret=c36702773633be2182321b0c7d6eec3a&txTime=6B32FC3F&token=0-50816062-0-1010-7-1000-6b32537f-dab14a90bf3674ffe23816efdd4ae5b3
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/0845f0623328073835b23ba2721db0e0.jpg" group-title="酷狗颜值" ,ad萱萱
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1213495787.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460287980&txSecret=c989b721c7d575c6d01e912f1bfb211a&txTime=6B32FC3F&token=0-1804340-0-1010-7-1000-6b32537f-8a477c1c6b5dfa1be42770985e234f86
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fbf31556d277b63556d34d2400adfcd5.jpg" group-title="酷狗颜值" ,桃妞一感谢有你
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_40136714.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460288176&txSecret=657c0d142f40f67d6333995b70db5c57&txTime=6B32FC40&token=0-1027563-0-1010-7-1000-6b325380-51cf5c4adc7be81ec6322f3b9e6db4d0
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/b05760807f25a6a934d5c5e695670d30.jpg" group-title="酷狗颜值" ,GK小水
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2608662887.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460288079&txSecret=d2fdc685c20eadc515a392eed666732a&txTime=6B32FC40&token=0-51098206-0-1010-7-1000-6b325380-cdbe370dd41a99b88a39623ed3bea3fc
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/40d10baffe5a6634fedfb8e2dddf60d4.jpg" group-title="酷狗颜值" ,90云朵
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2490076634.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460288038&txSecret=19fbe4008dbe030961c49e3e634a8c85&txTime=6B32FC40&token=0-51037380-0-1010-7-1000-6b325380-d807fa2245bb090ea0aa6ed6bcc05684
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f5e3f5560d8b1432a1222e3966dc1ed8.jpg" group-title="酷狗颜值" ,雅甜妹妹
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1990481103.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460288363&txSecret=cc00c252144fb04fca30c1717bead347&txTime=6B32FC40&token=0-6714858-0-1010-7-1000-6b325380-85cbf79e403df6bf76b71908a7d61eb9
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/4a6ca412b8b55b0fc3297d63fde44589.jpg" group-title="酷狗颜值" ,兜有米吖999
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1865008628.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460288532&txSecret=220165bf33c45bf9cc482410b0efb6b9&txTime=6B32FC40&token=0-51046719-0-1010-7-1000-6b325380-c929b47b7e1fb9038387e03ed668ed51
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/f86bf526529d7a862ba3b3f4db171f49.jpg" group-title="酷狗颜值" ,你好崽崽子
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1765337637.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460288526&txSecret=79f672c0f1bff3e24c21f4dc3b28345f&txTime=6B32FC40&token=0-4917530-0-1010-7-1000-6b325380-e37e1a80a261efdc9a9b18ab81046bcd
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/93b28c5cc2fe53bc1b5ee104d7610da4.jpg" group-title="酷狗颜值" ,DS沐盈ww
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2481778910.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460288670&txSecret=2df89b65a42e5bfb370271a5438d2b07&txTime=6B32FC40&token=0-51030274-0-1010-7-1000-6b325380-63e49d72f8959c6aef0dfc771380879d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/c9364bab6de4087e0a9d8abfe5e63105.jpg" group-title="酷狗颜值" ,DS橙子汁
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_374401130.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460289369&txSecret=f9d7161acc9706947e498f99207a4200&txTime=6B32FC41&token=0-51208190-0-1010-7-1000-6b325381-b7154917a6a6f089cca09b75e04ddc05
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/cacc8465e375d197dfd956c76d0d29cd.jpg" group-title="酷狗颜值" ,小萱女呀
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1404878985.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460289062&txSecret=ddeb81a081ab5f28a8908871f0b86c74&txTime=6B32FC41&token=0-2965930-0-1010-7-1000-6b325381-c89b61459c8d8143f12f652c56c8b4ea
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/3fb70ddc43c732341490cfcaeff74965.jpg" group-title="酷狗颜值" ,喜茶妹妹
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1600394326.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460288995&txSecret=783cd2300b4415283c9f2fe508fc43f9&txTime=6B32FC40&token=0-3943623-0-1010-7-1000-6b325380-6c4f19e5791191d01b5315e1679d2d0b
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/14f4844579ef155163a76b173131025e.jpg" group-title="酷狗颜值" ,DM懒羊羊
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1329829065.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460289026&txSecret=15ebe36905d20c4bc81b50277da64d1c&txTime=6B32FC41&token=0-50549895-0-1010-7-1000-6b325381-f90a529fe3d316b64275debd670a240f
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/02a9b20a227cebdc3b66ba4f6e08dda6.jpg" group-title="酷狗颜值" ,蕊蕊rR
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2222108457.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460289080&txSecret=7f3404be0e164a3d11f7089dc9018326&txTime=6B32FC41&token=0-50863197-0-1010-7-1000-6b325381-9fd6ac277914974159f91cdeb67147d2
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/efbe463ad879584d14fe444fcf47d994.jpg" group-title="酷狗颜值" ,BM妞妞
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_162257124.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460289382&txSecret=fe72c7723c0e7136a7e9ed0a4a3a80be&txTime=6B32FC41&token=0-1082342-0-1010-7-1000-6b325381-7edf237922f56b1884bec92aada13905
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/e99d1f315a9bbc32309f32b73c340d43.jpg" group-title="酷狗颜值" ,小星期大王u
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2546013073.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460289589&txSecret=faf2f696b7becd7a213e4420ae60ec87&txTime=6B32FC41&token=0-51073272-0-1010-7-1000-6b325381-8fe63d44ffb56214fade17419b4a7013
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/3a750e25a2d6734156ed6b26d09ed83a.jpg" group-title="酷狗颜值" ,饭饭是个宝
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2262555355.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460289624&txSecret=ba8f749c33da2a0fa4f9b9799b349a9b&txTime=6B32FC41&token=0-50813420-0-1010-7-1000-6b325381-67445a65bb66fbb8e7dedd773f6f58f3
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/13239161e6fc2212b32a1402eadff33c.jpg" group-title="酷狗颜值" ,陈汐l
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1476043692.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460290015&txSecret=d944a13aec5c8a731ba56eae9b1508da&txTime=6B32FC42&token=0-3479717-0-1010-7-1000-6b325382-f855a03279ebb022820e7607e8802eb2
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/194d6375c3710089ccf0ca0fb96d763d.jpg" group-title="酷狗颜值" ,予晗oni
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_179878749.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460290083&txSecret=7dc3c21f0654a23a3c84120a066dbe44&txTime=6B32FC42&token=0-1204147-0-1010-7-1000-6b325382-b70bb7413e3ef6663ab3efce1245f5ea
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6ff8a38187a8281087ebc368da9c5599.jpg" group-title="酷狗颜值" ,舞蹈虞姬
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_160704917.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460290011&txSecret=3c2d3258dcc59b7549b7132542d37da9&txTime=6B32FC42&token=0-1081671-0-1010-7-1000-6b325382-f1178d888b5a189cdb7198c7da036c20
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6374620c4728248f30fde544db520441.jpg" group-title="酷狗颜值" ,软绵绵Yi
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_449252897.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460290072&txSecret=c9f5130376d22e454948929f1a7e773f&txTime=6B32FC42&token=0-3950694-0-1010-7-1000-6b325382-b6fcf0853633dd86bb20aacc13eb655f
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/7eaf644b5e93ece98a6dd9df5bf9fdd0.jpg" group-title="酷狗颜值" ,宋礼礼
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2134305399.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460290233&txSecret=038f388c98f8386899f5ba7dfcbf9c22&txTime=6B32FC42&token=0-50315616-0-1010-7-1000-6b325382-f4f1fdabe681f1f5dff68549c68c96d6
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/71366dc09775a72ee97c77d4d94089df.jpg" group-title="酷狗颜值" ,软软zZ
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1035606025.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460290393&txSecret=cf2ea3331b5312c9580962782c5be6eb&txTime=6B32FC42&token=0-5495394-0-1010-7-1000-6b325382-b7895bd268427ce301d9d911527302e6
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/9e3cecb961d8e312fdfb82ba8bbc06c5.jpg" group-title="酷狗颜值" ,Ss好好
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1634819236.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460290598&txSecret=bdeb69788e0e4c98505a0d5efcca57c4&txTime=6B32FC42&token=0-50572493-0-1010-7-1000-6b325382-dcb2ec3b20cb1e67ca31fe2b2412f067
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/af768515d087ed41b95d716eb21b4660.jpg" group-title="酷狗颜值" ,Y思盈
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_3090781661.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460290781&txSecret=66081ba35c24b451cd0bf929e4f2d795&txTime=6B32FC42&token=0-50792018-0-1010-7-1000-6b325382-a0ad437bdf4e6862dc3a61ac76bb19d2
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/dedabb3b87ca9bdf9db0e0e28b292616.jpg" group-title="酷狗颜值" ,李遥遥n
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2594455361.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460291037&txSecret=9ac9d22727b139c3a763b6d7124d3538&txTime=6B32FC43&token=0-51091496-0-1010-7-1000-6b325383-d09570980e384c900a1b2e853a90ff2a
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/cb130ec45010d012ec68915c36bae7dd.jpg" group-title="酷狗颜值" ,新人施玥
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2481276355.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460291104&txSecret=93cb7071c10c15e6cb7049daec3195e0&txTime=6B32FC43&token=0-51093532-0-1010-7-1000-6b325383-a181392188a9843fb8e9e96ede29a13d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ebb970b78b4eef073843c9d0bf000f6b.jpg" group-title="酷狗颜值" ,朱珠oO
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2611688821.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460291237&txSecret=a43a155fcd90ada0cf4fa00270fb02f6&txTime=6B32FC43&token=0-51201702-0-1010-7-1000-6b325383-9b863058a098698b50e87c2608bf8bd6
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ba5297fca08994f1e04e6741acc0867b.jpg" group-title="酷狗颜值" ,颜如玉Yu
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_899662899.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460291156&txSecret=a12f6ac0ce5808ef96eb67afd041e774&txTime=6B32FC43&token=0-51208370-0-1010-7-1000-6b325383-e60ce0b0a6db6900e328bde5ebf1cf6e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/820b47c2887ea33116c740bdbb7ae543.jpg" group-title="酷狗舞蹈" ,笙笙3323
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2058726766.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460292654&txSecret=b8a9b30e91ca4c88f06c72e2641c4a08&txTime=6B32FC44&token=0-51209476-0-1010-7-1000-6b325384-c894cda265449e66ba582e7b1759aaaa
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/eca77b1beddeb0871902a844e984b6c6.jpg" group-title="酷狗舞蹈" ,妙纱886
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1565153792.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460292627&txSecret=bea0d3bf56a6d551c65f354e5cf3384d&txTime=6B32FC44&token=0-51209765-0-1010-7-1000-6b325384-5a549ada816c63e5eb9083443cf17888
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/8a1607fcb3bdbfc29142de4538df9947.jpg" group-title="酷狗舞蹈" ,麦穗穗1
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1480335511.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460292593&txSecret=6a97ffd22cca2d4acddcba42da8e96b1&txTime=6B32FC44&token=0-51210479-0-1010-7-1000-6b325384-7411f44f804e200d7f7ab0faab63207e
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/a7b6b95c6553324e2379391e597f2614.jpg" group-title="酷狗舞蹈" ,纯欲卡卡子o
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2023440203_low_avc.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460292599&txSecret=850889a2074c118282c2c0a31da69435&txTime=6B32FC44&token=0-6954752-0-1010-7-1000-6b325384-70b24dc401b6ca18f9a5323a76c1f245
 #EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/bd169cfe9ca8586d25995e209a2b56ff.jpg" group-title="酷狗舞蹈" ,佑右1
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_2595941597.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438764276&txSecret=e1ba73a4b558a1c8fbedf152db9db1a7&txTime=6B32A82C&token=0-51210603-0-1010-7-1000-6b31ff6c-0ab19612246ef45f8026df2aa9dc48ae
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/3bb33a69386656e636abb1812f06b4fb.jpg" group-title="酷狗舞蹈" ,露露cola
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_1069413072.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438764267&txSecret=d348077e41cad530124baa8dd3e3643e&txTime=6B32A82C&token=0-51213836-0-1010-7-1000-6b31ff6c-c935efa21ee871c7012388ee8eb7043c
-#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/fbe1c9fd0807337028d822ab18afd46c.jpg" group-title="酷狗舞蹈" ,CX大燕子
-https://tx105.liveplay.live.kugou.com/live/fx_hifi_969906818.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798438764365&txSecret=d5a88349fe6fbeaf433dee7c45449600&txTime=6B32A82C&token=0-50893402-0-1010-7-1000-6b31ff6c-98b65ab2aad46f6f0171328b3582210e
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2595941597.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460292648&txSecret=8e936f094ff717dc3f9e441f9f478e02&txTime=6B32FC44&token=0-51210603-0-1010-7-1000-6b325384-72758af85e4cbf7db19371f3fd5a33c7
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/3f9abe6da81547fe39fe1d1c5cb13fb3.jpg" group-title="酷狗舞蹈" ,歌舞颜小洛
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1238539650.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460292706&txSecret=dd52f97fbb53451591f06381a8c54fad&txTime=6B32FC44&token=0-2904360-0-1010-7-1000-6b325384-04668b880a1fa3d207ca311ace0af01d
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/77ac48df51d759706c37cb55b0da627d.jpg" group-title="酷狗舞蹈" ,西西西柚101
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_1144438199.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460292633&txSecret=4a80c5f387b0f4324e5bd48a6a8c6387&txTime=6B32FC44&token=0-51210343-0-1010-7-1000-6b325384-846711748f8ebc885150799de6f07372
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/85b6493a26d9afec7ba703d83a432e5a.jpg" group-title="酷狗舞蹈" ,林知意Lin
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_184597897.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460292632&txSecret=dccf5de0730e332bcf521c46769ee624&txTime=6B32FC44&token=0-50616437-0-1010-7-1000-6b325384-119f3e9c9a139755660d243589db46ea
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/6a25357421a15ad0320c7d8951f0c087.jpg" group-title="酷狗舞蹈" ,小可可8866
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2598364228.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460293397&txSecret=18a61395fa2d3f84a2a33aae6d06e83b&txTime=6B32FC45&token=0-51213839-0-1010-7-1000-6b325385-32dd692aa2c4561854192ca069a55a6c
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ba514b2b7181931ef731169aeabec73e.jpg" group-title="酷狗舞蹈" ,娜月九分闲
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_358631855.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460293465&txSecret=4a125edac84901c222c0734c56071c18&txTime=6B32FC45&token=0-1352769-0-1010-7-1000-6b325385-59772c4a71f891eb3b36f341fc755ab8
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/ba553891e8bad6a8ba5e024696b535ba.jpg" group-title="酷狗舞蹈" ,DS甜小甜
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_915294521.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460293481&txSecret=8896715264ab53c77502ef3542aa80cd&txTime=6B32FC45&token=0-51086039-0-1010-7-1000-6b325385-e7f656a364bcca29a5b53425b2affed8
+#EXTINF:-1 tvg-logo="http://p3.fx.kgimg.com/v2/fxroomcover/abd2b85df80ecf29b44b4b70a1ff01e9.jpg" group-title="酷狗舞蹈" ,YW幺幺
+https://tx105.liveplay.live.kugou.com/live/fx_hifi_2634837220.flv?cn=fx&ua=fx-flash&fx-ps=5-0-1798460293489&txSecret=220338d59931887d519b37061ffeeb46&txTime=6B32FC45&token=0-51206526-0-1010-7-1000-6b325385-c639b19380122395d1b109294b615173
 #EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png" group-title="少儿频道" ,CCTV14
 http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" group-title="体育频道" ,CCTV5
