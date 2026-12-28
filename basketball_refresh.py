@@ -37,7 +37,7 @@ HEADERS = {
                   "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Accept": "application/json, text/plain, */*",
 }
-ORDER = ["央视频道", "湖南频道", "卫视频道", "地方频道", "电影频道",
+ORDER = ["央视频道", "湖南频道", "慢直播", "卫视频道", "地方频道", "电影频道",
          "虎牙", "斗鱼", "酷狗颜值", "酷狗舞蹈", "少儿频道", "体育频道", "日韩电视台", "篮球", "其他频道"]
 
 # 进行中 / 节间：数字码 2,3,4,5,6,7,8,9；中文文案同集
@@ -69,6 +69,39 @@ JP_KR_BASELINE = [
     {"name": "ABN（韩·庆南）", "url": "https://vod2.abn.co.kr/IPHONE/abn.m3u8", "logo": "", "referer": ""},
     {"name": "济州MBC（韩·地方台）", "url": "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8", "logo": "", "referer": ""},
     {"name": "BTN 佛教放送（韩）", "url": "https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8", "logo": "", "referer": ""},
+]
+
+# 常驻央视官网直链：tv.cctv.com 公开 CDN 镜像，分片探活通过；并入央视频道最前，同台名多线路
+# logo 沿用既有台标；url 为静态直链，无 Referer
+CCTV_OFFICIAL_BASELINE = [
+    {"name": "CCTV1", "url": "https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png"},
+    {"name": "CCTV2", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png"},
+    {"name": "CCTV3", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv3_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png"},
+    {"name": "CCTV4", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png"},
+    {"name": "CCTV5", "url": "https://ldcctvwbcdali.v.myalicdn.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png"},
+    {"name": "CCTV5+", "url": "https://ldcctvwbcdali.v.myalicdn.com/ldcctvwbcd/cdrmldcctv5plus_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png"},
+    {"name": "CCTV6", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png"},
+    {"name": "CCTV7", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png"},
+    {"name": "CCTV8", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8", "logo": "https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/CCTV8.png"},
+    {"name": "CCTV9", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv9_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png"},
+    {"name": "CCTV10", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png"},
+    {"name": "CCTV11", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png"},
+    {"name": "CCTV12", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8", "logo": "https://tb.zbds.top/logo/CCTV12.png"},
+    {"name": "CCTV13", "url": "https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8", "logo": "https://tb.zbds.top/logo/CCTV13.png"},
+    {"name": "CCTV14", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv14_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png"},
+    {"name": "CCTV15", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png"},
+    {"name": "CCTV16", "url": "https://ldcctvwbcdali.v.myalicdn.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8", "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png"},
+    {"name": "CCTV17", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8", "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-17.png"},
+    {"name": "CCTV4欧洲", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctveurope_1/index.m3u8", "logo": ""},
+    {"name": "CCTV4美洲", "url": "https://ldocctvwbcdali.v.myalicdn.com/ldocctvwbcd/cdrmldcctvamerica_1/index.m3u8", "logo": ""},
+]
+
+# 常驻直播中国慢直播：livechina.cctv.com 公开 HLS，分片探活通过；独立分组，无 Referer
+ML_BASELINE = [
+    {"name": "吉林市朱雀山", "url": "https://hlslive1-bd-21.a.bdydns.com/livechina/hsxksqj/index.m3u8", "logo": ""},
+    {"name": "云南普洱景迈山", "url": "https://hlslive1-bd-21.a.bdydns.com/livechina/tms05/index.m3u8", "logo": ""},
+    {"name": "浙江舟山嵊泗渔港", "url": "https://hlslive1-bd-21.a.bdydns.com/livechina/emsyh/index.m3u8", "logo": ""},
+    {"name": "河北邯郸京娘湖", "url": "https://hlslive1-bd-21.a.bdydns.com/livechina/zjjsrsm/index.m3u8", "logo": ""},
 ]
 
 CTX = ssl.create_default_context()
@@ -353,6 +386,13 @@ def _strip_ts(text):
 def write_files(groups, basketball, kugou_map):
     # 篮球组 = 常驻基线 + 本次在播场次；无在播时只留基线，旧完场快照不保留
     groups["篮球"] = [dict(b) for b in BASKETBALL_BASELINE] + basketball
+    # 央视官网直链常驻，排在央视频道最前；同台名多线路，URL 去重
+    existing_cctv = groups.get("央视频道", [])
+    existed_cctv = {c["url"] for c in existing_cctv}
+    official = [dict(b) for b in CCTV_OFFICIAL_BASELINE if b["url"] not in existed_cctv]
+    groups["央视频道"] = official + existing_cctv
+    # 直播中国慢直播：常驻独立分组
+    groups["慢直播"] = [dict(b) for b in ML_BASELINE]
     # 日韩电视台组常驻保留（公开探活通过的综合台）；清理旧版"日韩体育"分组
     groups.pop("日韩体育", None)
     groups["日韩电视台"] = [dict(b) for b in JP_KR_BASELINE]
