@@ -7,6 +7,8 @@
   中文文案，排除图文动画流；篮球组 = 常驻 NBA TV 基线 + 本次在播场次，无在播只留基线。
 - 酷狗颜值/舞蹈：繁星各分类在线房按实时观看人数降序取 TOP 200；列表/流地址接口匿名
   可用，流为短时签名 FLV，每次刷新重新取最新签名流，下播/无流房间自然剔除，跨组同一主播不重复。
+- 虎牙：按官方分区抓取在线房，每分区人气 TOP 30，拼第三方代理地址；代理实时签名转发 FLV，
+  列表页只含在线房，不逐房间跟跳探活（下播房由播放器侧表现）。
 探活：读到真实媒体字节（FLV 头 / TS 0x47）才算可用；超时等不可判定保守保留，
 仅 404 / 空流 / 非媒体头剔除。其余分组与条目原样保留，输出 live.txt / live.m3u。
 仅标准库，供 GitHub Actions 运行。
@@ -97,10 +99,62 @@ KUGOU_DEVICE = "f5cca2321cc84147e51e099fd325a998"
 KUGOU_LIST_HOST = "https://fx1.service.kugou.com/mfanxing-home/h5/cdn/room/index/list_v4"
 KUGOU_STREAM_HOST = "https://fx1.service.kugou.com/video/pc/live/pull/mutiline/streamaddr"
 
+# 虎牙分区：按官方分区抓取在线房，每分区人气 TOP N，拼第三方代理地址（代理实时签名转发）。
+# gid: 分区 ID；name: 分组后缀（最终分组名 = 虎牙·<name>）。无在线房的分区自动跳过。
+HUYA_CATEGORIES = [
+    {"gid": "862", "name": "CS2"},
+    {"gid": "5937", "name": "无畏契约"},
+    {"gid": "9449", "name": "三角洲行动"},
+    {"gid": "4", "name": "穿越火线"},
+    {"gid": "5485", "name": "LOL云顶之弈"},
+    {"gid": "393", "name": "炉石传说"},
+    {"gid": "7", "name": "DOTA2"},
+    {"gid": "6079", "name": "CFHD"},
+    {"gid": "8", "name": "魔兽世界"},
+    {"gid": "9", "name": "QQ飞车"},
+    {"gid": "6", "name": "DOTA1"},
+    {"gid": "2793", "name": "天天吃鸡"},
+    {"gid": "1732", "name": "我的世界"},
+    {"gid": "70953", "name": "失控进化-RUST"},
+    {"gid": "1236", "name": "台球国度"},
+    {"gid": "6219", "name": "永劫无间"},
+    {"gid": "5907", "name": "互动点播"},
+    {"gid": "9453", "name": "恐怖游戏"},
+    {"gid": "485", "name": "植物大战僵尸"},
+    {"gid": "2356", "name": "体育"},
+    {"gid": "2165", "name": "户外"},
+    {"gid": "1663", "name": "星秀"},
+    {"gid": "6861", "name": "原创"},
+    {"gid": "2135", "name": "一起看"},
+    {"gid": "4079", "name": "交友"},
+    {"gid": "2633", "name": "二次元"},
+    {"gid": "2752", "name": "美食"},
+    {"gid": "5367", "name": "上分"},
+    {"gid": "2336", "name": "王者荣耀"},
+    {"gid": "3203", "name": "和平精英"},
+    {"gid": "7185", "name": "金铲铲之战"},
+    {"gid": "3115", "name": "第五人格"},
+    {"gid": "8127", "name": "王者万象棋"},
+    {"gid": "1700", "name": "台球大师"},
+    {"gid": "2429", "name": "火影忍者手游"},
+    {"gid": "2413", "name": "CF手游"},
+    {"gid": "6203", "name": "LOL手游"},
+    {"gid": "6909", "name": "蛋仔派对"},
+    {"gid": "4921", "name": "DNF手游"},
+    {"gid": "2598", "name": "阴阳师"},
+    {"gid": "2439", "name": "皇室战争"},
+]
+HUYA_TOP = 30
+HUYA_PROXY = "https://live.metshop.top/huya/{room}"
+
 
 def clean_name(n):
     n = (n or "").strip().replace(",", "，")
     return re.sub(r"\s+", " ", n)
+
+
+def fmt_viewers(n):
+    return f"{n/10000:.1f}万" if n >= 10000 else str(n)
 
 
 # ---------- 现有清单 ----------
@@ -240,6 +294,9 @@ def build_basketball():
 
 
 def gidx(g):
+    # 虎牙各子分组（虎牙·分区名）排在原「虎牙」锚点位置
+    if g.startswith("虎牙·"):
+        g = "虎牙"
     return ORDER.index(g) if g in ORDER else 99
 
 
@@ -356,11 +413,62 @@ def build_kugou(cid, group_name, top, exclude_keys):
     return groups, collected
 
 
+# ---------- 虎牙分区 ----------
+
+def huya_fetch_rooms(gid, top):
+    """抓虎牙分区页在线房，按人气降序取前 top；失败返回空列表。"""
+    try:
+        raw = http_get(f"https://www.huya.com/g/{gid}", timeout=15)
+    except Exception as e:
+        print(f"[warn] 虎牙分区 {gid} 列表失败: {type(e).__name__} {e}")
+        return []
+    html = raw.decode("utf-8", errors="replace")
+    m = re.search(r"var\s+ALL_LIST_DATA\s*=\s*(\[.*?\]);", html, re.S)
+    if not m:
+        return []
+    rooms = []
+    for r in json.loads(m.group(1)):
+        room = r.get("lProfileRoom") or 0
+        if not room:
+            continue
+        try:
+            viewers = int(r.get("lTotalCount") or 0)
+        except (TypeError, ValueError):
+            viewers = 0
+        rooms.append({
+            "room": int(room),
+            "nick": clean_name(r.get("sNick")),
+            "title": clean_name(r.get("sRoomName")),
+            "viewers": viewers,
+            "logo": r.get("sScreenshot") or "",
+        })
+    rooms.sort(key=lambda x: x["viewers"], reverse=True)
+    return rooms[:top]
+
+
+def build_huya():
+    """返回 {分组名: 房间条目列表}；每分区人气 TOP N，拼代理地址。"""
+    huya_map = {}
+    for cat in HUYA_CATEGORIES:
+        rooms = huya_fetch_rooms(cat["gid"], HUYA_TOP)
+        if not rooms:
+            continue
+        group = f"虎牙·{cat['name']}"
+        items = []
+        for r in rooms:
+            label = f"{r['nick']}｜{r['title']}（{fmt_viewers(r['viewers'])}）" if r["title"] else r["nick"]
+            items.append({"name": label, "url": HUYA_PROXY.format(room=r["room"]), "logo": r["logo"]})
+        huya_map[group] = items
+        print(f"{group}保留: {len(items)}")
+        time.sleep(0.3)
+    return huya_map
+
+
 def _strip_ts(text):
     return "\n".join(l for l in text.splitlines() if not l.startswith("# 生成时间"))
 
 
-def write_files(groups, basketball, kugou_map):
+def write_files(groups, basketball, kugou_map, huya_map):
     # 篮球组 = 常驻基线 + 本次在播场次；无在播时只留基线，旧完场快照不保留
     groups["篮球"] = [dict(b) for b in BASKETBALL_BASELINE] + basketball
     # 撤下的央视官网 myalicdn.com 直链：从继承清单中剔除旧残留，不再注入
@@ -373,6 +481,10 @@ def write_files(groups, basketball, kugou_map):
     groups["日韩电视台"] = [dict(b) for b in JP_KR_BASELINE]
     # 酷狗各分类：本次抓到的在线 TOP N；无候选时清空，旧快照不保留
     for g, items in kugou_map.items():
+        groups[g] = items
+    # 虎牙：清除旧的单一「虎牙」静态组，按分区重建各子分组
+    groups.pop("虎牙", None)
+    for g, items in huya_map.items():
         groups[g] = items
 
     logo_map = read_logo_map(os.path.join(OUT, "live.m3u"))
@@ -419,7 +531,8 @@ def write_files(groups, basketball, kugou_map):
 
     total = sum(len(v) for v in groups.values())
     kugou_stat = "，".join(f"{g}: {len(groups.get(g, []))}" for g in kugou_map)
-    print(f"刷新完成，总条目: {total}，篮球分组: {len(groups.get('篮球', []))}，{kugou_stat}")
+    huya_stat = "，".join(f"{g}: {len(v)}" for g, v in huya_map.items())
+    print(f"刷新完成，总条目: {total}，篮球分组: {len(groups.get('篮球', []))}，{kugou_stat}；虎牙: {huya_stat}")
 
 
 def main():
@@ -431,7 +544,8 @@ def main():
         items, collected = build_kugou(cat["cid"], cat["group"], cat["top"], exclude_keys)
         kugou_map[cat["group"]] = items
         exclude_keys |= collected
-    write_files(groups, basketball, kugou_map)
+    huya_map = build_huya()
+    write_files(groups, basketball, kugou_map, huya_map)
 
 
 if __name__ == "__main__":
