@@ -2,9 +2,9 @@
 """直播清单定时刷新脚本。
 
 分组：
-- 篮球：说球帝系体育站 /prod-api/match/list/new，type=2 篮球，cid=1 NBA。
-  接口参数补全 cid / ishot / zhuboType 等，兼容 gzip；在播判据兼容数字状态码与
-  中文文案，排除图文动画流；篮球组 = 常驻 NBA TV 基线 + 本次在播场次，无在播只留基线。
+- 体育：合并原「体育频道」静态台与篮球（说球帝系体育站 /prod-api/match/list/new，type=2 篮球，
+  cid=1 NBA）在播场次 + 常驻 NBA TV 基线；接口参数补全 cid / ishot / zhuboType 等，兼容 gzip；
+  在播判据兼容数字状态码与中文文案，排除图文动画流；无在播时只留静态台与基线。
 - 酷狗颜值/舞蹈：繁星各分类在线房按实时观看人数降序取 TOP 200；列表/流地址接口匿名
   可用，流为短时签名 FLV，每次刷新重新取最新签名流，下播/无流房间自然剔除，跨组同一主播不重复。
 - 虎牙：按官方分区抓取在线房，每分区人气 TOP 30，拼第三方代理地址；代理实时签名转发 FLV，
@@ -39,8 +39,8 @@ HEADERS = {
                   "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Accept": "application/json, text/plain, */*",
 }
-ORDER = ["央视频道", "湖南频道", "慢直播", "卫视频道", "地方频道", "电影频道",
-         "虎牙", "斗鱼", "酷狗颜值", "酷狗舞蹈", "少儿频道", "体育频道", "日韩电视台", "篮球", "其他频道"]
+ORDER = ["央视频道", "湖南频道", "体育", "慢直播", "卫视频道", "地方频道", "电影频道",
+         "虎牙", "斗鱼", "酷狗颜值", "酷狗舞蹈", "少儿频道", "日韩电视台", "其他频道"]
 
 # 进行中 / 节间：数字码 2,3,4,5,6,7,8,9；中文文案同集
 LIVE_NUM = {2, 3, 4, 5, 6, 7, 8, 9}
@@ -469,8 +469,10 @@ def _strip_ts(text):
 
 
 def write_files(groups, basketball, kugou_map, huya_map):
-    # 篮球组 = 常驻基线 + 本次在播场次；无在播时只留基线，旧完场快照不保留
-    groups["篮球"] = [dict(b) for b in BASKETBALL_BASELINE] + basketball
+    # 合并原「体育频道」静态条目 + 篮球（常驻 NBA TV 基线 + 本次在播场次）为「体育」分组
+    static_sport = groups.pop("体育频道", [])
+    groups["体育"] = static_sport + [dict(b) for b in BASKETBALL_BASELINE] + basketball
+    groups.pop("篮球", None)
     # 撤下的央视官网 myalicdn.com 直链：从继承清单中剔除旧残留，不再注入
     for g in groups.values():
         g[:] = [c for c in g if "myalicdn.com" not in c["url"]]
@@ -495,7 +497,7 @@ def write_files(groups, basketball, kugou_map, huya_map):
             c.setdefault("referer", "")
 
     if not basketball:
-        print("[warn] 本次未抓到在播篮球场次，仅保留 NBA TV 基线")
+        print("[warn] 本次未抓到在播篮球场次，体育分组仅保留静态台与 NBA TV 基线")
 
     lines = ["# TVBox 综合直播合集（内嵌中文分组，自动整合公开源）",
              f"# 生成时间：{datetime.datetime.now():%Y-%m-%d %H:%M}",
@@ -532,7 +534,7 @@ def write_files(groups, basketball, kugou_map, huya_map):
     total = sum(len(v) for v in groups.values())
     kugou_stat = "，".join(f"{g}: {len(groups.get(g, []))}" for g in kugou_map)
     huya_stat = "，".join(f"{g}: {len(v)}" for g, v in huya_map.items())
-    print(f"刷新完成，总条目: {total}，篮球分组: {len(groups.get('篮球', []))}，{kugou_stat}；虎牙: {huya_stat}")
+    print(f"刷新完成，总条目: {total}，体育分组: {len(groups.get('体育', []))}，{kugou_stat}；虎牙: {huya_stat}")
 
 
 def main():
