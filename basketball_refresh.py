@@ -2,9 +2,9 @@
 """直播清单定时刷新脚本。
 
 分组：
-- 体育：合并原「体育频道」静态台与篮球（说球帝系体育站 /prod-api/match/list/new，type=2 篮球，
-  cid=1 NBA）在播场次 + 常驻 NBA TV 基线；接口参数补全 cid / ishot / zhuboType 等，兼容 gzip；
-  在播判据兼容数字状态码与中文文案，排除图文动画流；无在播时只留静态台与基线。
+- 体育：常驻 CCTV5 基线 + NBA TV 基线 + 篮球在播场次（说球帝系体育站 /prod-api/match/list/new，type=2 篮球，
+  cid=1 NBA）；接口参数补全 cid / ishot / zhuboType 等，兼容 gzip；
+  在播判据兼容数字状态码与中文文案，排除图文动画流；无在播时只留常驻基线。
 - 酷狗颜值/舞蹈：繁星各分类在线房按实时观看人数降序取 TOP 200；列表/流地址接口匿名
   可用，流为短时签名 FLV，每次刷新重新取最新签名流，下播/无流房间自然剔除，跨组同一主播不重复。
 - 虎牙：按官方分区抓取在线房，每分区人气 TOP 30，拼第三方代理地址；代理实时签名转发 FLV，
@@ -52,6 +52,14 @@ ANIM_DOMAINS = ("namitiyu.com", "nami.com", "widgets-livetracker")
 BASKETBALL_BASELINE = [
     {"name": "NBA TV（美国）", "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8", "logo": ""},
     {"name": "NBA TV（加拿大）", "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8", "logo": ""},
+]
+
+# 常驻体育台基线：CCTV5 公开可播源，每次刷新都注入「体育」分组，不依赖继承清单（避免二次刷新被覆盖丢失）
+SPORT_BASELINE = [
+    {"name": "CCTV5", "url": "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+     "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png"},
+    {"name": "CCTV5（备）", "url": "http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0",
+     "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png"},
 ]
 
 # 常驻日韩电视台分组：公开可播、分片探活通过的日本/韩国综合电视台，随清单常驻保留
@@ -469,9 +477,10 @@ def _strip_ts(text):
 
 
 def write_files(groups, basketball, kugou_map, huya_map):
-    # 合并原「体育频道」静态条目 + 篮球（常驻 NBA TV 基线 + 本次在播场次）为「体育」分组
+    # 合并静态体育台常驻基线 + 篮球（常驻 NBA TV 基线 + 本次在播场次）为「体育」分组
     static_sport = groups.pop("体育频道", [])
-    groups["体育"] = static_sport + [dict(b) for b in BASKETBALL_BASELINE] + basketball
+    groups["体育"] = ([dict(b) for b in SPORT_BASELINE] + static_sport
+                      + [dict(b) for b in BASKETBALL_BASELINE] + basketball)
     groups.pop("篮球", None)
     # 撤下的央视官网 myalicdn.com 直链：从继承清单中剔除旧残留，不再注入
     for g in groups.values():
